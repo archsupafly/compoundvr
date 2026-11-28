@@ -25,12 +25,12 @@ const moddedCount = allGames.filter((g) =>
 
 // Articles for the sidebar column (up to 10, exclude featured ones already in carousel)
 const featuredSlugs = ['titanfall-2', 'microsoft-flight-simulator', 'dolphin-vr', 'triangle-strategy', 'outward'];
-// Sort by the SAME field the card displays (pubDate). Sorting by lastUpdated while
-// printing pubDate let a newer article sink below older ones whenever the two dates
-// disagreed — No Man's Sky (pubDate 2026-10-19, lastUpdated 2026-09-09) sorted as
-// September and rendered as October.
+// Sort AND display by the same effective date: the last substantive update when one
+// exists, otherwise first publication. Sorting by one field while printing another
+// is what put No Man's Sky's October card below September articles.
+const articleDate = (a) => (a.data.lastUpdated ?? a.data.pubDate);
 const allArticles = (await getCollection('articles')).sort((a, b) => {
-  return b.data.pubDate.valueOf() - a.data.pubDate.valueOf();
+  return articleDate(b).valueOf() - articleDate(a).valueOf();
 });
 const sidebarArticles = allArticles
   .filter(a => !featuredSlugs.includes(a.id))
@@ -61,7 +61,7 @@ const featuredItems = featuredSlugs
         description: article.data.description,
         heroImage: article.data.heroImage,
         category: article.data.category,
-        date: article.data.pubDate,
+        date: articleDate(article),
       };
     }
     return null;
@@ -128,7 +128,7 @@ const featuredItems = featuredSlugs
             title: article.data.title,
             description: article.data.description,
             heroImage: article.data.heroImage,
-            meta: `${article.data.category} · ${article.data.pubDate.toISOString().slice(0, 10)}`,
+            meta: `${article.data.category} · ${articleDate(article).toISOString().slice(0, 10)}`,
           }))} columns={1} layout="horizontal" />
         </div>
         <a class="see-more" href="/articles/">See more articles →</a>

@@ -1,7 +1,8 @@
 ---
 title: "No Man's Sky: Every Major Update, and Which Ones Matter in VR"
 description: "From a 2016 launch disaster to a 2026 comeback with a full VR mode, here is every major No Man's Sky update in order — and the handful that actually changed how the game plays in a headset."
-pubDate: 2026-10-19
+pubDate: 2016-08-09
+lastUpdated: 2026-09-09
 author: Ian
 category: opinion
 relatedPages:

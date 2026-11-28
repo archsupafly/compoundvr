@@ -24,7 +24,7 @@ const articles = (await getCollection('articles'))
       title: article.data.title,
       description: article.data.description,
       heroImage: article.data.heroImage,
-      meta: `${article.data.category} · ${article.data.pubDate.toISOString().slice(0, 10)}`,
+      meta: `${article.data.category} · ${(article.data.lastUpdated ?? article.data.pubDate).toISOString().slice(0, 10)}`,
     }))} />
   </section>
 </Layout>
