@@ -25,10 +25,12 @@ const moddedCount = allGames.filter((g) =>
 
 // Articles for the sidebar column (up to 10, exclude featured ones already in carousel)
 const featuredSlugs = ['titanfall-2', 'microsoft-flight-simulator', 'dolphin-vr', 'triangle-strategy', 'outward'];
+// Sort by the SAME field the card displays (pubDate). Sorting by lastUpdated while
+// printing pubDate let a newer article sink below older ones whenever the two dates
+// disagreed — No Man's Sky (pubDate 2026-10-19, lastUpdated 2026-09-09) sorted as
+// September and rendered as October.
 const allArticles = (await getCollection('articles')).sort((a, b) => {
-  const dateA = a.data.lastUpdated?.valueOf() || a.data.pubDate.valueOf();
-  const dateB = b.data.lastUpdated?.valueOf() || b.data.pubDate.valueOf();
-  return dateB - dateA;
+  return b.data.pubDate.valueOf() - a.data.pubDate.valueOf();
 });
 const sidebarArticles = allArticles
   .filter(a => !featuredSlugs.includes(a.id))
