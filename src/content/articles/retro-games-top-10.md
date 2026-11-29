@@ -12,6 +12,14 @@ tags:
   - 80s
   - 90s
 heroImage: /images/articles/retro-games-top-10-hero.jpg
+relatedPages:
+  - id: best-n64-games-vr
+    kind: article
+    note: "N64 classics ranked by which VR ports and mods hold up best."
+  - id: best-2000s-games-vr
+    kind: article
+    note: "2000s flat games ranked by how well they hold up in VR today."
+
 ---
 
 # Top 10 Retro Games From the 80s & 90s Worth Playing in VR

@@ -18,6 +18,14 @@ tags:
   - pcvr
   - quest
 heroImage: /images/articles/best-2000s-games-vr-hero.jpg
+relatedPages:
+  - id: best-n64-games-vr
+    kind: article
+    note: "N64 classics ranked by which VR ports and mods hold up best."
+  - id: retro-games-top-10
+    kind: article
+    note: "80s and 90s retro VR picks ranked by implementation quality."
+
 ---
 
 The 2000s are quietly one of the best decades for VR modding — the games are old enough that most PCs (and even Quest headsets) can run the full mods without compromise, but new enough that the level design, gunplay, and pacing hold up. Every entry on this list earns its headset time through a dedicated mod, a source port, an official VR edition, emulator head-tracking, or the occasional injection driver. The method is stated up front for every game because it matters: a VorpX profile is not a 6DOF mod, and a head-tracked-only port is not a motion-control game.

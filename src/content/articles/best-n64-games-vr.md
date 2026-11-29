@@ -8,6 +8,22 @@ category: "comparison"
 heroImage: "/images/articles/best-n64-games-vr-hero.jpg"
 tags: ['n64', 'nintendo-64', 'vr', 'retro-gaming', 'quest', 'pcvr', 'best-of']
 listicle: true
+relatedPages:
+  - id: retro-games-top-10
+    kind: article
+    note: "80s and 90s retro VR picks ranked by implementation quality."
+  - id: best-2000s-games-vr
+    kind: article
+    note: "2000s flat games ranked by how well they hold up in VR today."
+faq:
+  - q: "Can you play Nintendo 64 games in VR?"
+    a: "Yes, through community-built VR ports, mods, and emulator routes. Nintendo has never released an official N64 VR mode; the projects on this list are fan-built, with support varying by game across standalone Quest, PCVR, or both."
+  - q: "What is the best N64 game to play in VR?"
+    a: "The Legend of Zelda: Ocarina of Time ranks #1 on this list because Shipwright delivers a full 6DOF first-person campaign with motion controls. Super Mario 64 is the safest first pick if you want the widest-tested N64 VR footprint."
+  - q: "Do you need a ROM to play N64 games in VR?"
+    a: "Most N64 VR projects require you to supply your own legally obtained ROM or game dump. The exact file, version, and setup steps vary by project, so check the linked game review before installing."
+  - q: "Can you play N64 VR games on Meta Quest without a PC?"
+    a: "Some can, but it depends on the game. Several entries have standalone Quest builds, while others need PCVR or a PC streaming setup; each linked review notes the supported platform and route type."
 ---
 
 Nintendo's only own VR hardware was Virtual Boy in 1995 and Labo VR for Switch in 2019, and neither plays an N64 cartridge. So every game on this list lives in a headset because the community built it, not because a publisher shipped a mode. The whole premise is fan-built VR, handed out free through GitHub, Patreon and Discord, almost always on the understanding that you bring your own ROM. Below are the 20 I'd strap a headset on for, in the owner's order.
