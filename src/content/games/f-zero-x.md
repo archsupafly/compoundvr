@@ -29,6 +29,11 @@ experienceTags:
 tier: A
 verdict: "F-Zero X in VR turns one of the N64's best racers into a genuine 6DOF cockpit experience with motion-control steering — exhilarating and surprisingly complete. Bring your own ROM and a tolerance for speed, and it's a must for VR racing fans."
 heroImage: /images/games/f-zero-x-vr-hero.jpg
+relatedPages:
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 modDownload:
   url: "https://github.com/RaYRoD-TV/MVRH"
   label: "Download F-Zero X VR Mod"

@@ -27,6 +27,11 @@ experienceTags:
 tier: B
 verdict: "Mario Kart 64 was always a pure arcade thrill, and in VR that lands right in the seat of the kart — head tracking to check your drift, real depth on every shell. It's a genuinely fun, properly tracked way to replay a classic, but first-person racing will test your stomach and you'll need your own ROM to get in."
 heroImage: /images/games/mario-kart-64-vr-hero.jpg
+relatedPages:
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 modDownload:
   url: "https://github.com/RaYRoD-TV/MVRH/releases/latest"
   label: "Download Mario Kart 64 VR Mod"

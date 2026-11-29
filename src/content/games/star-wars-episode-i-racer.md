@@ -39,6 +39,9 @@ relatedPages:
   - id: star-wars-squadrons
     kind: game
     note: "Official Star Wars cockpit VR, if you want a supported alternative"
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
 tier: B
 verdict: "Episode I Racer in VR is the podracing fantasy the 1999 original could only hint at — strapped into the cockpit of a twin-engine pod at full throttle, with proper 6DOF and motion controls. Retro visuals and a 32-bit OpenXR setup gotcha keep it from essential, but it's a genuinely fun way to live the fantasy."
 heroImage: /images/games/star-wars-episode-i-racer-vr-hero.jpg

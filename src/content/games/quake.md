@@ -33,6 +33,10 @@ history:
 relatedPages:
   - id: retro-games-top-10
     kind: article
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 ---
 
 # Quake VR

@@ -33,6 +33,9 @@ relatedPages:
     kind: article
     note: "Featured in our best 2000s VR roundup."
 
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
 sources: "Research via Alex-LeTux/perfect_dark_VR GitHub repository, GitHub API release verification (v1.0-beta through v1.7.1-beta), community reports and release notes, YouTube gameplay footage."
 ---
 

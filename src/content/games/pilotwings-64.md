@@ -63,6 +63,10 @@ relatedPages:
   - id: ultra-wings
     kind: game
     note: "VR-native light aircraft flight sim, no ROM required"
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 ---
 I spent a stupid amount of my childhood in the gyrocopter. Pilotwings 64 was the N64 launch game that taught me a console could hand me a whole island to fly around, and thirty years later I'm sitting in that same cockpit — except now the dashboard is right there under my nose and I can actually turn my head to watch the runway drop away behind me.
 

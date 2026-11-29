@@ -31,6 +31,11 @@ experienceTags:
 tier: B
 verdict: "A genuinely fun, full 6DOF retro shooter that a solo community mod puts you inside — but beta-era climbing jank and a thin campaign keep it at worth-playing-with-caveats, not essential."
 heroImage: /images/games/turok-dinosaur-hunter-vr-hero.jpg
+relatedPages:
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 modDownload:
   url: "https://github.com/VinceCrusty/TurokVR/releases"
   label: "Download Turok VR Mod"

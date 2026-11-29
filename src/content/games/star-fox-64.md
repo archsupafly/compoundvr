@@ -30,6 +30,11 @@ experienceTags:
 tier: B
 verdict: "A faithful, genuinely fun VR port of a 1997 arcade rail-shooter — the cockpit view alone is worth it, but it's a short on-rails throwback, not a reinvention. Bring your own ROM and a VR-ready PC."
 heroImage: /images/games/star-fox-64-vr-hero.jpg
+relatedPages:
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 sources: "RaYRoD TV StarFox64-VR GitHub repository and Multiverse VR Hub (MVRH) documentation; RaYRoD TV developer site (rayrodtv.com) and Patreon; YouTube VR coverage from legaiaflame (gameplay showcase), Twisted Circuits (install tutorial), beathellscream, Gamertag VR, and VR namek."
 ---
 

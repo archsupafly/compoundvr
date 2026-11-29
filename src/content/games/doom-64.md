@@ -82,6 +82,9 @@ relatedPages:
   - id: turok-dinosaur-hunter
     kind: game
     note: "Another N64-era shooter brought to VR by the community."
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
 trailer:
   youtube: "mtvHGrPyJw8"
   source: "Bethesda Softworks"

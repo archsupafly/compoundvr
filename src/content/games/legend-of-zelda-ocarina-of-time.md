@@ -43,6 +43,10 @@ relatedPages:
   - id: zelda-ocarina-of-time-vr-guide
     kind: article
     note: "Step-by-step setup for Ship of Harkinian VR and CitraVR."
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 ---
 
 **Setup guide:** Want to get it running? Follow our [Zelda: Ocarina of Time VR setup guide](/articles/zelda-ocarina-of-time-vr-guide/) for Ship of Harkinian (PC VR) and CitraVR (Quest).

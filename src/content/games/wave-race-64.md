@@ -63,6 +63,10 @@ relatedPages:
   - id: star-fox-64
     kind: game
     note: "Star Fox 64 VR shows what another N64 recompilation port reaches in a headset."
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 ---
 
 Wave Race 64 was the N64's water game: buoys that bob, a swell that shoves your ski, and a slalom line that rewards reading the ocean rather than the track. On a TV that water was the star. In a headset it finally has depth, and the difference is immediate.

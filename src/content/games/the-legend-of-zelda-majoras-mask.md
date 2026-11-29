@@ -30,6 +30,11 @@ experienceTags:
 tier: A
 verdict: "A free, full-motion VR conversion that finally puts you inside Termina — the three-day loop feels built for a headset and the masks are physical. Bring your own ROM and some patience for the beta's rough edges."
 heroImage: /images/games/the-legend-of-zelda-majoras-mask-vr-hero.jpg
+relatedPages:
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 modDownload:
   url: "https://github.com/fulldivegames/Majoras-Mask-VR/releases"
   label: "Download Majora's Mask VR Mod"

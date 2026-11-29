@@ -65,6 +65,10 @@ relatedPages:
   - id: banjo-kazooie
     kind: game
     note: "Banjo and Conker debut here, both Nintendo 64 ports with VR support"
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 ---
 I climbed into the cockpit of a 1997 Rare kart racer last night, and the first thing that hit me was how right it felt to be sitting there. Diddy Kong Racing was the N64's answer to Mario Kart with an adventure mode and three vehicle types bolted on — and now a community mod puts the whole thing inside your headset with real head tracking. This isn't a flat game stretched onto a virtual screen. It renders natively in stereo, and the difference is immediate.
 

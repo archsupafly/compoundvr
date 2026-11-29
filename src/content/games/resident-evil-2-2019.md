@@ -35,6 +35,9 @@ relatedPages:
     kind: article
     note: "Featured in our VR horror roundup."
 
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
 vrReleaseDate: 2022-03-01
 score: 85
 flatReleaseDate: 2019-01-25

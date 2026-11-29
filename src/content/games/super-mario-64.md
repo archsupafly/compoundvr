@@ -28,6 +28,11 @@ experienceTags:
 tier: A
 verdict: "A genuine 6DOF, motion-controlled rebuild of one of the greatest 3D platformers ever made — you physically leap through that painting instead of watching Mario do it. Setup friction and first-person platforming jank keep it shy of essential, but it's the only VR option that earns a recommendation."
 heroImage: /images/games/super-mario-64-vr-hero.jpg
+relatedPages:
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 modDownload:
   url: "https://github.com/fulldivegames/sm64coopdx-VR-Physics-based"
   label: "Download Super Mario 64 VR Mod"

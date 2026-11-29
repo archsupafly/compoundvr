@@ -30,6 +30,11 @@ experienceTags:
 tier: B
 verdict: "A genuine 6DOF rebuild of a 1998 classic that lets you inhabit its worlds rather than watch them, but comfort tooling is still a work in progress. For Banjo fans with a PCVR headset it is the best way to revisit Spiral Mountain; for everyone else it is a charming novelty with rough edges."
 heroImage: /images/games/banjo-kazooie-vr-hero.jpg
+relatedPages:
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 modDownload:
   url: "https://github.com/RaYRoD-TV/MVRH"
   label: "Download Banjo-Kazooie VR Mod"

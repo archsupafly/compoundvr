@@ -59,6 +59,10 @@ relatedPages:
   - id: gunstar-heroes
     kind: game
     note: "Treasure's run-and-gun shooter, for readers chasing more of the studio's arcade action."
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 ---
 Sin and Punishment never left Japan on the N64, so most of us met it years later through the Wii Virtual Console re-release. Treasure's rail shooter is still one of the strangest, most kinetic things the console ever ran: one hand aims a cursor, the other moves a character, and the screen never stops moving. In VR that split finally makes physical sense, and a community mod is why you can try it.
 

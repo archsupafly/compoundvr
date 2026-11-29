@@ -62,6 +62,10 @@ relatedPages:
   - id: star-fox-64
     kind: game
     note: "Nintendo retro VR going the opposite way — a cockpit view with motion-controller aim."
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 ---
 The first time I booted Super Smash Bros. Melee through DolphinVR Redux and put the headset on, the stage didn't change — but my relationship to it did. There's Final Destination, the flat white platform I've thrown thousands of matches on, now sitting in actual stereoscopic depth, and when I leaned forward to peek past the ledge, the camera didn't move but my view did. That's the whole trick, and it's a better trick than it sounds.
 

@@ -29,6 +29,11 @@ experienceTags:
 tier: A
 verdict: "The complete GoldenEye campaign finally lives in your headset with real motion controls and roomscale lean. It's a brilliant, free, beta-era fan port — crashes and a mission-chain bug are the price of admission, not a reason to wait."
 heroImage: /images/games/goldeneye-007-vr-hero.jpg
+relatedPages:
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 modDownload:
   url: "https://github.com/no6969el/GEVR/releases"
   label: "Download GoldenEye 007 VR Mod"

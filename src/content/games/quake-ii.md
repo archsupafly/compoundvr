@@ -24,6 +24,11 @@ experienceTags:
 tier: B
 verdict: "Quake II VR is a solid B-tier experience: the underlying game is a landmark FPS, and the Quest standalone port by Team Beef delivers genuine motion-controlled Strogg-slaying with enough polish to feel modern. The PCVR Q2VR mod is functional but archived and lacks the hand presence depth of contemporary VR mods. For Quest owners willing to sideload, this is one of the better classic shooter ports available. For PCVR users, it is playable but shows its age."
 heroImage: /images/games/quake-ii-vr-hero.jpg
+relatedPages:
+  - id: best-n64-games-vr
+    kind: article
+    note: "Part of our best Nintendo 64 games to play in VR roundup."
+
 flatReleaseDate: 1997-12-09
 vrReleaseDate: 2013-12-10
 sources: "Research conducted via dghost.net project page, GitHub repository (dghost/quake2vr), SideQuest store page and community reviews, Polygon coverage (2014), UploadVR coverage, Holochip Corporation website, VorpX forums, Reddit community reports (r/OculusQuest, r/virtualreality), and NVIDIA Quake II RTX documentation."
