@@ -184,30 +184,36 @@ Quake2Quest or the PCVR Quake II mods deliver motion-controlled VR with full 6DO
 
 [Read the full Quake II review](/games/quake-ii)
 
-## #18: Donkey Kong 64
+## #18: Sin and Punishment
 
-![Donkey Kong 64](/images/games/donkey-kong-64-vr-hero.jpg)
+![Sin and Punishment](/images/games/sin-and-punishment-vr-hero.jpg)
 
-<div class="rank-meta">1999 · Experimental Route</div>
+<div class="rank-meta">2000 · Full VR Mod</div>
 
-DK64's cavernous 3D worlds are the kind of thing a headset was built to wander, and the fan VR route drops you into its stereoscopic Kong swap with your own head instead of a fixed camera. This one's still experimental — a route we cover here rather than as a standalone review page — so treat the setup as a tinkering project, not a polished port. Bring the right ROM and expect to spend your first session figuring out the controls before the banana hunt clicks.
+Treasure's on-rails shooter is the rare N64 game whose core mechanic was waiting for VR: the independent reticle becomes a tracked pointer in your hand instead of a crosshair you slide with a stick. The camera stays authored, so there is no locomotion sickness to fight; the intensity comes from the game's own boss-camera whips. You supply the ROM, the community mod supplies the rest.
 
-## #19: Pokémon Snap
+[Read the full Sin and Punishment review](/games/sin-and-punishment)
 
-![Pokémon Snap](/images/games/pokemon-snap-vr-hero.jpg)
+## #19: Super Smash Bros.
 
-<div class="rank-meta">1999 · Experimental Route</div>
+![Super Smash Bros.](/images/games/super-smash-bros-vr-hero.jpg)
 
-Pokémon Snap is the odd duck of the N64 catalog — an on-rails photo safari with no combat — and VR turns the rail into a slow panning window you lean against. It's another experimental route covered here rather than as a standalone page: the stereoscopic depth is the entire appeal, and with no real locomotion to fight it's one of the gentler entries to hand to someone new to the headset. Manage expectations on the mod's maturity and you'll get a genuinely calm VR afternoon out of a 1999 cartridge.
+<div class="rank-meta">1999 · Multi-Route Coverage</div>
 
-## #20: Conker's Bad Fur Day
+Smash 64 in VR is an emulator story, not a mod: DolphinVR Redux running the Wii Virtual Console release with per-eye stereo, 6DOF head tracking and free look. There is no Smash-specific VR patch, so input stays gamepad — but the fixed camera and diorama-scale fights suit a headset better than you would expect.
 
-![Conker's Bad Fur Day](/images/games/conkers-bad-fur-day-vr-hero.jpg)
+[Read the full Super Smash Bros. review](/games/super-smash-bros)
 
-<div class="rank-meta">2001 · Experimental Route</div>
+## #20: Pilotwings 64
 
-Conker's Bad Fur Day is the N64's foul-mouthed outlier, and its cartoonish scale and slapstick set-pieces read surprisingly well in stereoscopic 3D. Like the other two unlinked entries, this one is covered here rather than as a standalone review page — but there's no confirmed VR conversion for Conker yet. What exists is experimental N64 emulation and a new recompilation worth watching, which makes this a tinkering target rather than a shipping mod: the headset experience is something you'd assemble yourself, not install. If you can stomach the immature humor, it's a weirder, funnier afternoon in the headset than its reputation suggests.
+![Pilotwings 64](/images/games/pilotwings-64-vr-hero.jpg)
+
+<div class="rank-meta">1996 · Full VR Mod</div>
+
+Pilotwings 64 is the sleeper of the list: a fan-made VR port built on the game's decompilation, with per-vehicle cockpits, horizon lock and a diorama mode. It demands a specific US ROM and it is brand new, but flying its 1996 skies in stereo is exactly what this list exists for.
+
+[Read the full Pilotwings 64 review](/games/pilotwings-64)
 
 ---
 
-A note on the list itself: 17 of the 20 entries link to full CompoundVR game reviews, and the three unlinked entries are experimental routes covered here rather than as standalone pages. This is the hub for our N64-in-VR coverage; start at the top and work your way down.
+A note on the list itself: all 20 entries link straight to a full CompoundVR game review, where we go deeper on setup, comfort and whether the route holds up after an hour inside the headset. This is the hub for our N64-in-VR coverage; start at the top and work your way down.
