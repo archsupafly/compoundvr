@@ -1,19 +1,22 @@
 ---
 title: "Cloudpunk VR"
-description: "A free community mod drops proper head-tracked VR onto ION LANDS' voxel cyberpunk courier story — a flying car that finally feels like a place you sit inside, and a voxel megacity that stops being a backdrop."
+description: "Cloudpunk VRevival is a free VR mod with full motion controls — grab the HOVA wheel, walk Nivalis in first person with voxel hands, and finally sit inside the flying car."
 flatReleaseDate: 2020-04-23
 vrReleaseDate: 2024-10-23
-lastUpdated: 2024-10-23
+lastUpdated: 2026-11-20
+history:
+  - date: 2026-11-20
+    note: "Cloudpunk VRevival v0.3.0 by NathanKneT adds full motion controls — cockpit hands on the HOVA wheel and lift lever, first-person on-foot voxel hands, pointer/look menus, and PSVR2 adaptive triggers/eye select via the PSVR2 Toolkit."
 featured: false
 routeType: Full VR Mod
 platforms: ['PCVR']
 recommendation: Recommended
-playability: Fully Playable
+playability: Mostly Playable
 setupBurden: Beginner Friendly
-inputStyle: Gamepad Preferred
+inputStyle: Full Motion Controls
 comfort: Comfortable
-performance: Moderate Demand
-supportStatus: Stable but Quiet
+performance: Heavy Demand
+supportStatus: Active
 genres:
   - Narrative Adventure
   - Cyberpunk
@@ -23,50 +26,48 @@ technicalTags:
   - First-Person Mode
   - BepInEx
   - 6DOF Head Tracking
+  - VRevival
+  - Motion Controls
 experienceTags:
   - Flying Car
   - City Exploration
   - Story-Driven
 tier: A
-verdict: "Cloudpunk's free VR mod is the best argument this game has ever made for a headset — rain-slicked Nivalis stacked in real depth around you, a flying car that finally feels like somewhere you sit rather than something you watch. Play it."
+verdict: "Cloudpunk VRevival's free VR mod with full motion controls gives this game the headset argument it never had — rain-slicked Nivalis stacked in real depth around you, a flying car you finally sit inside and grab the wheel of. Play it."
 heroImage: /images/games/cloudpunk-vr-hero.jpg
 modDownload:
-  url: "https://github.com/Astienth/Cloudpunk-VR/releases"
-  label: "Download Cloudpunk VR Mod"
-  note: "Created by Astienth"
-sources: "Mod documentation and releases from the Astienth GitHub repository (Cloudpunk-VR). Independent listing and install-difficulty classification from PCVR Central. Community discussion from the Steam Cloudpunk forum thread on VR mod support. Gameplay and installation coverage from YouTube creators including Haldis VR, Hoshi82, MadRushe VR, and Astien, plus a VR-tooling design note from Kissaten VR. Performance and camera-perspective notes corrected from the owner's own headset time, which supersede the mod README's performance warning. Assessment based on mod documentation, published coverage, owner testing, and gameplay footage."
+  url: "https://github.com/NathanKneT/CloudpunkVRevival/releases"
+  label: "Download Cloudpunk VRevival"
+  note: "Created by NathanKneT"
+sources: "VRevival GitHub releases and README (NathanKneT/CloudpunkVRevival, v0.3.0, 2026-11-20), Nexus Mods page (cloudpunk/mods/12), Steam Community discussion (app 746850), and YouTube coverage (EJdyUMqgKuo, M7G9DFsWjaM). Astienth's original Cloudpunk-VR mod (GitHub) as the prior head-tracked route. Performance and comfort notes from the owner's own headset time on PSVR2, which supersede the mod README's heavier warning. Assessment based on mod documentation, published coverage, owner testing, and gameplay footage."
 ---
 
 I spent a night drifting a flying delivery car through a rain-slicked voxel megacity, and for the first time Cloudpunk stopped feeling like a puzzle box on a monitor and started feeling like a place I was parked inside of.
 
-There's no official VR version of Cloudpunk and there never was. The way in is a free community mod by Astienth that bolts proper 6DOF head tracking onto the whole game — the base campaign and the City of Ghosts expansion both. I'll say that again, because it matters: this is a mod, not a port, and it's the only reason this game is in a headset at all. VorpX could fake a stereoscopic window onto it a while back, but the dedicated mod supersedes that entirely. If you remember Cloudpunk as a VorpX curiosity, forget it. The new mod is the real article.
+There's no official VR version of Cloudpunk and there never was. The way in is Cloudpunk VRevival, a free, MIT-licensed fan revival by NathanKneT that puts full motion controls on the base game — you grab the HOVA's wheel, walk Nivalis in first person with your own voxel hands, and finally sit inside the car instead of behind it. Astienth's Cloudpunk-VR got here first, a head-tracked, gamepad-driven mod from 2024 that's still around, but it's no longer the best input path. VorpX faked a stereoscopic window onto the flat game a while back and it's long superseded. If you remember Cloudpunk as a VorpX curiosity, forget it. VRevival is the real article — just know it's early and the City of Ghosts expansion isn't supported yet.
 
-Getting it running is about as painless as mods get. Two zip files from the releases page — one for the base game, one for the expansion — dropped into the game folder beside the executable, then launch normally through Steam. It's BepInEx under the hood, but you'll never touch a config file unless you want to. No dependencies to chase, no loader to babysit. I had it running in the time it took to read the readme.
+Getting it running is about as painless as mods get. Download the zip from the VRevival releases page, run INSTALL.bat, and it finds your Cloudpunk install and asks before dropping in BepInEx — no dependencies to chase, no loader to babysit. Start SteamVR first, then launch Cloudpunk through Steam; if you get the Desktop Game Theatre prompt, that's the known quirk and there's a one-line fix in the readme. First launch is slow while it builds shaders, so don't panic at the black screen. When you're done, UNINSTALL.bat restores the game cleanly. I had it flying in the time it took to read the readme.
 
-The camera is yours to move, and that changes everything. Cloudpunk was built as an over-the-shoulder courier sim, and the mod keeps that framing available — but nothing forces you to stay behind the character's shoulder. You can bring the view in tight, into their eyes, and in a headset that reads less like toggling a setting and more like leaning forward. The option matters. For a game this obsessed with its skyline, the distance between you and the city *is* the experience, and here you get to set it yourself. Default it where you like, then forget it's a mod at all.
+The view is yours to move, and that changes everything. Where Astienth's mod let you tighten an over-the-shoulder camera, VRevival drops you into Rania's eyes from the start of a new game — first person, voxel hands resting in view, and the city arranged around you in actual depth instead of flattened behind a character's shoulder. For a game this obsessed with its skyline, the distance between you and Nivalis is the experience, and here you finally set it yourself. Default it where you like, then forget it's a mod at all.
 
-The magic is in the space.
+The part I kept coming back for is the HOVA — the flying car. Cloudpunk splits its runtime between piloting that thing through layered highway traffic and getting out to walk Nivalis on foot, and the two halves land completely differently in VR. Behind the controls of the HOVA, the city finally earns its reputation. You're parked in the cockpit, the windscreen frames a wall of neon and rain, and the buildings don't recede into a flat backdrop anymore — they're arranged around you in actual depth. And your hands are on it. You grab the wheel to bank, pull the lift lever to rise, and the cockpit stops being a backdrop you watch — Rania's coffee cup sits in the holder, Camus dozes on the seat beside you, and you can reach for them. Banking through a gap in the traffic with your head turned to track a billboard you'll never read feels like something the flat version was always approximating and never delivered. The flying is the reason this mod exists, and motion controls are the reason it finally feels real.
 
-The part I kept coming back for is the HOVA — the flying car. Cloudpunk splits its runtime between piloting that thing through layered highway traffic and getting out to walk Nivalis on foot, and the two halves land completely differently in VR. Behind the controls of the HOVA, the city finally earns its reputation. You're parked in the cockpit, the windscreen frames a wall of neon and rain, and the buildings don't recede into a flat backdrop anymore — they're arranged around you in actual depth. Banking through a gap in the traffic with your head turned to track a billboard you'll never read feels like something the flat version was always approximating and never delivered. The flying is the reason this mod exists.
+## Down on the street, you notice what's there
 
-## Down on the street, you notice what's missing
-
-The on-foot half is where you notice what isn't there. Walking Rania through back alleys and rooftop bars, the world is still gorgeous in depth and turning your head to take in a cramped noodle stall or a rain-streaked window is genuinely better than flat — but you're leaning around inside the scene rather than handling it. There are no hands. You can't reach for a drink, prop open a door, or rest your elbows on the counter of a bar you're standing in. A story this talky wants you present for its conversations, and the headset puts you there, but the conversations still happen *to* you rather than *with* you. That's the ceiling of a mod that rebuilt the camera without rebuilding the input layer, and it's the honest reason the flying half sits a step above the walking half.
+Walking Rania through back alleys and rooftop bars, VRevival finally gives you the presence the old head-tracked mod never could: voxel hands in view, and you reach out to interact — prop open a door, lean on a bar counter, or reach toward a character to start a conversation instead of waiting for a prompt. Crouch and you sneak; the world reads as something you're standing inside of, not leaning around. The game UI lives on a floating panel you point or look at to select, and your current jobs and a character's last lines sit on Rania's wrist so you're not fumbling through menus mid-conversation. A story this talky wants you present for its conversations, and now you are. This is an early build, so a few things aren't there yet. The gap between you and the street is closed.
 
 ## The honest catch is your GPU
 
-Performance is the one place you might have to touch a config file, and it's far less punishing than the mod's own README makes it sound. The author is blunt — they tell you outright that Cloudpunk is heavy in VR — but that warning is written for the densest possible city, and in practice this lands as a moderate ask rather than a brutal one, especially for a full-game VR mod. The pressure point is density: traffic and crowds are the killer, which is awkward, because the city's whole personality *is* its density. The good news is that the two provided knobs actually solve it, and both are one-line edits in the BepInEx config rather than an evening of tinkering. A divider thins the vehicle and pedestrian count — put a 2 in it and you halve the city — and a boolean kills the rain falling in front of you. Both cost atmosphere, but the difference between a smooth cruise and a slideshow is a single digit. I ran the rain and thinned the traffic, and that was the sweet spot.
+Your GPU and the early build are the catch. VRevival renders each eye separately, so it's a Heavy Demand title where the old mod was moderate — you'll want a high-end rig to keep dense Nivalis traffic at a steady frame rate without reprojection. The comfort knobs in the pause menu help. You can set snap or smooth turn, a vignette, an eye-resolution cap with auto-resolution scaling, and a slider that thins the car count. I capped the eye resolution, turned on the vignette, and thinned traffic, and that was the sweet spot. Comfort itself is a non-issue — the vignette and the lack of camera shake keep the stomach settled, and PSVR2 owners get the bonus of the PSVR2 Toolkit's adaptive triggers on the HOVA wheel and eye-select on the menus.
 
-Comfort is a non-issue here — it's seated, gamepad-driven play with a manual recenter button (the Menu action, which is the gamepad Start button or Escape on keyboard), so you can snap the view back whenever the camera drifts. No motion-control surprises, no sudden locomotion shocks. The mod author is explicit about that: no motion controller support, gamepad or keyboard and mouse only, and gamepad is the path they actually recommend because the mouse cursor doesn't even show up under keyboard control.
+A few things to know before you install. It's an early version, and only PSVR2 has been properly tested — other headsets have bindings, but they're unverified, so your mileage may vary on a Quest or Index. Cloudpunk: City of Ghosts is not supported. Sharp mirrors still don't show the city behind you in flight, and the arcade machines and the races don't have a VR pass yet. None of that gutted the experience for me, but go in knowing the edges are rough.
 
 ## What works and what doesn't
 
-What works: the flying, obviously. The sense of scale when you crest a highway ramp and the whole tiered city drops away below you is the single best thing Cloudpunk has ever done, and VR is the first time it's landed. The free price tag and the one-folder install mean there's no reason not to try it if you own the game. The City of Ghosts expansion runs through the same mod with the second zip, so the whole package gets the treatment.
+What works is the flying, obviously — your hands on the wheel and the lift lever, and the sense of scale when you crest a highway ramp while the whole tiered city drops away below you. That is the best thing Cloudpunk does, and VR with motion controls is the first time it has landed. On foot, reaching out to talk or to prop open a door finally gives the talky story some presence. It's free and MIT-licensed, and INSTALL.bat means there's no reason not to try it if you own the game.
 
-What doesn't work: you never get hands. There's no motion-control presence here, no reaching for the HOVA's controls, no leaning into a conversation. You look, you steer with a stick, and the game plays itself in front of you. That's the ceiling of a mod that rebuilt the camera without rebuilding the input layer from scratch — and nobody has, because the author drew that line on purpose. If you came to Cloudpunk for the driving and the world-watching, you'll be thrilled. If you came for presence and agency, you'll feel the gap.
+What doesn't work is the early build. City of Ghosts isn't supported, other headsets are untested, and the arcade machines and races don't have a VR pass yet. Sharp mirrors still don't reflect the city behind you mid-flight. The older head-tracked mod still works if you'd rather use a gamepad, but VRevival's motion controls are the reason to come back. The VorpX path is a historical curiosity at this point — a stereoscopic window with none of the integration, long superseded. Don't bother.
 
-The VorpX path is a historical curiosity at this point. It rendered a stereoscopic window onto the flat game years ago and a few people filmed it looking "spectacular," but it had none of the integration the dedicated mod brings, and it's been superseded. Don't bother.
+## Who this is for
 
-## Who this is actually for
-
-If you already own Cloudpunk and you've ever thought the city deserved better than a monitor, install this tonight. It's free, it takes two minutes, and the flying alone rewires how the game reads. If you already own Cloudpunk and you've ever thought the city deserved better than a monitor, install this tonight. It's free, it takes two minutes, and the flying alone rewires how the game reads. If you've never played Cloudpunk, the VR mod is a good reason to finally do it — buy it knowing the best half is the part where you're in the car, and that the walking is beautiful to stand inside but light on interaction. This is a world worth putting a headset on for.
+If you already own Cloudpunk and you've ever thought the city deserved better than a monitor, install VRevival tonight. It's free, it takes two minutes, and the flying alone — with your hands on the wheel — rewires how the game reads. If you've never played Cloudpunk, the VR mod is a good reason to finally do it: buy it knowing the best half is the part where you're in the car, and that the walking is now something you stand inside of with your own hands. This is a world worth putting a headset on for — especially a PSVR2, where the adaptive triggers make the HOVA feel alive.
