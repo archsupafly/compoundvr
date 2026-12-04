@@ -143,3 +143,5 @@ What doesn't work is the early build. City of Ghosts isn't supported, other head
 ## Cloudpunk VR is worth installing if you own the game and a PSVR2
 
 If you already own Cloudpunk and you've ever thought the city deserved better than a monitor, install VRevival tonight. It's free, it takes two minutes, and the flying alone — with your hands on the wheel — rewires how the game reads. If you've never played Cloudpunk, the VR mod is a good reason to finally do it: buy it knowing the best half is the part where you're in the car, and that the walking is now something you stand inside of with your own hands. This is a world worth putting a headset on for — especially a PSVR2, where the adaptive triggers make the HOVA feel alive.
+
+If you want more neon-drenched VR after this, [Cyberpunk 2077 VR](/games/cyberpunk-2077/) and [Ghostrunner VR](/games/ghostrunner/) are the closest neighbours.
