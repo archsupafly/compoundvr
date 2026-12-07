@@ -76,6 +76,8 @@ Konami never made a headset Metal Gear Solid. The 1999 VR Missions disc is a fla
 
 You can't download one and point it at whatever copy of MGS1 you own. Integral VR hooks the 32-bit `mgsi.exe` in Metal Gear Solid: Integral; MGS1-MC-VR digs into the emulated PS1 memory inside the 64-bit Master Collection build and injects its own camera, controller and renderer routines. Installing the wrong one on the wrong build does nothing. Both need an OpenXR runtime (Virtual Desktop is the tested path, and SteamVR worked for the Master Collection mod; neither author tested Quest Link), and the GOG version asks you to rename its own `dinput.dll` before dropping in the replacement. The Master Collection mod is the more complete implementation, so that's the one I'd chase if you own both.
 
+One odd footnote: someone rebuilt Shadow Moses inside Bonelab, and it drew attention because Ryan Payton demoed it to Metal Gear producer Noriaki Okamura. It's a Bonelab level, not MGS1 running in VR, and I couldn't confirm a public download for it. I'd file it as a curiosity, not another way to play.
+
 ## Metal Gear Solid VR puts you inside Shadow Moses in first person
 
 Ordinary play runs head-tracked first person. You walk where you look, your body follows your head, and 6DOF leaning means a corner is something you physically peek around instead of a stick input. Turning can be smooth or snap. In a game built entirely around sightlines, cones of vision and the two seconds before a guard spots you, that change is enormous. I stopped treating crates as flat cover and started treating them as things to hug.
