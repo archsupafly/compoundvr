@@ -132,6 +132,19 @@ function formatNumericDate(date: Date): string {
               <span class="mod-download-note"> — {game.data.modDownload.note}</span>
             )}
           </p>
+          {game.data.secondaryMods.length > 0 && (
+            <div class="mod-secondary">
+              <span class="mod-secondary-label">Other VR routes</span>
+              <ul class="mod-secondary-list">
+                {game.data.secondaryMods.map((mod) => (
+                  <li>
+                    <a href={mod.url} target={mod.url.startsWith('http') ? '_blank' : undefined} rel={mod.url.startsWith('http') ? 'noopener noreferrer' : undefined}>{mod.label}</a>
+                    <span class="mod-secondary-note"> — {mod.note}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
       )}
 
@@ -371,6 +384,38 @@ function formatNumericDate(date: Date): string {
   .mod-download-note {
     color: var(--text-tertiary);
     font-size: 0.9rem;
+  }
+
+  .mod-secondary {
+    margin-top: 0.85rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border-default);
+  }
+
+  .mod-secondary-label {
+    display: block;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-tertiary);
+    margin-bottom: 0.3rem;
+  }
+
+  .mod-secondary-list {
+    margin: 0;
+    padding-left: 1.1rem;
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+
+  .mod-secondary-list a {
+    color: var(--text-link, #4f9cf7);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .mod-secondary-note {
+    color: var(--text-tertiary);
   }
 
   .source-log {

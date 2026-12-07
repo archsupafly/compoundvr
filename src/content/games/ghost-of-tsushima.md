@@ -41,6 +41,10 @@ modDownload:
   url: "https://github.com/YouBungy/GhostofTsushimaVR/releases"
   label: "Download GoTVR"
   note: "Created by AleLv (YouBungy)"
+secondaryMods:
+  - url: "https://www.patreon.com/realvr"
+    label: "Luke Ross R.E.A.L."
+    note: "Stable third-person with a gamepad; no motion controls"
 sources: "GoTVR GitHub releases and README (YouBungy/GhostofTsushimaVR, GoTVRRelease-0.1, 2026-12-06), the 0.1 release notes, LunchAndVR and NotAGameAddict coverage, and the r/virtualreality thread. Luke Ross R.E.A.L. sources: PCVR Central, the creator's Patreon (realvr), ReaperzVR guides. Steam appdetails for Ghost of Tsushima DIRECTOR'S CUT (appid 2215430). vrReleaseDate uses the PC Director's Cut launch (2024-05-16); the R.E.A.L. conversion followed later in 2024 and its exact day is unconfirmed."
 relatedPages:
   - id: elden-ring

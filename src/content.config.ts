@@ -23,6 +23,13 @@ const articles = defineCollection({
       label: z.string().optional(),
       note: z.string().optional(),
     }).optional(),
+    // Secondary VR routes. The primary stays in modDownload above; each
+    // secondary must state when to choose it over the primary.
+    secondaryMods: z.array(z.object({
+      url: z.string(),
+      label: z.string().min(1),
+      note: z.string().min(1),
+    })).default([]),
     heroImage: z.string().optional(),
     // Contextual related links rendered below the body. Editorial only — never
     // a reason to rewrite prose. See components/RelatedPages.astro.
@@ -112,6 +119,13 @@ const games = defineCollection({
       label: z.string().optional(),
       note: z.string().optional(),
     }).optional(),
+    // Secondary VR routes. The primary stays in modDownload above; each
+    // secondary must state when to choose it over the primary.
+    secondaryMods: z.array(z.object({
+      url: z.string(),
+      label: z.string().min(1),
+      note: z.string().min(1),
+    })).default([]),
     // Same contract as the articles collection; lets a game page point back to
     // its modding guide without editing body copy.
     relatedPages: z.array(z.object({
