@@ -34,6 +34,10 @@ modDownload:
   url: "https://github.com/mgs1IntegralVR/MGS1-MC-VR/releases"
   label: "Download Metal Gear Solid VR Mod"
   note: "Created by mgs1IntegralVR"
+secondaryMods:
+  - url: "https://github.com/mgs1IntegralVR/Metal-Gear-Solid-Integral-VR/releases"
+    label: "Download Integral VR (GOG build)"
+    note: "For the GOG Metal Gear Solid Integral build; the Master Collection mod above will not work on it"
 history:
   - date: 2026-10-22
     note: "A second community mod, MGS1-MC-VR for the Master Collection build, added Snake's-eye first-person, motion controls and an in-headset settings panel."
