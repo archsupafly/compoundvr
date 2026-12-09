@@ -97,11 +97,13 @@ It shipped into Steam Early Access in late 2018 from XREAL Games, a small Hungar
 
 <iframe src="https://www.youtube-nocookie.com/embed/pHeHuylA0UY" title="Zero Caliber VR — official trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-## Zero Caliber VR PCVR install and the separate Quest Reloaded build
+## Zero Caliber VR PCVR install, Quest Reloaded, and PSVR2 Remastered builds
 
 On PC, Zero Caliber VR is a straight Steam install. XREAL built it as a native VR title, which means tracked controllers are the baseline input, not an option buried three menus deep. The store listing reads "VR Only" and "Tracked Controller Support," and that's exactly what you get. You move with smooth thumbstick locomotion and the combat expects you to use it. For a Unity VR shooter it's not a brute; a mid-range PC chews through it without drama.
 
 There's a second build worth knowing about: Zero Caliber: Reloaded on Quest standalone. It's a separate product, not a PC stream wearing a new name, and the two talk to each other through crossplay. If your friends are on standalone and you're on PC, you can still run missions together.
+
+There's a third official build as well: Zero Caliber Remastered on PSVR2, which arrived in 2025. It's a separate SKU, not the PC build ported over with a new name, and it got its own review cycle on its own hardware. That's how it should be treated — a version you pick because it fits your headset, not a footnote to the Steam release.
 
 What the game calls "mods" are official in-game content drops — weapons, maps, skins — not community VR conversions you have to babysit. Getting into VR here is a store purchase and a download.
 
