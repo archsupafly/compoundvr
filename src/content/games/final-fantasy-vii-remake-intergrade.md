@@ -30,17 +30,20 @@ tier: B
 verdict: "A genuinely stunning way to stand inside Midgar, held back by gamepad-only command combat and a heavy performance appetite. Recommended for FF7 fans who want the world, not the workout."
 heroImage: /images/games/final-fantasy-vii-remake-intergrade-vr-hero.jpg
 modDownload:
-  url: "https://pcvrcentral.com/guides/final-fantasy-7-remake-vr-real-vr-guide"
-  label: "R.E.A.L. VR setup guide"
-  note: "Framework by Luke Ross; setup guide via PCVR Central"
+  url: "https://www.patreon.com/realvr"
+  label: "Get the R.E.A.L. VR mod"
+  note: "Luke Ross's framework; FF7R support included"
 secondaryMods:
-  - url: "https://github.com/praydog/ff7r-uevr/releases"
-    label: "Download UEVR + praydog FF7R-UEVR plugin"
-    note: "Framework"
+  - url: "https://github.com/praydog/UEVR/releases"
+    label: "Download UEVR"
+    note: "Framework required for the plugin route"
+  - url: "https://github.com/praydog/FF7R-UEVR/releases"
+    label: "Download the FF7R-UEVR plugin"
+    note: "Fixes FF7R-specific graphics and UI issues"
 history:
   - date: 2024-02-23
     note: "praydog shipped the official FF7R-UEVR plugin, opening a second VR path through the UEVR framework."
-sources: "Research drawn from Eurogamer's VR Corner coverage of the Luke Ross R.E.A.L. VR mod for Final Fantasy VII Remake Intergrade, PCVR Central's FF7R R.E.A.L. VR setup guide, praydog's FF7R-UEVR plugin repository on GitHub, and Flat2VR community knowledge."
+sources: "Research drawn from Eurogamer's VR Corner coverage of the Luke Ross R.E.A.L. VR mod for Final Fantasy VII Remake Intergrade, Luke Ross's Patreon (realvr) and praydog's UEVR/FF7R-UEVR GitHub repositories, praydog's FF7R-UEVR plugin repository on GitHub, and Flat2VR community knowledge."
 relatedPages:
   - id: final-fantasy-vii-rebirth
     kind: game
