@@ -31,7 +31,7 @@ experienceTags:
 tier: C
 verdict: "Ghostrunner's parkour flow state is electrifying in VR, but the speed that makes it great in flat makes it punishing in a headset. Only for Ghostrunner fans with iron stomachs — everyone else should play the flat version."
 heroImage: /images/games/ghostrunner-vr-hero.jpg
-sources: "Research conducted via Steam store page (https://store.steampowered.com/app/1139900/Ghostrunner/), Wikipedia (https://en.wikipedia.org/wiki/Ghostrunner), UEVR GitHub repository (https://github.com/praydog/UEVR), CYB3R-JUNKI3 Ghostrunner-VR GitHub profile (https://github.com/CYB3R-JUNKI3/Ghostrunner-VR), PCVR Central CJ117 profile page (https://pcvrcentral.com/mods/ghostrunner-uevr-cj117), VorpX forum threads, Flat2VR YouTube channel (https://www.youtube.com/watch?v=TN3ngZmlNSw), Luke Ross Patreon and press coverage (Road to VR, PC Gamer, FRVR), and BlueSkyDefender Depth3D GitHub (https://github.com/BlueSkyDefender/Depth3D)."
+sources: "Research conducted via Steam store page (https://store.steampowered.com/app/1139900/Ghostrunner/), Wikipedia (https://en.wikipedia.org/wiki/Ghostrunner), UEVR GitHub repository (https://github.com/praydog/UEVR), CYB3R-JUNKI3 Ghostrunner-VR GitHub profile (https://github.com/CYB3R-JUNKI3/Ghostrunner-VR), VorpX forum threads, Flat2VR YouTube channel (https://www.youtube.com/watch?v=TN3ngZmlNSw), Luke Ross Patreon and press coverage (Road to VR, PC Gamer, FRVR), and BlueSkyDefender Depth3D GitHub (https://github.com/BlueSkyDefender/Depth3D)."
 relatedPages:
   - id: luke-ross-real-vr-guide
     kind: article

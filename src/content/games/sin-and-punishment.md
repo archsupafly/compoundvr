@@ -28,9 +28,9 @@ tier: B
 verdict: "A cult-classic N64 rail shooter that fits VR almost too well — point the reticle with your own hands and the decades fall away. The cracks are real (your own ROM, a brand-new single-creator mod), but for retro VR fans this is an easy yes."
 heroImage: /images/games/sin-and-punishment-vr-hero.jpg
 modDownload:
-  url: "https://www.youtube.com/watch?v=3sfdxeGjyqg"
+  url: "https://github.com/VistaLargaGames/Sin-and-Punishment-Quest-VR/releases"
   label: "Download Sin and Punishment VR Mod"
-  note: "Created by Press start to begin"
+  note: "Created by VistaLargaGames; PC and Quest builds"
 sources: "YouTube mod video 'N64 Sin And Punishment VR Mod w. Motion Controls + Download' by Press start to begin (published 2026-10-31); Tier-1 PCVR Mods Installer Hub (DolphinVR) and Flat2VR community references; GitHub repos wootbeer/snprecomp (N64 recompilation) and meathax/sinandpun (Star Successor recomp); Nintendo/Treasure game documentation and training knowledge of the original N64 release. No direct hands-on testing performed."
 trailer:
   youtube: "sGn0saOG4_I"
