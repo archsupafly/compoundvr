@@ -6,7 +6,7 @@ lastUpdated: 2024-12-12
 featured: false
 routeType: Native VR
 platforms: ['PCVR', 'PSVR2', 'Quest']
-recommendation: Recommended with Caveats
+recommendation: Recommended
 playability: Mostly Playable
 setupBurden: Beginner Friendly
 inputStyle: Full Motion Controls
@@ -22,8 +22,8 @@ technicalTags:
 experienceTags:
   - 'Swordplay'
   - 'Boss Battles'
-tier: B
-verdict: "Great physical swordplay and four huge, genuinely thrilling giant fights make this a VR melee adventure worth your time, but thin enemy variety, repetitive block puzzles, and lingering jank keep it a clear step below the studio's Saints & Sinners best."
+tier: A
+verdict: "Four enormous, genuinely thrilling giant fights and some of the best physical swordplay in VR make this a melee spectacle worth the headset on its own. Thin enemy variety, repetitive block puzzles, and lingering jank are real caveats, but they don't break the fantasy of standing in front of something that wants you dead."
 heroImage: /images/games/skydances-behemoth-vr-hero.jpg
 history:
   - date: 2024-12-12
