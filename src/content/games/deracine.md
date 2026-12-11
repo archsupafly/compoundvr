@@ -27,6 +27,11 @@ experienceTags:
 tier: B
 verdict: "A quiet, meditative curiosity from one of gaming's most aggressive studios. Worth experiencing for the atmosphere alone, but only if you're comfortable with its deliberate stillness."
 heroImage: /images/games/deracine-vr-hero.jpg
+relatedPages:
+  - id: top-20-vr-games-2018
+    kind: article
+    note: "Ranked in our top 20 VR games of 2018 list."
+
 sources: "Assessment based on PSVR gameplay documentation, contemporary coverage from IGN, Polygon, and Eurogamer, PlayStation Store page information, and YouTube VR gameplay footage."
 ---
 

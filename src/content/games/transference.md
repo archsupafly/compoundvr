@@ -33,6 +33,11 @@ vrReleaseDate: "2018-09-18"
 flatReleaseDate: "2018-09-18"
 verdict: "A genuinely unsettling psychological thriller that uses VR's sense of presence to devastating effect. Its brevity stings at the price, but the 90 minutes it gives you are among the most atmospheric in the medium."
 heroImage: /images/games/transference-vr-hero.jpg
+relatedPages:
+  - id: top-20-vr-games-2018
+    kind: article
+    note: "Ranked in our top 20 VR games of 2018 list."
+
 sources: "Research conducted via Road to VR (Scott Hayden), UploadVR (David Jagneaux), Shacknews VR gameplay footage, Steam store page, and Meta Store page."
 ---
 

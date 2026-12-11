@@ -27,6 +27,11 @@ experienceTags:
 tier: B
 verdict: "One of the most visually accomplished native VR games of 2018, with environmental storytelling and tactile puzzles that justify the headset. The brevity and occasional difficulty spike keep it from essential status, but puzzle-adventure fans should not miss it."
 heroImage: /images/games/red-matter-vr-hero.jpg
+relatedPages:
+  - id: top-20-vr-games-2018
+    kind: article
+    note: "Ranked in our top 20 VR games of 2018 list."
+
 sources: "Research conducted via Metacritic aggregate scores and review excerpts, UploadVR review (2018), TheSixthAxis review (2019), Vandal review (2018), Vertical Robot official channels, Steam community knowledge, and Reddit community reports (r/virtualreality, r/Oculus, r/Vive)."
 ---
 

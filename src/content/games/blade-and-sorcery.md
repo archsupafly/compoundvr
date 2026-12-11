@@ -30,6 +30,11 @@ experienceTags:
 tier: B
 verdict: "The best VR melee combat available, trapped in a very small box. Worth it for the physics alone if you know what you're buying."
 heroImage: /images/games/blade-and-sorcery-vr-hero.jpg
+relatedPages:
+  - id: top-20-vr-games-2018
+    kind: article
+    note: "Ranked in our top 20 VR games of 2018 list."
+
 sources: "Steam store page (WarpFrog), YouTube VR gameplay footage (Nathie, Gamertag VR, Beardo Benjo), Reddit community reports (r/BladeAndSorcery, r/Vive, r/oculus), Flat2VR Discord community knowledge. Assessment based on research compilation;"
 ---
 

@@ -39,6 +39,10 @@ relatedPages:
   - id: best-vr-rhythm-games
     kind: article
     note: "Ranked guide to the best rhythm games in VR, from Beat Saber to Samba de Amigo."
+  - id: top-20-vr-games-2018
+    kind: article
+    note: "Ranked in our top 20 VR games of 2018 list."
+
 ---
 
 # Tetris Effect: Connected VR Review

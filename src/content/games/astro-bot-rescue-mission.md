@@ -30,6 +30,11 @@ tier: S
 verdict: "The best argument yet that VR can do things flat games simply cannot. A polished, inventive platformer that treats the player as a physical presence in the world, not just a camera."
 vrReleaseDate: "2018-10-02"
 heroImage: /images/games/astro-bot-rescue-mission-vr-hero.jpg
+relatedPages:
+  - id: top-20-vr-games-2018
+    kind: article
+    note: "Ranked in our top 20 VR games of 2018 list."
+
 sources: "Research conducted via Team Asobi official site, PlayStation Store listing, IGN wiki and review coverage, Road to VR review, Node Gamers retrospective, Use A Potion review, Wikipedia entry, YouTube VR gameplay footage, and Reddit community reports across r/PSVR."
 ---
 

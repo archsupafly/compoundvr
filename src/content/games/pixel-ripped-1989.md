@@ -27,6 +27,11 @@ experienceTags:
 tier: A
 verdict: "Pixel Ripped 1989 is exactly what a native VR title should be — an experience that couldn't exist anywhere else. The game-within-a-game concept isn't a gimmick; it's the foundation of a genuinely clever adventure that merges 8-bit platforming with 3D world interaction. For anyone who grew up with Game Boys or Mega Man, this is essential VR."
 heroImage: /images/games/pixel-ripped-1989-hero.jpg
+relatedPages:
+  - id: top-20-vr-games-2018
+    kind: article
+    note: "Ranked in our top 20 VR games of 2018 list."
+
 vrReleaseDate: 2018-07-10
 sources: "- Steam Store page for Pixel Ripped 1989 - UploadVR review coverage (2018) - THE VR GRID review (2018) - Flat2VR Discord community feedback - ARVORE official documentation"
 ---

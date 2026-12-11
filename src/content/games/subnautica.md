@@ -40,6 +40,10 @@ history:
 relatedPages:
   - id: top-10-vr-games-2015
     kind: article
+  - id: top-20-vr-games-2018
+    kind: article
+    note: "Ranked in our top 20 VR games of 2018 list."
+
 ---
 
 # Subnautica VR Review

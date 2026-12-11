@@ -30,6 +30,11 @@ tier: B
 vrReleaseDate: 2018-07-12
 verdict: "One of the most ambitious and visually impressive native VR games of its era, dragged down by tedious survival mechanics that turn exploration into inventory management. Worth playing for the scope and combat alone, but only if you can tolerate the busywork."
 heroImage: /images/games/seeking-dawn-vr-hero.jpg
+relatedPages:
+  - id: top-20-vr-games-2018
+    kind: article
+    note: "Ranked in our top 20 VR games of 2018 list."
+
 sources: "Research conducted via Steam store page, developer press kit (seekingdawn.com), Road to VR review coverage, Shacknews review, UploadVR review, GamingTrend impressions, YouTube VR gameplay footage, and Reddit community reports. Assessment based on cross-referenced 2018-era reviews and community consensus."
 ---
 

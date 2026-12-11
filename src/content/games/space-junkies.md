@@ -30,6 +30,11 @@ experienceTags:
 tier: D
 verdict: "A competent zero-G arena shooter with genuinely fun VR mechanics, rendered unplayable by server shutdown. When it worked, it was a solid multiplayer option — now it's a memory."
 heroImage: /images/games/space-junkies-vr-hero.jpg
+relatedPages:
+  - id: top-20-vr-games-2018
+    kind: article
+    note: "Ranked in our top 20 VR games of 2018 list."
+
 sources: "Research conducted via UploadVR, Road to VR, Well Played, The AU Review, and GameCloud reviews from 2019; Ubisoft official decommissioning notices; VR League / ESL Season 3 documentation; YouTube VR gameplay footage (UploadVR, Gamertag VR, Nathie). Assessment based on compiled critical consensus from 2019-era coverage."
 ---
 
