@@ -7,6 +7,16 @@ author: Richard
 category: news
 heroImage: /images/articles/top-vr-modding-news-2017-hero.jpg
 tags: ['2017', 'vr-modding', 'vorpx', 'dolphin-vr', 'fallout-4', 'skyrim', 'doom-vfr', 'alien-isolation', 'gta-v', 'payday-2', 'quake-2', 'subnautica', 'htc-vive', 'psvr', 'flat-to-vr']
+relatedPages:
+  - id: top-vr-modding-news-2016
+    kind: article
+    note: "2016's VR modding news — the year before the studios showed up."
+  - id: top-20-vr-games-2017
+    kind: article
+    note: "Our 2017 VR games ranking — the standout releases of the same year."
+  - id: top-vr-modding-news-2018
+    kind: article
+    note: "2018's VR modding news — the next chapter in flat-to-VR modding."
 ---
 
 2016 proved the flat-to-VR scene could survive the transition to consumer hardware. 2017 proved something bigger: the studios had been watching.
