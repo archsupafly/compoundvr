@@ -1,8 +1,8 @@
 ---
 title: "XREAL Aura Review: Android XR Arrives in a Pair of Glasses"
 description: "XREAL Aura splits Android XR into 95 g optical see-through glasses and a 265 g computing puck. A hard look at the 70° micro-OLED display, the $1,099 launch offer, and who should buy it."
-pubDate: 2026-12-10
-lastUpdated: 2026-12-10
+pubDate: 2026-10-28
+lastUpdated: 2026-10-28
 author: Ian
 category: opinion
 heroImage: /images/articles/xreal-aura-hero.jpg
@@ -50,7 +50,7 @@ Bose EQ tuning, open-ear spatial speakers, spatial audio through Android XR, and
 
 ## The price, and the price cut
 
-The launch offer runs through the end of the year: $1,099 for 12GB/256GB and $1,299 for 16GB/512GB, down from listed originals of $1,279 and $1,499. Existing buyers are getting a hardware price-difference refund of $180 or $200, which tells me XREAL cut the price after launch and is making early adopters whole. Judge this by the $1,099 number, not the crossed-out one, and treat the end-of-year deadline as real.
+The launch offer runs through the end of the year: $1,099 for 12GB/256GB and $1,299 for 16GB/512GB, down from listed originals of $1,279 and $1,499. Existing buyers are getting a hardware price-difference refund of $180 or $200, which tells me XREAL has cut the price and is making early buyers whole. Judge this by the $1,099 number, not the crossed-out one, and treat the end-of-year deadline as real.
 
 $1,099 is a lot for this brand. XREAL built its name on glasses in the roughly $379–$699 band, cheap next to a headset, and Aura spends that equity. It still lands under the Samsung Galaxy XR headset, so the comparison XREAL wants is fair: this is a cheaper way into Android XR with a display you can actually see through. I'll pay it for the panel and the 6DoF. I won't pay it for the word "glasses."
 
@@ -60,7 +60,7 @@ It cannot leave the puck behind. The moment you want a pair of glasses you can w
 
 The apps named for launch are Google TV, YouTube and Photos, with Android XR's Play Store catalog behind them. That's a thin software story for $1,099, and it's why I keep coming back to the DisplayPort input. As a media and work screen, Aura already has a job. As an app platform, it still has to prove one.
 
-There is no published battery runtime, only capacity. XREAL hasn't announced a formal street date, and EU availability is still forum chatter about privacy regulation rather than an announced date. If you're in Europe, don't build a purchase around a ship date nobody has stated.
+There is no published battery runtime, only capacity. XREAL released Aura on October 28, 2026, and EU availability is still forum chatter about privacy regulation rather than an announced date. If you're in Europe, don't build a purchase around a date nobody has stated.
 
 ## Who buys it
 
