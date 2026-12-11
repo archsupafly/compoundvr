@@ -11,6 +11,16 @@ tags:
   - '2019'
   - history
 heroImage: /images/articles/top-20-vr-games-2019-hero.jpg
+relatedPages:
+  - id: top-20-vr-games-2018
+    kind: article
+    note: "Our 2018 VR games ranking — the year VR got serious."
+  - id: top-vr-modding-news-2019
+    kind: article
+    note: "2019's VR modding news and releases, year in review."
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Our 2020 VR games ranking — the next year in VR's evolution."
 ---
 
 2018 proved VR could be mainstream. 2019 proved it could be essential.
