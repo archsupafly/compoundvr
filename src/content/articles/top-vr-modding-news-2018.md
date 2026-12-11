@@ -7,6 +7,16 @@ author: Richard
 category: news
 heroImage: /images/articles/top-vr-modding-news-2018-hero.jpg
 tags: ['2018', 'vr-modding', 'vorpx', 'skyrim-vr', 'fallout-4-vr', 'half-life-2', 'luke-ross', 'real-vr', 'flat-to-vr', 'htc-vive', 'oculus-rift']
+relatedPages:
+  - id: top-vr-modding-news-2017
+    kind: article
+    note: "2017's VR modding news — the year before the mods came back."
+  - id: top-20-vr-games-2018
+    kind: article
+    note: "Our 2018 VR games ranking — the standout releases of the same year."
+  - id: top-vr-modding-news-2019
+    kind: article
+    note: "2019's VR modding news — the next chapter in flat-to-VR modding."
 ---
 
 2017 ended with a question hanging over the flat-to-VR scene: if the studios were finally shipping official VR versions of big games, did the modding community still matter?
