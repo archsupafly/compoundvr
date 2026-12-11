@@ -6,7 +6,7 @@ lastUpdated: 2024-11-07
 featured: false
 routeType: Native VR
 platforms: ['PCVR', 'PSVR2', 'Quest']
-recommendation: Recommended with Caveats
+recommendation: Recommended
 playability: Fully Playable
 setupBurden: Beginner Friendly
 inputStyle: Full Motion Controls
@@ -27,8 +27,8 @@ experienceTags:
   - Claustrophobic
   - Single-Player
   - Arachnophobia Warning
-tier: B
-verdict: "A genuinely atmospheric VR survival horror with hands-on survival mechanics and a real Metro world — but a padded back half and a soft Quest build keep it at recommended-with-caveats. Wait for a sale if you're on the fence."
+tier: A
+verdict: "A genuinely atmospheric VR survival horror with real presence and hands-on survival mechanics in a living Metro world — a padded back half and a soft Quest build are caveats, but on PCVR and PSVR2 this is an unqualified recommendation."
 heroImage: /images/games/metro-awakening-vr-hero.jpg
 relatedPages:
   - id: metro-2033
@@ -115,7 +115,7 @@ The Metro series has always been about scarcity and silence, and VR sharpens bot
 
 ## Metro Awakening VR back-half pacing problems
 
-The back half drags. Road to VR called the second half padded and uninspired, and the structure shows it: station layouts start repeating, the scares thin out, and the object interactivity never deepens past what you could do in hour two. You keep moving through tunnels that look like tunnels you've already cleared, and the momentum that carried the first act dissipates. It's a structural problem, not a comfort one — I never felt sick, I felt like the game had run out of ideas before it ran out of levels.
+The back half drags. Road to VR called the second half padded and uninspired, and the structure shows it: station layouts start repeating, the scares thin out, and the object interactivity never deepens past what you could do in hour two. You keep moving through tunnels that look like tunnels you've already cleared, and the momentum that carried the first act dissipates. It's a structural problem, not a comfort one — coverage reports no comfort issues beyond what the comfort suite already addresses; the game simply runs out of ideas before it runs out of levels.
 
 That repetition is the difference between a great VR horror and a very good one. The world is real Metro, the gun feel is excellent, and the atmosphere is the best the series has managed in a headset. But the second half asks you to do the same things in the same rooms, and the story that opened with a man searching for his wife settles into familiar stealth-shooter beats. A 7.5-to-12-hour spread in reviewer playtimes tells the same story: how much you get out of it depends on how much the back half holds your attention.
 
@@ -127,8 +127,8 @@ The three launches are the same game with very different picture quality. On PCV
 
 Comfort is handled with a full modern suite: snap, quick, and smooth turning, teleport movement, vignette blinders, seated and standing modes, real and artificial crouch, and adjustable difficulty. The setting does the heavy lifting against your stomach — cramped stairs and scripted horizon shifts can be rough for some players, and the game opens with a mandatory arachnophobia warning because spider sequences put them on your head and face. If spiders in your headset space are a hard no, this one will test you.
 
-Performance sits at a moderate demand. PCVR wants a real gaming rig; the Quest build is tuned for standalone but leans on spacewarp to hold frame rate. No version is unstable in my reading of the coverage — it's a native title that simply looks best where the hardware allows.
+Performance sits at a moderate demand. PCVR wants a real gaming rig; the Quest build is tuned for standalone but leans on spacewarp to hold frame rate. No version is reported unstable — it's a native title that simply looks best where the hardware allows.
 
 ## The final word on Metro Awakening VR
 
-Metro Awakening is the real thing: a Metro game that was always going to be VR, with manual survival mechanics that make the underground feel lived-in and a first half that genuinely haunts. The back half coasts on repeated spaces and thinning scares, and the Quest build is the weakest of three, but neither spoils what's up front. If you're a VR horror fan or a Metro loyalist, this is an easy yes on PCVR or PSVR2 and a qualified yes on Quest. If you're on the fence, wait for a sale and go in knowing the second act is where the air runs out. It's a recommended night underground — just don't expect it to hold its breath the whole way through.
+Metro Awakening is the real thing: a Metro game that was always going to be VR, with manual survival mechanics that make the underground feel lived-in and a first half that genuinely haunts. The back half coasts on repeated spaces and thinning scares, but that doesn't spoil what's up front. If you're a VR horror fan or a Metro loyalist, this is an easy recommendation on PCVR or PSVR2 — the definitive way to play a game that was built for a headset from the first line of code. It's a recommended night underground even if it doesn't hold its breath the whole way through.
