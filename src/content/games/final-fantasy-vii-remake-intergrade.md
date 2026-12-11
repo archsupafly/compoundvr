@@ -31,8 +31,8 @@ verdict: "A genuinely stunning way to stand inside Midgar, held back by gamepad-
 heroImage: /images/games/final-fantasy-vii-remake-intergrade-vr-hero.jpg
 modDownload:
   url: "https://pcvrcentral.com/guides/final-fantasy-7-remake-vr-real-vr-guide"
-  label: "Download Final Fantasy VII Remake VR Mod"
-  note: "Created by Luke Ross"
+  label: "R.E.A.L. VR setup guide"
+  note: "Framework by Luke Ross; setup guide via PCVR Central"
 secondaryMods:
   - url: "https://github.com/praydog/ff7r-uevr/releases"
     label: "Download UEVR + praydog FF7R-UEVR plugin"
@@ -87,7 +87,7 @@ Setup is moderate, not scary. You run the game flat once, drop the framework fil
 
 Here's the thing: the combat is the part that reminds you you're not in a native VR game. FF7R's fight system is a command-menu, animation-driven action RPG — you trigger abilities from a wheel, swap party members, and time dodges. In VR that all still happens through the controller. You're not swinging the Buster Sword; you're pressing a button and watching Cloud swing it in front of you. For a flat-to-VR mod that's honest and expected, but it does mean the physicality that defines the best VR experiences isn't here. Your body is watching, not doing.
 
-What you're really here for is the walking. The Shinra building interiors, the reactor, the streets of the slums, the train graveyard — these are spaces built with a film's sense of scale, and the headset turns them into rooms you occupy. Eurogamer's VR coverage caught the same reaction I had: a steady 80fps on period hardware, and a visible jaw-drop at the Sector 7 plate reveal. The busy combat arenas are where the illusion gets thin — particle-heavy boss fights pack the frame with so much motion that newcomers lose the sense of where they are in the space. Easy mode is the move if you're here to sightsee rather than optimize a build.
+What you're really here for is the walking. The Shinra building interiors, the reactor, the streets of the slums, the train graveyard — these are spaces built with a film's sense of scale, and the headset turns them into rooms you occupy. Eurogamer's VR coverage captures the same reaction: a steady 80fps on period hardware, and a visible jaw-drop at the Sector 7 plate reveal. The busy combat arenas are where the illusion gets thin — particle-heavy boss fights pack the frame with so much motion that newcomers lose the sense of where they are in the space. Easy mode is the move if you're here to sightsee rather than optimize a build.
 
 ## Final Fantasy VII Remake VR performance demands a high-end GPU
 
