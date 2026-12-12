@@ -7,6 +7,16 @@ author: Richard
 category: news
 heroImage: /images/articles/top-vr-modding-news-2019-hero.jpg
 tags: ['2019', 'vr-modding', 'luke-ross', 'real-vr', 'gta-v', 'no-mans-sky', 'valve-index', 'knuckles', 'half-life-2', 'garrys-mod', 'vrmod', 'skyrim', 'vorpx', 'flat-to-vr']
+relatedPages:
+  - id: top-vr-modding-news-2018
+    kind: article
+    note: "2018's VR modding news — the year before the solo modder took over."
+  - id: top-20-vr-games-2019
+    kind: article
+    note: "Our 2019 VR games ranking — the standout releases of the same year."
+  - id: top-vr-modding-news-2020
+    kind: article
+    note: "2020's VR modding news — the next chapter in flat-to-VR modding."
 ---
 
 2018 proved the studios' official VR ports weren't going to kill the modders — they were going to become the raw material the community improved. In 2019, the flat-to-VR scene answered a different question: what happens when one dedicated modder decides to build the experience the studios won't?
