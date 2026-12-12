@@ -30,6 +30,11 @@ verdict: "A brief but brilliant puzzle adventure built on a recursive mechanic t
 heroImage: /images/games/a-fishermans-tale-vr-hero.jpg
 sources: "Research conducted via Wikipedia, Road to VR coverage (launch reporting and review), UploadVR review, Unreal Engine developer interview with Innerspace VR, AIXR award documentation, and Meta Store page. Assessment based on compiled critical consensus and gameplay footage."
 vrReleaseDate: 2019-01-22
+relatedPages:
+  - id: top-20-vr-games-2019
+    kind: article
+    note: "Ranked in our top 20 VR games of 2019 list."
+
 ---
 
 The first time you look down at the dollhouse on the table and see yourself staring back, already moving in perfect sync, something in your brain short-circuits in the best way. *A Fisherman's Tale* doesn't ease you into its central trick — it drops you straight into a recursive world where the lighthouse you're standing in exists inside a smaller model of itself, which exists inside an even smaller one, stretching upward and downward forever. It's a single idea, executed with such clarity that you wonder why nobody built a VR game around it sooner.

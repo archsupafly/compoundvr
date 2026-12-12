@@ -38,6 +38,9 @@ relatedPages:
   - id: best-vr-horror-games
     kind: article
     note: "Featured in our VR horror roundup."
+  - id: top-20-vr-games-2019
+    kind: article
+    note: "Ranked in our top 20 VR games of 2019 list."
 
 sources: "Research conducted via Wikipedia, Steam and PlayStation store pages, Road to VR, UploadVR, VG247, Pingle Studio porting notes, PICO Store, UEVR and VorpX documentation, and GameBanana / Nexus Mods community mod listings. Assessment is based on published platform details and community play reports."
 ---

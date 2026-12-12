@@ -39,6 +39,9 @@ relatedPages:
   - id: best-2000s-games-vr
     kind: article
     note: "Featured in our best 2000s VR roundup."
+  - id: top-20-vr-games-2019
+    kind: article
+    note: "Ranked in our top 20 VR games of 2019 list."
 
 sources: "Research conducted via PC Gamer, Rock Paper Shotgun, Dolphin VR community documentation, Dolphin XR and PrimedGun GitHub repositories (Nobbie248/PrimedGun), Reddit community reports (r/Dolphin_VR, r/Metroid, r/Vive, r/virtualreality), YouTube VR gameplay footage (Beardo Benjo, Gamertag VR, Vrified Games), Flat2VR Discord community knowledge, and ExplorXR coverage. Assessment is based on cross-referenced community consensus and PrimedGun release documentation through May 2026."
 ---

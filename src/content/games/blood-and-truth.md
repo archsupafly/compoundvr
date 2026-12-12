@@ -32,6 +32,11 @@ verdict: "A system-showcase blockbuster that turns your living room into a Londo
 vrReleaseDate: 2019-05-28
 heroImage: /images/games/blood-and-truth-vr-hero.jpg
 sources: "SIE London Studio product page and PlayStation Store listing (native PSVR, requires 2x PS Move controllers); Wikipedia for developer/publisher and 28 May 2019 release; OpenCritic (81 average, Strong, 87% critic recommend); Metacritic critic pull-quote; IGN verdict; UploadVR, GameSpot, ThisGenGaming, TechRadar, Mashable, Digitally Downloaded, Cultured Vultures and PlayStation Blog launch coverage; Goodbye Kansas Studios documentation on performance capture; YouTube VR coverage from PSVR Without Parole, Nathie, WishingTikal, JohnRiggs and Virtual Reality Oasis. No PC, Quest, PSVR2, mod, injector or emulator path exists — proprietary console-exclusive engine with no Windows build, confirmed via VRMods-List, PCVR Mods Hub and r/VRMods/r/UEVR sweeps."
+relatedPages:
+  - id: top-20-vr-games-2019
+    kind: article
+    note: "Ranked in our top 20 VR games of 2019 list."
+
 ---
 
 The first time you rack a shotgun by physically pumping it with two PlayStation Move controllers, then level it at a hired thug who actually flinches when you squeeze the trigger, the realization hits: *Blood and Truth* is not trying to evoke an action movie. It actually put you in one.

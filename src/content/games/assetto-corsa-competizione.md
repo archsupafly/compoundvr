@@ -35,6 +35,11 @@ heroImage: /images/games/assetto-corsa-competizione-vr-hero.jpg
 flatReleaseDate: 2019-05-29
 vrReleaseDate: 2019-05-29
 sources: "Kunos Simulazioni official documentation, Steam community reports and reviews, YouTube VR sim racing coverage (Beardo Benjo, Gamertag VR, Sim Racing channels), Flat2VR Discord sim racing discussions, community benchmark data on ACC VR performance across hardware tiers."
+relatedPages:
+  - id: top-20-vr-games-2019
+    kind: article
+    note: "Ranked in our top 20 VR games of 2019 list."
+
 ---
 
 # Assetto Corsa Competizione in VR: Authentic GT3 Atmosphere at a Price

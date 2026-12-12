@@ -30,6 +30,9 @@ relatedPages:
   - id: best-vr-rhythm-games
     kind: article
     note: "Ranked guide to the best rhythm games in VR, from Beat Saber to Samba de Amigo."
+  - id: top-20-vr-games-2019
+    kind: article
+    note: "Ranked in our top 20 VR games of 2019 list."
 sources: "Research conducted via Harmonix official announcements, Steam store page, YouTube VR gameplay footage (Beardo Benjo, Nathie, VR Grid), and community coverage from 2019 launch window."
 vrReleaseDate: 2019-03-07
 ---

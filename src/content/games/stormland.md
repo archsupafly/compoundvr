@@ -28,6 +28,11 @@ verdict: "Stormland's movement systems are among the best VR has seen, but shall
 vrReleaseDate: 2019-11-14
 heroImage: /images/games/stormland-vr-hero.jpg
 sources: "Research conducted via official Insomniac Games and Oculus store documentation, YouTube VR gameplay footage (Nathie, VR Grid, Gamertag VR), and retrospective critical coverage from the 2019 launch window. Assessment based on compiled community and critical consensus;"
+relatedPages:
+  - id: top-20-vr-games-2019
+    kind: article
+    note: "Ranked in our top 20 VR games of 2019 list."
+
 ---
 
 The first time you boost off a cliff face, catch an updraft, and surf across a bank of storm clouds in Stormland, you understand exactly what Insomniac was chasing. This is not a game about careful teleportation between static nodes, and it is not a seated experience with a gamepad. It is a game about momentum, verticality, and the specific fantasy of moving through an alien landscape like you actually belong there. That feeling — of genuine, unscripted freedom in three dimensions — is the best thing Stormland offers. It is also, unfortunately, about the only thing that fully works.

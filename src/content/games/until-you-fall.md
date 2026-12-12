@@ -28,6 +28,11 @@ verdict: "One of the most mechanically satisfying native VR combat experiences o
 heroImage: /images/games/until-you-fall-vr-hero.jpg
 sources: "Research compiled from Schell Games official documentation, Steam store page, UploadVR and Road to VR coverage (2019), YouTube VR gameplay footage (Beardo Benjo, Gamertag VR), and community reports from Reddit and Flat2VR Discord."
 vrReleaseDate: 2019-08-29
+relatedPages:
+  - id: top-20-vr-games-2019
+    kind: article
+    note: "Ranked in our top 20 VR games of 2019 list."
+
 ---
 
 The first time an armored knight brings a greataxe down toward your skull and you actually catch the blow on your blade, arms trembling in real space, something fundamental clicks about what VR melee combat can be. *Until You Fall*, out now on SteamVR for Rift, Vive, and Index, isn't interested in button-mashing abstraction. It wants your whole body in the room. Developed by Schell Games — a studio previously known for polished puzzle and educational VR titles — this is a native VR roguelite hack-and-slash that treats your motion controllers like actual weapons instead of glorified cursors.

@@ -31,6 +31,11 @@ heroImage: /images/games/ace-combat-7-vr-hero.jpg
 flatReleaseDate: 2019-01-18
 vrReleaseDate: 2019-01-18
 sources: "Research conducted via Reddit community reports (r/acecombat, r/virtualreality, r/MetaQuestVR), Nexus Mods UEVR documentation and Keton's compatibility patch notes, YouTube VR gameplay footage, and Flat2VR Discord community knowledge."
+relatedPages:
+  - id: top-20-vr-games-2019
+    kind: article
+    note: "Ranked in our top 20 VR games of 2019 list."
+
 ---
 
 # Ace Combat 7: Skies Unknown VR
