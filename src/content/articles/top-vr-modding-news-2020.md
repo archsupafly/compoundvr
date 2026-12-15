@@ -7,6 +7,16 @@ author: Richard
 category: news
 heroImage: /images/articles/top-vr-modding-news-2020-hero.jpg
 tags: ['2020', 'vr-modding', 'half-life-alyx', 'valve', 'workshop', 'luke-ross', 'real-vr', 'quest-2', 'standalone', 'vorpx', 'sidequest', 'flat-to-vr', 'pavlov', 'beat-saber']
+relatedPages:
+  - id: top-vr-modding-news-2019
+    kind: article
+    note: "2019's VR modding news — the year the solo modder took over."
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Our 2020 VR games ranking — the standout releases of the same year."
+  - id: top-vr-modding-news-2021
+    kind: article
+    note: "2021's VR modding news — the next chapter in flat-to-VR modding."
 ---
 
 The flat-to-VR scene had spent years proving that one determined modder could turn a beloved flat game into a headset experience. In 2020, Valve walked through the door the modders had been holding open — and the whole landscape shifted.
