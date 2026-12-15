@@ -35,6 +35,11 @@ history:
   - date: 2023-03-23
     note: "Original launch on Quest 2, Quest Pro, and Pico as a native VR title — no flat-screen version exists."
 sources: "Research drawn from UploadVR's Quest 2 review, The VR Grid's PSVR2 review, the official Ghost Signal launch announcement (GhostSignalVR), the Steam store page (app 2156770, VR Only), the PlayStation Store listing, and aggregated review pull-quotes (ShackNews, MIXED). No direct hands-on testing; assessment synthesized from release-era coverage and recorded reception."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 Most VR space games want your face pressed against the canopy, hands on the stick, living inside the cockpit. Ghost Signal does the opposite, and it's a better game for it. Fast Travel Games built this thing as a third-person "diorama" — your starship, the Aurora, sits in the middle of a floating battlefield you view from above and behind, like a commander leaning over a holographic war table. You run the whole fight from outside the ship, with your hands.

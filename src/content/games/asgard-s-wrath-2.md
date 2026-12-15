@@ -37,6 +37,11 @@ tier: S
 verdict: "The most ambitious single-player RPG on standalone VR — a 60+ hour god-scale epic that justifies a Quest on its own. The open world is thinner than the promise, but nothing else on standalone comes close."
 heroImage: /images/games/asgard-s-wrath-2-vr-hero.jpg
 sources: "Research compiled from the official Meta store listing and Meta developer blogs (Uncharted Rifts, player guide), Wikipedia (developer, engine, platforms, release date, reception, Sanzaru closure), Metacritic and OpenCritic aggregates, and reviews from IGN (10/10), UploadVR (3/5), Road to VR (hands-on), Forbes (comfort options), NPR, and Siliconera. Performance and comfort behavior verified against UploadVR's Quest 3/Quest 2 coverage and Forbes' comfort-options breakdown. No direct headset testing performed; sources are confined to this field."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 The first time Asgard's Wrath 2 lifts you out of your mortal body and floats you up into the sky to rebalance a giant set of scales, you understand where the budget went. This isn't a tech demo strapped to a headset. It's a 60-hour action RPG that lives entirely on a standalone Quest — no PC, no cable, no "wait while it compiles shaders." You buy it on the store, you install it, and you're standing in the sand.

@@ -32,6 +32,11 @@ history:
   - date: 2024-01-15
     note: "PSVR2 port launched (after delays from Oct 2023 / Dec 2023 targets); later patched to resolve launch technical issues."
 sources: "Steam store page (app 843390) and DLC (app 3305800); UploadVR, Road to VR, and MIXED-NEWS reviews; YouTube coverage from Beardo Benjo, Gamertag VR, PSVR Without Parole, Jammyhero, and Matteo311; Vertigo Wiki (Fandom) and VR & AR Wiki. Assessment based on published reviews and gameplay footage."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 I spent a Sunday afternoon in Vertigo 2 with a rifle that reloads by sliding a panel, a pistol that spins open like a revolver, and a shotgun that demands I pump it like I mean it. After an hour I realized I wasn't thinking about the controls at all — my hands just knew. That's the whole game in one sentence: it respects the headset enough to make every gun a small physical idea, and then it gets out of your way.

@@ -34,6 +34,11 @@ tier: A
 verdict: "A native VR board game that plays best with friends across the table, with the physicality that made Demeo special — just don't expect a deep solo campaign or a generous unlock grind."
 heroImage: /images/games/demeo-battles-vr-hero.jpg
 sources: "Research drawn from Resolution Games' official Demeo Battles pages, the Steam store listing (app 1969310), the Meta Quest store page, UploadVR's launch review and PSVR2 launch coverage, Wargamer and Mixed-News reviews, and pcvrcentral's per-game page. Hands-on gameplay and reception context from VR YouTube coverage including Beardo Benjo, Matteo311, 6DOFReviews, A Wolf in VR, UrGamingTechie, and Live Open Mike."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 ## You're reaching into a tabletop, not a screen

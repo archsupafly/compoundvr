@@ -28,6 +28,11 @@ tier: A
 verdict: "Synapse turns PSVR2 eye-tracking into a real weapon — look at a target, grab it with your mind, and gun down the rest. It's short and stylized, but for PSVR2 owners it's one of the headset's essential shooters."
 heroImage: /images/games/synapse-vr-hero.jpg
 sources: "PlayStation Store page and nDreams launch announcement for platform, route, and premise; Wikipedia for release date, developer, eye-tracking mechanic, and Revelations skill-tree structure; Road to VR, Creative Bloq, and The VR Grid reviews for reception and framing; YouTube PSVR2 launch-window coverage and a r/PSVR community review thread for completion-time and standing evidence."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 I looked at the man, and his head came off. Not from a bullet — from my mind. In Synapse, that isn't a cutscene or a quick-time event. That's just what happens when you look at someone hard enough and decide they're done.

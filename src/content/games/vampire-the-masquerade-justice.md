@@ -40,6 +40,9 @@ relatedPages:
   - id: vampire-the-masquerade-bloodlines-2
     kind: game
     note: "The sequel — World of Darkness RPG in VR via UEVR"
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
 ---
 
 I spent a night in Venice with a crossbow bolted to my forearm and a body pressed against a wall — because that's what Justice asks of you in its first ten minutes. Vampire: The Masquerade – Justice doesn't ease you in. You're a Banu Haqim assassin, the bloodline built for killing, and the headset puts you inside that role before the tutorial finishes explaining itself.

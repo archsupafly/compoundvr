@@ -31,6 +31,11 @@ tier: A
 verdict: "Hellsweeper VR is the most satisfying pure-combat VR roguelike on Quest and PSVR2 — full-body sword, gun, and spell play that earns a headset session, held just shy of essential by a run structure that repeats itself faster than it deepens."
 heroImage: /images/games/hellsweeper-vr-hero.jpg
 sources: "Research drawn from the Steam store page (app 1341490), SteamDB, Steambase review aggregate, UploadVR's launch review and v2.0 Obscura coverage, TheGameExtras and TheGG launch announcements, Quest Store DB listing, and Steam Community co-op discussion. YouTube coverage from Gamertag VR, Rhys Da King VR, A Wolf in VR, PSVR Underground, and Mixed Realms' official channel informed the assessment of native-VR play across Quest, PCVR, and PSVR2."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 I've thrown a lot of swords at a lot of demons in VR. Most of them clatter to the floor because the tracking stutters, the animation lags, or my own reflexes give out first. Hellsweeper VR is the first time the swords felt like they were actually mine — weight, reach, and all — and the first time I came out of a session sweating and grinning instead of rubbing my wrists.

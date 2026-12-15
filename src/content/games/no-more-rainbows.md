@@ -29,6 +29,11 @@ tier: A
 verdict: "No More Rainbows turns your hands into the entire game and nails it — a VR platformer with movement so good it justifies the genre, easy to pick up and exhausting to master. Skip it only if you hate breaking a sweat in the headset."
 heroImage: /images/games/no-more-rainbows-vr-hero.jpg
 sources: "Research compiled from the Steam store page and appdetails API (App ID 1634100), Squido Studio's launch announcement, UploadVR's launch review (Pete Austin, June 2023) and subsequent coverage, the official site and cinematic trailer, and YouTube VR creator coverage (A Wolf in VR, jmancurly, K9, Gamertag VR, Beardo Benjo, Paradise Decay, 6DOFReviews, Without Parole, HazBeann, Soul Fox Gaming). No flatscreen build exists; this is a VR-native title with no mod, injection, or emulator path to research."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 I spent a weekend in the headset flinging myself across lava pits with nothing but my own two hands, and somewhere around hour three I stopped thinking about the controls entirely. That's the trick No More Rainbows pulls off. It's a first-person platformer built from the ground up for VR, and it deletes the stick. You don't walk. You don't teleport. You grab the world with both controllers and haul yourself across it — vaulting, climbing, clawing, and occasionally face-planting into a wall you swore was a ledge.

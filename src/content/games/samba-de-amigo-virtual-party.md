@@ -28,6 +28,11 @@ tier: A
 verdict: "A joyful, physical rhythm game that turns two controllers into maracas and nails the solo experience — the online party features are thinner than a game this social deserves, but the core beat is SEGA at its most playful."
 heroImage: /images/games/samba-de-amigo-virtual-party-vr-hero.jpg
 sources: "Research compiled from SEGA's launch press release (Anime News Network, 2023-10-12), the Meta Horizon Store listing, UploadVR's review and producer interview, Press Play Media's review, QuestStoreDB compatibility and aggregate rating data, Alt Lab VR's listing, and player reports from the r/OculusQuest community."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 There's a specific kind of ridiculous joy in standing in your living room, holding two controllers like maracas, and absolutely committing to a Lady Gaga song at full volume. Samba de Amigo: Virtual Party is the first time SEGA's maraca-shaking rhythm series has come to VR — and it turns out the maraca fantasy was always a VR fantasy waiting to happen.

@@ -32,6 +32,11 @@ heroImage: /images/games/portal-2-vr-hero.jpg
 flatReleaseDate: 2011-04-19
 vrReleaseDate: 2022-04-01
 sources: "- Portal 2 VR Mod GitHub repository (github.com/Gistix/portal2vr) - Flat2VR Discord community knowledge and playtesting reports - YouTube coverage from Beardo Benjo, Gamertag VR, and VR enthusiasts demonstrating gameplay - Steam Community guides for Portal 2 VR mod installation and troubleshooting - Source VR Mod Team development updates and feature documentation - Portal 2 Steam Workshop community content compatibility reports"
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 The first time I stepped through a portal I placed myself, I stopped breathing for half a second. On a monitor, a portal transition is a neat visual trick. In VR, your brain treats it like actual teleportation — a hole in space that ends somewhere impossible. I stood in Aperture Science, pointed the portal gun at a wall, and felt like I'd been handed the actual device from the game.

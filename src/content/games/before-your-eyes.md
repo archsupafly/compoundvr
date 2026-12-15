@@ -34,6 +34,9 @@ relatedPages:
   - id: top-20-psvr2-launch-titles
     kind: article
     note: "PSVR2 launch title ranked in the top 20"
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
 ---
 
 I spent a Tuesday night on a ferryboat in the afterlife, and the only thing I did was blink. Before Your Eyes is the kind of game that sounds like a gimmick until you're in the headset — then it becomes one of the most genuinely moving things I've done in VR this generation.

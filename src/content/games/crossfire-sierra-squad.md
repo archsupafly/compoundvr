@@ -32,6 +32,11 @@ tier: B
 verdict: "A content-stuffed arcade military shooter that nails the feel of VR gunplay even though its AI and level design never grow up. Buy it for the co-op chaos and the pile of weapons, not for tactical depth."
 heroImage: /images/games/crossfire-sierra-squad-vr-hero.jpg
 sources: "Smilegate newsroom launch announcements, Gematsu launch report (2023-07), Steam and PlayStation store pages, The VR Grid full review, PlayStation Universe and PlayStation Fanatic reviews, plus launch-window YouTube coverage from Gamertag VR, PSVR Without Parole, and habie147. Assessment based on documented native-VR build behavior and recorded reception; no direct hands-on testing."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 ## Crossfire: Sierra Squad shows up loud and doesn't apologize

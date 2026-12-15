@@ -39,6 +39,11 @@ history:
   - date: 2024-07-25
     note: "7DVR v3.0 adds support for 7 Days to Die 1.0"
 sources: "Research compiled from Wikipedia (release history), whatistheengine.com (Unity engine confirmation), The Fun Pimps community modding thread, 7DVR Nexus Mods page and GitHub release repos (7DVR_v1.0_Releases, 7DVR_v2.0_Releases), and YouTube VR coverage (JaWoodle, Beardo Benjo, 2CentsPlus, S.F. Sorrow, Gornos)."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 I spent a horde night in 7 Days to Die with a plank in my hand and a wall I'd nailed together myself at my back. When the first zombie hit the fence I'd built by reaching out and snapping each support into place, it didn't feel like a survival game loading an encounter — it felt like something was trying to get into my house.

@@ -36,6 +36,9 @@ relatedPages:
   - id: best-vr-horror-games
     kind: article
     note: "Featured in our VR horror roundup."
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
 
 sources: "Research compiled from the Arizona Sunshine 2 Wikipedia entry, Steam and PlayStation store pages, the SideQuest listing, the VRAR Wiki, Road to VR and UploadVR reviews, the TechRadar review, The VR Nexus launch review, and launch-era YouTube coverage (Without Parole, Rhys Da King VR, CyberStuffXR, Cas and Chary XR, VoodooDE VR, Switch Heads)."
 ---

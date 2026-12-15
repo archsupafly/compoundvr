@@ -31,6 +31,9 @@ relatedPages:
   - id: best-2000s-games-vr
     kind: article
     note: "Featured in our best 2000s VR roundup."
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
 
 sources: "Research conducted via fholger GitHub repository and releases, UploadVR coverage, DSOGaming mod announcement, YouTube VR gameplay footage (multiple channels), Reddit community reports (r/VRGaming, r/virtualreality), and Flat2VR Discord community knowledge."
 flatReleaseDate: 2007-11-13

@@ -37,6 +37,9 @@ relatedPages:
   - id: top-20-psvr2-launch-titles
     kind: article
     note: "PSVR2 launch title ranked in the top 20"
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
 ---
 
 I almost missed the first scare because I was too busy lining up a headshot, and honestly that's the whole deal with Switchback VR in one careless moment. Supermassive built a rollercoaster that periodically stops being a rollercoaster so you can shoot the monsters off the track. You are not exploring a haunted house. You are being dragged through one at speed with a gun in your hand, and that is exactly the kind of dumb, specific fun this headset is for.

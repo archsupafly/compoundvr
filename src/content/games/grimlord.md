@@ -31,6 +31,11 @@ tier: A
 verdict: "Grimlord is the real deal for VR melee — a dark fantasy Soulslike you fight with your hands, with enough world and depth to keep you in the Lonely Mountains for dozens of hours. The combat has seams and the studio is small, but if you want to swing a sword in VR against something that fights back, this is one of the best options on the platform."
 heroImage: /images/games/grimlord-vr-hero.jpg
 sources: "Steam store page (app 1910860), UploadVR full-release and App Lab reports, SteamDB patch notes (build 16802187, 19 Dec 2024), thegameextras engine/platform listing, YouTube VR coverage (habie147, A Wolf in VR, Virtual Insider physics-melee roundup, 40-hour PCVR review), r/grimlord community discussion, IsThereAnyDeal and HowLongToBeat for scope figures."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 The first time a boss in Grimlord knocked my sword clean out of my hand mid-swing, I stopped thinking about Soulslike checklists and started thinking about how to get my weapon back before the next blow landed. That moment — the panic, the reach, the scramble — is the entire pitch. This isn't a flat game wearing a VR skin. It was built for the headset from the first line of code, and the melee is the reason you put it on.

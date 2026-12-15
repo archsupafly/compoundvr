@@ -32,6 +32,9 @@ relatedPages:
   - id: best-2000s-games-vr
     kind: article
     note: "Featured in our best 2000s VR roundup."
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
 
 flatReleaseDate: 2003-09-16
 vrReleaseDate: 2023-12-23

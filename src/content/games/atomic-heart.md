@@ -41,6 +41,9 @@ relatedPages:
   - id: luke-ross-real-vr-games
     kind: article
     note: "All 53 R.E.A.L. VR games ranked by release date"
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
 ---
 
 I didn't expect to fall for Atomic Heart in VR. Mundfish's retro-Soviet shooter launched flat in early 2023 to a messy, divisive reception — a gorgeous world, baffling pacing, a story that lost the thread somewhere around the midpoint. Two and a half years later, a community UEVR plugin showed up that turns the whole thing into a first-person, full-motion-controls experience. I spent a weekend inside it. Here's what actually happened.

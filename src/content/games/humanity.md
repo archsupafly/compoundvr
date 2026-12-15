@@ -34,6 +34,11 @@ sources: "Research drawn from the official HUMANITY VR support page (humanity.ga
 history:
   - date: 2024-03-14
     note: "Meta Quest 2 / Quest 3 / Quest Pro standalone release — VR support extended to wireless standalone headsets with no PC required."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 ## The dog, the diorama, and the marching horde

@@ -30,6 +30,11 @@ tier: B
 verdict: "Journey to Foundation is a committed, Asimov-faithful narrative VR adventure that earns its time through sharp writing, real choice weight, and natural hand interaction — but gimmicky mental powers, flat gunplay, and a drab late-2023 presentation make it a recommendation with caveats, not a must-play."
 heroImage: /images/games/journey-to-foundation-vr-hero.jpg
 sources: "Steam store page (app 2950330), PlayStation Store concept page, Meta Quest store listing, Pico store listing, UploadVR review and PC VR release-date coverage, launch press materials, developer X account @TheFoundationVR, Gematsu listing, SteamDB player charts, and YouTube coverage from Gamertag VR, Gotcha VR, Reality Phase, and other VR channels."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 ## You're a spy inside Asimov's Foundation

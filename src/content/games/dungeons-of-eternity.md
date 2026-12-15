@@ -33,6 +33,11 @@ history:
   - date: 2025-09-11
     note: "SteamVR (PCVR) launch brought the game to PC headsets with visual upgrades (real-time lighting, volumetric effects, ambient occlusion) and cross-play plus cross-save with Quest."
 sources: "UploadVR (launch review and SteamVR launch coverage), Road to VR 2023 awards, GamingTrend scored review, VRAR Wiki (release dates, platforms, update history, PC requirements), Othergate official update notes, and the Steam store listing."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 I spent a run in Dungeons of Eternity the way it's meant to be played: back against a cold stone wall, a sword in my right hand and a throwing axe in my left, watching a skeleton wind up a swing I could actually read because the weapon physics don't cheat. When I knocked its blade aside and drove mine through its ribs, the body didn't pop out of existence with a particle puff. It folded. That single motion is the whole pitch.

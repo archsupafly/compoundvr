@@ -34,6 +34,11 @@ history:
   - date: 2025-06-26
     note: "PSVR2 native port released, completing multiplatform coverage alongside PCVR and Quest."
 sources: "Steam store page (app 819190) and Steam appdetails API for release date/developer; official site undeadcitadel.com for weapon and combat description; Dark Curry June 2023 press release for launch and platform plans; games.gg for PSVR2 date; YouTube VR coverage (Beardo Benjo, Gamertag VR, habie147, MrSurviv0r, vrgamerdude, Lost In Character) for combat-impression evidence; r/VRGaming thread for community standing against Blade & Sorcery. No direct testing performed."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 The first time I properly connected with a zombie's skull in Undead Citadel, I felt it in my shoulder the next morning. Not because something was wrong — because the game makes you earn every kill with an actual swing, and after twenty minutes of holding a battering ram of a warhammer overhead, your delts remember the session. This is a game that treats your arms as the weapon system, not as a mouse click with extra steps.

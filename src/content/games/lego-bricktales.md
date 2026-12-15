@@ -28,6 +28,11 @@ tier: B
 verdict: "A charming, well-built Quest puzzler that turns LEGO construction into a hands-on VR ritual — just don't expect a deep world or a free-build sandbox to keep you past the six-hour story."
 heroImage: /images/games/lego-bricktales-vr-hero.jpg
 sources: "Wikipedia (Lego Bricktales — dates, platforms, engine, Metacritic aggregates); Road to VR review by Scott Hayden, 2023-12-06 (scores and comfort settings block); Thunderful press release, 2023-09-27; Meta blog launch post; Meta Store listing; YouTube VR coverage including Gamertag VR, Tetiana Discovers, DyadVR, Goosey Goggles, VoodooDE VR, Gotcha VR, ThisKory, and Ready Player Rick."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 ## Sitting cross-legged with a LEGO diorama

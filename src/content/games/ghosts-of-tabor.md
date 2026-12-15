@@ -32,6 +32,11 @@ tier: A
 verdict: "Ghosts of Tabor is the most committed VR extraction shooter you can strap into — physically demanding, brutally unfair at times, and impossible to put down if the genre is in your blood. Go in with friends and accept that the wipes will hurt."
 heroImage: /images/games/ghosts-of-tabor-vr-hero.jpg
 sources: "Official Ghosts of Tabor Steam store listing (VR support specifics), Combat Waffle Studios and the official game site, UploadVR's Quest store relaunch coverage, Wikipedia (Combat Waffle Studios), SteamDB, and VR YouTube coverage from dedicated Quest channels (TimelessVR, MERPTV, Joey14M, Whiteout). Assessment drawn from the documented native VR implementation and recorded community engagement."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 The first time I died in Ghosts of Tabor, I wasn't dropped by a sniper or ganked by a coordinated squad. I panicked, fumbled a magazine swap with both hands while crouched behind a rusted container, and a scav put two rounds through the gap before I'd seated the mag. I lost everything I'd carried in — and I immediately queued another raid. That's the whole game in one stupid, glorious, infuriating moment.

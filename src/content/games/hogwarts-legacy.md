@@ -35,6 +35,9 @@ relatedPages:
   - id: luke-ross-real-vr-games
     kind: article
     note: "All 53 R.E.A.L. VR games ranked by release date"
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
 ---
 
 I walked into the Great Hall in VR and stopped dead. Not because of a quest marker or a cutscene — because the ceiling is painted with stars and they're actually above me, and the four house tables stretch out far enough that my brain quietly accepted I was standing in Hogwarts. That's the moment Hogwarts Legacy stops being a game I'm playing and becomes a place I'm standing in.

@@ -28,6 +28,11 @@ tier: S
 verdict: "Nexus is the Assassin's Creed VR fans waited a decade for — a complete, hand-tracked campaign that makes the parkour and the blade feel physical. Twenty hours across Ezio, Kassandra, and Connor, Quest-only, and the best reason to own the headset since it launched."
 heroImage: /images/games/assassins-creed-nexus-vr-hero.jpg
 sources: "Ubisoft official pages and Accessibility & Comfort Feature Manual, Meta Quest store listing, and launch-era reviews from UploadVR, TechRadar, Android Central, IGN, Shacknews, and GamingTrend."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 I stepped off the edge of a Florentine rooftop, arms out, and fell. Not a cutscene fall — my own fall, my body committing to the leap before my brain caught up. Ezio's shoulders rolled, the hidden blade caught the haystack, and I was still standing in my living room grinning like an idiot. That's the pitch for Assassin's Creed Nexus VR in one motion: a decade of watching these jumps from a couch, now something my body actually does.

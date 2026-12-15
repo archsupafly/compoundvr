@@ -35,6 +35,9 @@ relatedPages:
   - id: top-20-psvr2-launch-titles
     kind: article
     note: "PSVR2 launch title ranked in the top 20"
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
 ---
 
 For thirty years, racing games have asked you to judge speed and distance on a flat rectangle. Gran Turismo 7 on PSVR2 ends that argument. I settled into the cockpit at Trial Mountain, glanced left at the driver who'd just overtaken me, and watched his rear tire flex as he powered out of the corner — a thing you simply cannot read on a television. That single glance is the whole pitch.

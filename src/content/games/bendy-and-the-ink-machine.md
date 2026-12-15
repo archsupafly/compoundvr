@@ -40,6 +40,11 @@ history:
     note: "Original review published for Team Beef's BendyVR, the first full 6DOF VR mod for Bendy and the Ink Machine."
   - date: 2026-10-27
     note: "Updated for InkVR's release. InkVR supersedes Team Beef's BendyVR as the working PCVR mod on current Steam builds; article revised to reflect the current install path, controls, and compatibility status."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 There is a specific kind of dread that only kicks in when you can look down and see your own cartoon gloves. I played Bendy and the Ink Machine flat, and the studio always felt like a diorama I was watching through glass. Team Beef's BendyVR first broke that glass in early 2023 with full 6DOF VR, and InkVR now supersedes it as the working PCVR path — putting Henry's oversized shoes under your feet and his ink-stained hands at the end of your arms.

@@ -35,6 +35,9 @@ relatedPages:
   - id: best-2000s-games-vr
     kind: article
     note: "Featured in our best 2000s VR roundup."
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
 
 sources: "Research conducted via fholger GitHub repository (farcry_vrmod), official Far Cry VR manual (farcryvr.de), Flat2VR Discord community knowledge, YouTube VR gameplay footage, and Reddit community reports (r/Vive, r/VRGaming)."
 flatReleaseDate: 2004-03-23

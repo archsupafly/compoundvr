@@ -9,6 +9,9 @@ listicle: true
 heroImage: /images/articles/top-35-vr-games-2023-hero.jpg
 tags: ['vr-games', '2023', 'psvr2', 'quest-3', 'vr-mods', 'year-in-review']
 relatedPages:
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Our 2022 VR games ranking — the year modding went pro."
   - id: top-vr-modding-news-2023
     kind: article
     note: "The year's biggest VR modding news: UEVR, REFramework, ports, and tooling."

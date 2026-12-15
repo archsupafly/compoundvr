@@ -32,6 +32,11 @@ tier: A
 verdict: "A genuinely unique VR puzzle-mystery: you're inside the mansion, physically working the puzzles, with ghost performances that exist nowhere else in VR. Finicky grabbing and no puzzle-reset sting, but this is a confident recommendation for anyone who likes a good haunted whodunnit."
 heroImage: /images/games/the-7th-guest-vr-hero.jpg
 sources: "Research compiled from UploadVR review ('A Specter At The Feast'), The VR Grid spec sheet, Road to VR launch notice, and YouTube VR coverage from Gamertag VR, Beardo Benjo, and Without Parole. Assessment based on recorded review evidence and the game's documented VR design; no direct hands-on testing performed."
+relatedPages:
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Ranked in our top 35 VR games of 2023 list."
+
 ---
 
 I stepped into Henry Stauf's mansion expecting a nostalgia trip. What I got was the only VR experience I've had where the dead people felt more present than the furniture.
