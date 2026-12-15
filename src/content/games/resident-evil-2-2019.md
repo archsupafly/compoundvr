@@ -34,6 +34,9 @@ relatedPages:
   - id: best-vr-horror-games
     kind: article
     note: "Featured in our VR horror roundup."
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
 
   - id: best-n64-games-vr
     kind: article

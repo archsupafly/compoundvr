@@ -35,6 +35,11 @@ history:
   - date: 2022-08-18
     note: "Cozy update added new gun parts, enemies, levels, and a beta co-op campaign."
 sources: "Steam store page (app 1931240), Wikipedia (Mothergunship spinoff announcement and release), SteamDB info page, and launch-era YouTube VR review coverage (Matteo311, 6DOFReviews, Levethian7, Bandanner). Press quotes carried on the Steam page from Screen Rant, Android Central, and COGconnected."
+relatedPages:
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
+
 ---
 
 I spent a Tuesday night in the headset building a pistol that shoots lightning out of one barrel and shotgun pellets out of the other, then immediately got swarmed by a wall of bullets and had to limbo under them like an idiot. Twenty minutes later I was still grinning. MOTHERGUNSHIP: FORGE doesn't ask you to be good at VR — it asks you to be willing to move, and rewards the willingness with a gun-crafting toybox that's worth the price of admission on its own.

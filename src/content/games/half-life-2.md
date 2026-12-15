@@ -38,6 +38,9 @@ relatedPages:
     note: "Featured in our best 2000s VR roundup."
   - id: top-10-vr-games-2015
     kind: article
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
 ---
 
 The phrase gets thrown around a lot in VR: "it's like playing it for the first time again." Usually that's just enthusiasm talking. But the Half-Life 2 VR mod actually delivers on the promise. It doesn't merely adapt a classic—it transports you back to 2004, when this game rewired what first-person shooters could be, only now you're physically standing inside it. The time machine metaphor isn't hype here. It's literal: you're experiencing a twenty-year-old game through technology that didn't exist when it was made, and the dissonance somehow collapses into something that feels both familiar and newly possible.

@@ -35,6 +35,11 @@ tier: B
 verdict: "Hubris is the best-looking VR world you can physically move through, and the swimming and climbing alone justify the headset time — but shallow gunplay and dumb AI mean it's a beautiful ride, not a great shooter. Play it for the place, not the fight."
 heroImage: /images/games/hubris-vr-hero.jpg
 sources: "Hubris research file (editorial/research/hubris.research.md). Primary facts drawn from Road to VR (PC VR review, comfort table, Dec 7 2022 release), UploadVR (release date, Quest/PSVR2 ports, Update 1.2, Arena mode 3.0), The VR Grid (PC and PSVR2/Quest pages), VR/AR Wiki platform overview, SteamDB patch notes (1.2, 2.0, Index controls), PlayStation Blog Arena update (Feb 2024), Viveport blog (Vive XR Elite), Pico store listing, Virtual Grip PSVR2 review, OpenCritic/Metacritic aggregate pages, Nexus Mods hub, and r/PSVR community threads on comfort/reprojection."
+relatedPages:
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
+
 ---
 
 The first time I dropped into Hubris's alien ocean, I actually swam. Not "held a stick and watched my avatar paddle" — I pulled both arms through cold blue water, kicked toward a glowing reef, and felt the quiet panic of running out of air before I broke the surface. That single minute is why this game exists. Cyborn built a VR world you move through with your whole body, and for a Belgian animation studio's first swing at a full-scale VR title, the result is a stunner that keeps almost, but not quite, living up to its own looks.

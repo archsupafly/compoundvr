@@ -47,6 +47,9 @@ relatedPages:
   - id: luke-ross-real-vr-games
     kind: article
     note: "All 53 R.E.A.L. VR games ranked by release date"
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
 ---
 
 I stood on a rooftop in Night City, looked up, and forgot I was wearing a headset for about four seconds. A holographic billboard flickered, a hovercar scraped past, and then I glanced down at my own two hands — they were there, gripping the railing — and the spell broke. Those four seconds were enough. Cyberpunk 2077 wants to be inside your head, and the CyberpunkVR Port finally puts you inside the city for real.

@@ -43,6 +43,9 @@ relatedPages:
   - id: luke-ross-real-vr-games
     kind: article
     note: "All 53 R.E.A.L. VR games ranked by release date"
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
 ---
 
 I stepped out of the Stranded Graveyard and into Limgrave, and for the first time in a hundred hours with this game, I was standing in it instead of watching a puppet from behind.

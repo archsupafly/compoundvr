@@ -30,6 +30,11 @@ tier: B
 verdict: "Espire 2 is the closest VR has come to a Metal Gear Solid fantasy, a room-scale stealth sandbox with real physicality, yet weak enemy AI and launch-era roughness keep it a recommend-with-caveats pickup for stealth VR fans rather than a must-own showcase."
 heroImage: /images/games/espire-2-vr-hero.jpg
 sources: "Assessment based on launch-era coverage and reviewer experience (GamingTrend, TheVRGrid, YouTube VR channels Beardo Benjo, Gamertag VR, A Wolf in VR, 6DOFReviews, Meta Quest Central), the Meta Quest Store listing, the vrdb.app platform/mode listing, and the Nov 17 2022 launch press release (gamespress.com). No direct hands-on testing performed."
+relatedPages:
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
+
 ---
 
 There's a specific moment in Espire 2 where you crouch behind a shipping container, peek the corner with your actual head, and watch a guard patrol past in room scale, and for about ten seconds the pitch finally lands. This is Metal Gear Solid in VR. The rest of the game is the fight to keep that feeling alive.

@@ -38,6 +38,9 @@ relatedPages:
   - id: top-20-psvr2-launch-titles
     kind: article
     note: "PSVR2 launch title ranked in the top 20"
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
 ---
 
 I've paddled a lot of virtual water in my time in the headset, and most of it looks like a screensaver with current. Then I launched Kayak VR: Mirage, pushed off from an Antarctic shoreline, and sat there for a full minute just taking in the size of the ice behind me. The scale is wrong in the best way — meaning it's right, and my brain believed it. That's the whole pitch in one frozen moment: this is what a kayak actually feels like, not what a trailer tells you it feels like.

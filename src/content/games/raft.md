@@ -35,6 +35,11 @@ modDownload:
   label: "Download Raft VR Mod"
   note: "Created by DrBibop"
 sources: "RaftVR mod page and download (raftmodding.com/mods/raftvr), RaftModding loader and Extra Settings API documentation, DrBibop's RaftVR GitHub repository, PCVR Central RaftVR listing, Flat2VR community support channel, and YouTube VR coverage including Gamertag VR and Paradise Decay."
+relatedPages:
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
+
 ---
 
 I spent a weekend on a four-by-four plank of wood in the middle of the ocean, and the part I can't stop thinking about is the hook. In flat Raft you click a piece of debris floating by and your character lobs a grappling hook at it. In VR, you actually wind up and throw it. The first time a plastic barrel came sailing toward me and I snapped the line in by yanking the controller back, I laughed out loud. That one motion — aiming, throwing, reeling — is the entire game in miniature, and it feels like it was always meant to be played this way.

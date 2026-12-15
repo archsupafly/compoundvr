@@ -36,6 +36,9 @@ relatedPages:
   - id: luke-ross-real-vr-games
     kind: article
     note: "All 53 R.E.A.L. VR games ranked by release date"
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
 ---
 
 Standing on the ramparts of Undead Burg and looking down at the Kiln for the first time, I finally understood why people bother with VR mods for games this old. The architecture of Lordran — those impossible spires, the cathedral-sized hollows, the sheer verticality of Blighttown — was always impressive on a monitor. In a headset, at true scale, it's genuinely humbling. You don't just see the world. You feel small inside it.

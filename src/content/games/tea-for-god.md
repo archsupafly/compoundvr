@@ -32,6 +32,11 @@ tier: A
 verdict: "The holodeck trick is real: Tea For God lets you walk endless impossible corridors using nothing but your own feet in a normal-sized room, and that locomotion alone is worth the price for any roomscale obsessive. The arcade shooting wrapped around it is thin and repetitive, but the walking is something you can't get anywhere else."
 heroImage: /images/games/tea-for-god-vr-hero.jpg
 sources: "Research conducted via the Steam store page (app 1764400), UploadVR's full-release coverage, void room's developer press kit, and YouTube VR creator coverage (Gamertag VR, A Wolf in VR, BrainFizz VR, Matteo311, 6DOFReviews, Reality Remake). Assessment based on the documented native VR implementation and creator reception."
+relatedPages:
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
+
 ---
 
 The first time it clicks, you are not playing a game about walking — you are walking. I paced a straight line across my living room, turned a corner that should have put me through the wall, and kept going for what felt like a city block. My play space is a rectangle I can cross in six steps. Tea For God quietly rebuilt the laws of geometry so that six steps becomes a loop that never ends, and my feet did all the traveling. No thumbstick glide. No teleport hop. Just me, moving, inside a room that lies to itself.

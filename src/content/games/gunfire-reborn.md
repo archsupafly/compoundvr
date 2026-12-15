@@ -37,6 +37,11 @@ modDownload:
   label: "Download Gunfire Reborn VR Mod"
   note: "Created by xPrinny (Astienth fork maintains updates)"
 sources: "GunfireRebornVRMod by xPrinny (GitHub) and the Astienth fork releases, PCVR Central mod listings, Nexus Mods, the PCVR Mods Installer Hub README, the r/GunfireReborn mod-release thread, and VR gameplay coverage from Eurogamer's Ian's VR Corner, Gamertag VR, SteveKnows, and Laserfights."
+relatedPages:
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
+
 ---
 
 I've died in Gunfire Reborn more times than I care to count. In the headset, a pistol literally in my hand, those deaths hit different — every clean headshot is mine, every stupid flank is on me. The flat game was already a slick, stylized roguelite shooter; this VR mod doesn't just port it, it puts the gun in your grip and lets you lean around cover like you mean it.

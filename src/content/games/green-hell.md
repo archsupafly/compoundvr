@@ -34,6 +34,9 @@ relatedPages:
   - id: best-vr-horror-games
     kind: article
     note: "Featured in our VR horror roundup."
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
 
 sources: "Steam store listing (store.steampowered.com/app/1782330), Incuvo official site (greenhellvr.com), UploadVR Quest and PC reviews and 2026 roadmap piece, Finger Guns and GamingTrend PSVR2 launch reviews, and YouTube VR coverage from VRelity, EddieVR, MrNix, VR ManCave, and WiseTheCreator. Assessment based on published reviews and creator gameplay footage, not direct testing."
 history:

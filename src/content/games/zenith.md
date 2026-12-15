@@ -30,6 +30,11 @@ tier: B
 verdict: "Zenith is the closest thing VR has to living inside an anime MMO — real sword swings, gliding, and a persistent online world you share with other players. The magic is real, but the world is thinner than a flat MMO and the grind is constant, so it's a must-try for VR MMO fans and a cautious recommendation for everyone else."
 heroImage: /images/games/zenith-vr-hero.jpg
 sources: "Wikipedia (Zenith: The Last City), Steam store page, official zenithmmo.com, Road to VR launch coverage, UploadVR reporting, Mixed News, and YouTube VR gameplay footage from the official Zenith: Nexus channel, ZstormVR, and Clueless Dad Gamer. VR-native title — no mod, framework, or injection path applies."
+relatedPages:
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
+
 ---
 
 I've wanted a VR MMO since I first put on a headset and realized every game I loved was a lonely single-player box. Zenith is the first one that actually shipped and let me swing a sword with my own arms.

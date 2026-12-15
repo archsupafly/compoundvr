@@ -36,6 +36,9 @@ relatedPages:
   - id: top-20-psvr2-launch-titles
     kind: article
     note: "PSVR2 launch title ranked in the top 20"
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
 ---
 
 The first walker I killed in Retribution went down to a rusted screwdriver, and I felt the tip catch on bone before it slid through. That half-second of resistance is the whole reason this series matters in VR. Skydance didn't bolt a headset onto a flat game — they built a melee system where stabbing, choking, and cracking skulls is the verb, and your arm is the weapon. Chapter 1 earned its spot on every best-of-VR list because of that feel. Chapter 2 hands you the same toolset, turns the city up, and introduces a man with an axe who wants you dead.

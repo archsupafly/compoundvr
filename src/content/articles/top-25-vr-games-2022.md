@@ -13,6 +13,16 @@ tags:
   - pcvr
   - quest
 heroImage: /images/articles/top-25-vr-games-2022-hero.jpg
+relatedPages:
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Our 2021 VR games ranking — the year VR's second mainstream wave hit."
+  - id: top-vr-modding-news-2022
+    kind: article
+    note: "2022's VR modding news and releases, year in review."
+  - id: top-35-vr-games-2023
+    kind: article
+    note: "Our 2023 VR games ranking — the next year in VR's evolution."
 ---
 
 2022 is the year VR stopped pretending its scenes lived in separate worlds. The flat-to-VR mod crews shipped PC gaming's biggest names into headsets while native studios finally put out productions that match flat-game scale. I've played across both lanes all year, and the year's best is one list, not two. Free mods and paid natives, judged on the same scale. Here are the 25 VR games that earned my headset time.

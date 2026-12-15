@@ -30,6 +30,11 @@ tier: A
 verdict: "A full, playable campaign of one of the best shooters of its generation, rebuilt for the headset with real 6DOF and motion aiming. The gesture-based controls and driver install are real friction, but if you've got a PCVR rig and the patience, this is BJ's war the way it should be fought."
 heroImage: /images/games/wolfenstein-ii-the-new-colossus-vr-hero.jpg
 sources: "Research drawn from UploadVR's launch coverage of the Helifax Vk3DVision mod, 80.lv's writeup, Helifax's GitHub releases and Vk3DVision project page (3dsurroundgaming.com), and community gameplay/guide videos from Beardo Benjo, Paradise Decay, and Helifax's own channel. No official VR mode exists for this title (Wolfenstein: Cyberpilot is a separate spin-off); UEVR and VorpX paths are not viable for id Tech 6. VR release date is approximate (spring 2022, contemporaneous with UploadVR's April 2022 coverage window)."
+relatedPages:
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
+
 ---
 
 I opened the game inside the headset expecting a tech demo with a Nazi hat on it. What I got was the entire campaign of The New Colossus — the wheelchair intro, the submerged submarine base, the slow build to BJ tearing across an occupied America — rendered in stereo 3D with my head actually inside the room. MachineGames never shipped a VR mode for this game. Helifax did, through his Vk3DVision Vulkan driver, and it's a full VR mod, not a profile that paints a flat frame onto a floating rectangle.

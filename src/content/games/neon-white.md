@@ -33,6 +33,11 @@ tier: A
 verdict: "HeavenVR is one of the better full-motion-control mods out there — Neon White's tight, replayable speedrunning loop is a perfect fit for VR, as long as you can handle the intense locomotion and don't mind installing a community mod."
 heroImage: /images/games/neon-white-vr-hero.jpg
 sources: "HeavenVR mod README and repository (github.com/Raicuparta/heaven-vr, raicuparta.itch.io/heaven-vr), Steam store page for Neon White, Wikipedia and PCGamingWiki for release dates, and YouTube VR coverage from Ian's VR Corner (Eurogamer), Raicuparta, BladeLMAO, Virtual Panic, Paradise Decay, Headset-VR, and VR speedrunners JustAjz and Light of Arezou. Assessment based on verified mod capabilities and documented community play."
+relatedPages:
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
+
 ---
 
 I didn't expect a speedrunning shooter about collecting the souls of demons in Heaven to be a VR natural. Neon White is built around two-second-to-two-minute levels, a gun that's also a jump, and a leaderboard that dares you to shave milliseconds. On a monitor it's a precision puzzle box. In the headset, through Raicuparta's HeavenVR mod, it becomes something closer to physically living inside a speedrun — and I've lost track of whole afternoons to it.

@@ -41,6 +41,9 @@ relatedPages:
   - id: best-vr-horror-games
     kind: article
     note: "Featured in our VR horror roundup."
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
 
 sources: "sd805/l4d2vr and keyou91 fork documentation, GitHub release notes, L4D2VRConfigTool.exe usage guidance, ADS Workshop addon documentation, Beardo Benjo and Gamertag VR gameplay coverage, Flat2VR Discord community reports, Reddit communities r/left4dead2vr and r/virtualreality.; assessment is based on community documentation, video footage, and reported user experiences as of mid-May 2026."
 ---

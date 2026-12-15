@@ -34,6 +34,11 @@ history:
   - date: 2022-02-03
     note: "Launched on Quest 2 and SteamVR."
 sources: "Official Steam store page (Bit Planet Games), Meta/AltLab Quest listing, TheVRGrid review (Quest 2, Oculus Touch, sitting play area), SideQuest listing, Destructoid report on the PSVR2 surprise release, and YouTube VR reviews (Gamertag VR, UploadVR, Sticks and Stones Gaming, Jammyhero). No mod or injection path exists — Ultrawings 2 is a native VR title."
+relatedPages:
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
+
 ---
 
 I still remember the first time I reached out, grabbed the yoke, and felt the stick move under my fingers instead of a thumbstick.

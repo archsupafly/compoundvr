@@ -48,6 +48,9 @@ relatedPages:
   - id: top-20-psvr2-launch-titles
     kind: article
     note: "PSVR2 launch title ranked in the top 20"
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
 ---
 
 The first time the hammer came out in Moss: Book II, I laughed out loud. Not because it was funny — because it made me throw a weapon over my own shoulder like a discus, which is not a thing I can do on a flat monitor with a sword. Quill carries the hammer. You throw it. It's a small, stupid, perfect demonstration of why Polyarc kept saying this game had to exist in a headset.

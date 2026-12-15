@@ -31,6 +31,11 @@ tier: B
 verdict: "Among Us VR turns the 2D deception loop into a room you stand inside — more tense, more comic, more personal. It's a brilliant group activity and nothing without a good lobby, so bring friends or a reliable public session."
 heroImage: /images/games/among-us-3d-vr-hero.jpg
 sources: "Compiled from Wikipedia (Among Us 3D), Schell Games' official Among Us VR page, Innersloth's official announcements, the Steam store listing (App 1849900), and VR gameplay coverage from IGN, Beardo Benjo, jmancurly, EddieVR, and Smored."
+relatedPages:
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Ranked in our top 25 VR games of 2022 list."
+
 ---
 
 I've been in a lot of VR rooms where something wanted to kill me. Most of them were monsters, or bullets, or the void. Among Us VR is the first one where the thing that wanted to kill me was my friend Dave, standing three feet away, smiling, and lying directly to my face.
