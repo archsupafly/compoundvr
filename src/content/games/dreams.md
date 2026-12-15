@@ -30,6 +30,11 @@ tier: B
 verdict: "Dreams VR shines as a creation tool — sculpting in three dimensions with Move controllers is genuinely excellent. But consuming VR content is a lottery of optimization and comfort. Worth it for the curious and creative, especially on PS5, but the average VR player will find the experience too uneven to justify the time."
 heroImage: /images/games/dreams-vr-hero.jpg
 sources: "Research conducted via PlayStation Blog official announcements, UploadVR review coverage, Push Square hands-on impressions, Reddit community reports (r/PSVR, r/PS4Dreams), Shacknews and DualShockers coverage, and YouTube VR gameplay footage. Assessment is based on research compilation, not direct testing."
+relatedPages:
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Ranked in our top 20 VR games of 2020 list."
+
 ---
 
 The first time you cup a virtual sculpture in your hands and rotate it to inspect an edge you just carved, Dreams VR makes sense. Not the platform, not the browser, not the 10,000 user-made fragments waiting in the Dreamiverse — the act of creation itself. Media Molecule built one of the most expressive digital modeling tools available on a console, and in VR it finally behaves the way your hands expect it to. The Move controllers become chisels and paintbrushes. You reach into the space in front of you and pull a shape out of nothing. That part works. That part works so well it almost excuses everything else.

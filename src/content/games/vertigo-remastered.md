@@ -27,6 +27,11 @@ tier: A
 verdict: "Vertigo Remastered is the VR shooter fans point to when they want a complete, physical campaign without the Alyx budget — smart pacing, grab-anything physics, and real heart. The fast drops can rough up your stomach, but the locomotion toggle keeps it playable."
 heroImage: /images/games/vertigo-remastered-vr-hero.jpg
 sources: "Steam store page, UploadVR (release announcement and review), Road to VR review, MobyGames, Steam Community discussions on locomotion and comfort, and Zulubo Productions official site."
+relatedPages:
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Ranked in our top 20 VR games of 2020 list."
+
 ---
 
 I reached out, wrapped my hand around the grip of a pistol floating in mid-air, and it was just there — weight, angle, the slide under my fingers — before I'd thought about a control scheme. That's the Vertigo Remastered trick. There's no "equip weapon" prompt. You grab, and it's yours. Five minutes later I yanked a lever, the floor dropped out, and I spent the fall genuinely unsure whether my stomach was going to keep up. A flawed, thrilling, completely VR-native ride — and one of the better arguments that a single developer can out-design a studio.

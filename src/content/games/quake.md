@@ -36,6 +36,9 @@ relatedPages:
   - id: best-n64-games-vr
     kind: article
     note: "Part of our best Nintendo 64 games to play in VR roundup."
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Ranked in our top 20 VR games of 2020 list."
 
 ---
 

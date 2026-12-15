@@ -39,6 +39,9 @@ relatedPages:
   - id: best-vr-horror-games
     kind: article
     note: "Featured in our VR horror roundup."
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Ranked in our top 20 VR games of 2020 list."
 
 sources: "Research compiled via Valve official documentation (half-life.com), Steam store page, UploadVR coverage of locomotion and physics systems, Road to VR design analysis, PC Gamer comfort and controls coverage, IGN review, Rock Paper Shotgun review, Digital Foundry technical analysis, community reports from Reddit (r/HalfLifeAlyx, r/oculus, r/ValveIndex), YouTube VR gameplay analysis, and Flat2VR Discord community knowledge. Assessment based on multi-source research;"
 ---

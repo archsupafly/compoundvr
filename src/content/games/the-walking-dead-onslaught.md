@@ -30,6 +30,11 @@ tier: D
 verdict: "A native VR zombie shooter that works from start to finish but offers so little depth, interactivity, and design coherence that even fans of the AMC show will struggle to justify the time."
 heroImage: /images/games/the-walking-dead-onslaught-vr-hero.jpg
 sources: "Research compiled from Steam store page and user reviews, UploadVR review (David Jagneaux, 2020), IGN review (Gabriel Moss, 2020), and community reports across r/PSVR and r/Vive. Assessment based on multi-source research compilation rather than direct testing."
+relatedPages:
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Ranked in our top 20 VR games of 2020 list."
+
 ---
 
 There's a red cloud that kills you if you stand in it too long. Not because it's full of zombies — there are no zombies in the red cloud. It's just red, and foggy, and it drains your health because the game says so. The Walking Dead: Onslaught is full of design choices like this: systems that technically function but make no sense, undermine the fiction, and leave you wondering what anyone on the development team was thinking.

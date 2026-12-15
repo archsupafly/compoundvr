@@ -34,6 +34,9 @@ relatedPages:
   - id: best-vr-horror-games
     kind: article
     note: "Featured in our VR horror roundup."
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Ranked in our top 20 VR games of 2020 list."
 
 sources: "Research conducted via Steam store page, Wikipedia, IGN review, UploadVR hands-on coverage, Road to VR review, Reddit community reports (r/Vive, r/OculusQuest, r/PSVR), Unreal Engine developer blog on physics implementation, and YouTube VR gameplay footage (Beardo Benjo, Gamertag VR, Nathie). Assessment based on multi-source research compilation."
 ---

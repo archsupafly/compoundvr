@@ -37,6 +37,9 @@ relatedPages:
   - id: best-2000s-games-vr
     kind: article
     note: "Featured in our best 2000s VR roundup."
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Ranked in our top 20 VR games of 2020 list."
 
 flatReleaseDate: 2001-11-19
 vrReleaseDate: 2020-06-01

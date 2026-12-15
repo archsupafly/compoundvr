@@ -25,6 +25,11 @@ tier: B
 verdict: "Into the Radius delivers one of the most cohesive survival-shooter experiences in VR. The gun handling is meticulous, the atmosphere genuinely tense, and the survival mechanics add weight to every decision. Quest players get a impressive port with visual compromises; PCVR players get the definitive version. High B-tier — excellent execution, but the slow-burn tension and permadeath won't click for everyone."
 heroImage: /images/games/into-the-radius-vr-hero.jpg
 vrReleaseDate: 2020-07-20
+relatedPages:
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Ranked in our top 20 VR games of 2020 list."
+
 ---
 
 # Into the Radius VR

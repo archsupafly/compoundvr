@@ -35,6 +35,11 @@ tier: A
 verdict: "Microsoft Flight Simulator in VR delivers one of the most visually spectacular experiences in the medium. The sense of presence above a cloud-streamed Earth is unmatched, but heavy performance demands and imperfect motion controller integration mean you'll need the right hardware and tempered expectations to make it sing."
 heroImage: /images/games/microsoft-flight-simulator-vr-hero.jpg
 sources: "Research conducted via official Microsoft/Asobo Studio documentation and release notes, PlayStation Blog VR deep-dive, UploadVR coverage, Reddit communities (r/MicrosoftFlightSim, r/PSVR2), YouTube VR gameplay analysis (Beardo Benjo, UploadVR), and Flat2VR Discord community knowledge. Assessment based on cross-referenced community reports and verified technical documentation; no direct hands-on testing performed."
+relatedPages:
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Ranked in our top 20 VR games of 2020 list."
+
 ---
 
 # Microsoft Flight Simulator VR: The World at Six Thousand Feet

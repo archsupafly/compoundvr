@@ -38,6 +38,9 @@ relatedPages:
     note: "Featured in our VR horror roundup."
   - id: top-20-vr-games-2017
     kind: article
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Ranked in our top 20 VR games of 2020 list."
 ---
 
 You wake up in a cloning bay. Again. The ship around you has rearranged itself while you were dead, and somewhere in the dark corridors outside, something that used to be your crewmate is listening for footsteps. This is the loop of *The Persistence* — die, respawn as a new clone, and step back into a spaceship that never stays the same twice.

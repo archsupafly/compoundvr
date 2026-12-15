@@ -47,6 +47,9 @@ relatedPages:
   - id: gta-vr-ranked
     kind: article
     note: "Our ranked guide to every GTA game in VR, including GTA V’s 2026 runtime status."
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Ranked in our top 20 VR games of 2020 list."
 ---
 
 The first time I stood at the corner of Vinewood Boulevard and looked up at the signs, I understood why people kept chasing this. GTA V is one of the most fully realized cities ever built for a screen, and in VR that city finally wraps around you. The palm trees have actual height. The traffic has real depth. Los Santos stops being a diorama and starts being a place you occupy.

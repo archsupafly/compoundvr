@@ -32,6 +32,11 @@ tier: A
 verdict: "The definitive Myst experience — physically stepping into a world you once only clicked through fundamentally changes the game. The puzzles are still obtuse, the pacing glacial, but for those who sync with what Cyan built, this is essential VR."
 heroImage: /images/games/myst-vr-hero.jpg
 sources: "Cyan Worlds official documentation and store pages, UploadVR review (Ian Hamilton, December 2020), Road to VR review and hand tracking deep-dive, Meta official hand tracking documentation, Steam store page and user reviews, Reddit r/myst community discussions, YouTube VR gameplay footage."
+relatedPages:
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Ranked in our top 20 VR games of 2020 list."
+
 ---
 
 Here's the thing about Myst: I never actually *visited* it before this.
