@@ -39,6 +39,9 @@ relatedPages:
   - id: top-20-psvr2-launch-titles
     kind: article
     note: "PSVR2 launch title ranked in the top 20"
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
 ---
 
 I spent a weekend in this headset, and the moment that hooked me wasn't the lion. It was striking a rock against a wall to spark a fire. Not a menu prompt, not a button hold — I raised a stone to a stone and scraped until a spark caught. Twenty minutes later I was genuinely annoyed that real flint doesn't work this intuitively. That's the deal with Song in the Smoke: it's a survival game that trusts the headset to do the work a flat screen would fake with a progress bar.

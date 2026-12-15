@@ -35,6 +35,11 @@ history:
   - date: 2024-02-08
     note: "Full 1.0 release alongside PSVR2 launch, exiting Early Access."
 sources: "Steam store page, UploadVR (full release and PSVR2 announcement, Quest launch coverage, review), PlayStation Blog, Gematsu, Quest Store DB, Meta Quest store listing."
+relatedPages:
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
+
 ---
 
 I spent a weekend swinging a two-handed sword at skeletons in my living room, and for the first ten minutes I felt like an idiot flailing at empty air. Then I caught a parry window — stepped in, met the skeleton's overhead with an upward block — and watched its arm spin off into the dark. Suddenly I got it. Legendary Tales is a VR-native dark fantasy RPG that treats your arms as the weapon, not a mouse cursor with extra steps.

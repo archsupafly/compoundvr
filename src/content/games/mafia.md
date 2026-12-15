@@ -37,6 +37,9 @@ relatedPages:
   - id: luke-ross-real-vr-games
     kind: article
     note: "All 53 R.E.A.L. VR games ranked by release date"
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
 ---
 
 The first time I dropped into Lost Heaven through the Luke Ross mod, I did something stupid: I stopped playing and just stood there. Not because the game froze. Because the city was *there*. The 1930s skyline, the trams, the rain on the hood of a stolen sedan — it had depth I never got from a monitor. For a few minutes I wasn't playing Mafia. I was standing in it.

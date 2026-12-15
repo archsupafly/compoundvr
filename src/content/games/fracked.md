@@ -29,6 +29,11 @@ tier: B
 verdict: "Fracked delivers some of the most kinetic moments in VR shooting — the skiing, the climbing, the snap of the cover system — but at $30 for under three hours of campaign, you need to know what you're buying. It's a rollercoaster, not a destination."
 heroImage: /images/games/fracked-vr-hero.jpg
 sources: "Research conducted via nDreams official site, Steam and Meta Quest store pages, UploadVR review, IGN review, YouTube gameplay footage (Beardo Benjo, VR Grid), Flat2VR Discord community knowledge, and Reddit community reports."
+relatedPages:
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
+
 ---
 
 The first time I grabbed a wall and physically pulled myself into cover, I understood exactly what Fracked was going for. This isn't a military sim. It's not trying to be realistic. It's an arcade shooter that understands VR's physicality — duck behind cover with your actual body, reach around corners to shoot, reload with a satisfying snap motion that never gets old.

@@ -35,6 +35,9 @@ relatedPages:
   - id: top-20-psvr2-launch-titles
     kind: article
     note: "PSVR2 launch title ranked in the top 20"
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
 history:
   - date: 2024-05-23
     note: "Launched on Apple Vision Pro with fully immersive VR support."

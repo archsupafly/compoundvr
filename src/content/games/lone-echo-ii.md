@@ -27,6 +27,11 @@ tier: S
 verdict: "Lone Echo II is the rare VR sequel that earns its predecessor's legend — the grab-and-push zero-g movement is still the best way to move a body in VR, wrapped in a story and a world that justify the headset. The only catch is access: it's a Meta/Oculus PC VR store exclusive, and the community Revive path for other headsets is unreliable."
 heroImage: /images/games/lone-echo-ii-vr-hero.jpg
 sources: "Meta Store and Meta Blog (launch and original Lone Echo dates), UploadVR, Windows Central, TechRadar, IGN, CGMagazine, and VR Today reviews, Revive GitHub compatibility issues, and MobyGames release data."
+relatedPages:
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
+
 ---
 
 I grabbed the rail outside the airlock, tucked my knees, and pushed. No button, no stick — just my hand on the steel and my shoulders driving me off into the dark. For a second I was weightless in a way flat games have never once tricked me into feeling, drifting toward a station that had been dead for a century, and the only thing keeping me from sailing past it was my own grip on the next handhold. That's Lone Echo II in a single motion: the best movement system VR has ever shipped, and a sequel that knows exactly what it has.

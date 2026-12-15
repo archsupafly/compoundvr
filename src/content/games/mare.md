@@ -31,6 +31,11 @@ tier: A
 verdict: "Mare is a quiet, gorgeous VR experience that trades deep puzzle systems for an atmosphere you can't get on a flat screen — a must-play for anyone who wants to just exist in a beautiful world for an afternoon. The bird's-eye perspective and brief runtime are the only things keeping it from essential."
 heroImage: /images/games/mare-vr-hero.jpg
 sources: "Lonekite Games press kit; Visiontrick Media PC VR announcement; PlayStation Blog PSVR2 launch post; Steam, Meta Quest, Meta Rift, and Viveport store pages; UploadVR Quest review and PSVR2 launch coverage; Quest Store DB; Gematsu and VGChartz PSVR2 announcements."
+relatedPages:
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
+
 ---
 
 I spent a Sunday afternoon as a mechanical bird, and I'm not embarrassed to say I forgot to check my phone the entire time. Mare doesn't grab you by the collar. It settles you onto a perch above a fog-swept ruin and asks you to look after a small girl who has no idea you're there. That's the whole deal — and it's one of the most quietly confident VR experiences I've put on a headset.

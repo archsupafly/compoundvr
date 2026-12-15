@@ -36,6 +36,11 @@ tier: B
 verdict: "Arashi: Castles of Sin - Final Cut is a real VR ninja fantasy with motion-controlled swordplay, a wolf companion worth the hype, and open-ended castle infiltration — but a head-locked reticle, thin AI, and repetitive layouts keep it from essential. Get it if you've wanted VR stealth; skip it if you need polish."
 heroImage: /images/games/arashi-vr-hero.jpg
 sources: "Research compiled from Wikipedia, Steam store page, Quest Store DB, UploadVR (2021 review and 2023 Final Cut impressions), Push Square (PSVR2 review), ScreenRant (PCVR review), IGN, PlayStation Universe, The VR Grid, Hey Poor Player, PR Newswire launch announcement, PlayStation Blog, ForwardXP, Gematsu, and Metacritic."
+relatedPages:
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
+
 ---
 
 I spent twenty minutes creeping along a castle rooftop, katana sheathed, waiting for a guard to turn his back. When he did, I dropped, grabbed him from behind, and my wolf Haru pinned his legs while I went to work. For that stretch, Arashi: Castles of Sin is the VR ninja game I'd been waiting years for. Then I needed Haru to search a corner, and I had to physically swing my head like a laser pointer to aim a dot locked to the center of my view at the ground. The spell cracks — not shatters, but cracks.

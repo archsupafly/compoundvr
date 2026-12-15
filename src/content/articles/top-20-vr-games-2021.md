@@ -11,6 +11,16 @@ tags:
   - '2021'
   - history
 heroImage: /images/articles/top-20-vr-games-2021-hero.jpg
+relatedPages:
+  - id: top-20-vr-games-2020
+    kind: article
+    note: "Our 2020 VR games ranking — the year VR went mainstream."
+  - id: top-vr-modding-news-2021
+    kind: article
+    note: "2021's VR modding news and releases, year in review."
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Our 2022 VR games ranking — the next year in VR's evolution."
 ---
 
 2020 gave VR its breakout moment. 2021 made it a medium with range.

@@ -37,6 +37,11 @@ tier: "B"
 verdict: "Sniper Elite VR is a solid native VR stealth shooter. The original 2021 release covers PSVR, PCVR, and Quest, while Winter Warrior is the modern Quest-only follow-up. No mods, no injectors, no emulators — just pick the right SKU for your headset and accept the moderate comfort profile."
 heroImage: /images/games/sniper-elite-vr-hero.jpg
 sources: "Assessment based on Rebellion's Sniper Elite VR and Winter Warrior product pages, the Steam store page, UploadVR's launch and review coverage, Just Add Water's portfolio listing, TheSixthAxis platform reporting, Wikipedia engine and release data, the Rebellion Winter Warrior out-now announcement, Road to VR's Quest coverage, Quest Store DB metadata, IGN's Winter Warrior listing, and XR Source's pre-launch overview."
+relatedPages:
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
+
 ---
 
 The thing about Sniper Elite is that half the fantasy already lives in your head. You find the perch, you hold your breath, you squeeze the trigger, and then the game shows you exactly what the bullet did to the poor bastard on the other end. That is a surprisingly good fit for VR. In Sniper Elite VR, you are not pressing a button to raise a scope — you are physically lifting a bolt-action rifle to your headset lens and steadying your real arms. The kill cam still kicks in, but now it happens around your actual head. It is gross, it is theatrical, and it is exactly the kind of thing that makes native VR worth the trouble.

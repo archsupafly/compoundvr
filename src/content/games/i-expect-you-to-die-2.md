@@ -30,6 +30,11 @@ tier: A
 verdict: "The benchmark for seated VR puzzle design — comfortable, detailed, and a genuine spy fantasy in your hands. Short, but every minute earns it."
 heroImage: /images/games/i-expect-you-to-die-2-vr-hero.jpg
 sources: "Schell Games official site and support FAQ, Steam and Meta Quest store pages, PlayStation Store listing, UploadVR review (2021-08-24), Meta Quest Blog and PlayStation Blog launch announcements, Quest Store DB, Steamlikes, Metacritic user reviews, TrueSteamAchievements completion data."
+relatedPages:
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
+
 ---
 
 You're strapped into a theater seat, a bomb ticking under the armrest, and you can't move. Not your legs — the game won't let you. But your hands? Your hands are everywhere. You reach across the room, pluck a wrench from a shelf, yank a rope that puffs dust into the light, and palm a gadget you shouldn't have access to. Two minutes later you're dead, the curtain's crushed you, and you're already grinning because you *almost* had it. That's I Expect You To Die 2, and the chair is the whole point.

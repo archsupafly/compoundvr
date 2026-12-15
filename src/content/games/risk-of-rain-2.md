@@ -36,6 +36,11 @@ tier: B
 verdict: "A genuinely fun, full-motion VR take on one of PC's best roguelites, held back by real setup friction, third-person perspective, and a mod that now needs a downpatched build to run."
 heroImage: /images/games/risk-of-rain-2-vr-hero.jpg
 sources: "Research compiled from DrBibop's RoR2VRMod GitHub and Thunderstore pages, UploadVR's May 2021 coverage, PCVRCentral's mod listing, the Flat2VR Discord community knowledge, VorpX's official forum, and Risk of Rain 2 Steam community discussions."
+relatedPages:
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
+
 ---
 
 I got into a Risk of Rain 2 run last weekend with the headset on, and the moment that sold me was dumb and specific: a glowing mortar tube spawned mid-air, I reached out and pointed at a cliff, and the thing fired where my hand aimed. Not a crosshair I nudged with a stick — my hand. That single gesture is the entire argument for DrBibop's VR mod.

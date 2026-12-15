@@ -38,6 +38,11 @@ tier: A
 verdict: "VHVR turns Valheim into a first-person, hands-on Viking survival game — a real transformation of one of the genre's best worlds, held back only by mod-era friction and a comfort warning worth heeding."
 heroImage: /images/games/valheim-vr-hero.jpg
 sources: "VHVR GitHub repository and Nexus Mods page; VorpX forum threads and supported-games list; PCVR Central and ARVRTips setup guides; Screen Rant and KeenGamer coverage. Assessment built from primary source documentation of the mod's features and community-reported experience with the VR implementation."
+relatedPages:
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
+
 ---
 
 I didn't expect the axe to feel like that. There's a greydwarf shrieking toward me through the Black Forest, and I'm not tapping an attack button — I'm swinging. The overhead chop carries through my shoulder, the blade meets his shield with a physics-driven shudder, and for a second I forget I'm standing in my living room. This is Valheim, and the community VHVR mod drags Iron Gate's third-person survival sandbox into first person.

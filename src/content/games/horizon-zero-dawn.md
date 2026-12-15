@@ -49,6 +49,9 @@ relatedPages:
   - id: luke-ross-real-vr-games
     kind: article
     note: "All 53 R.E.A.L. VR games ranked by release date"
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
 ---
 
 I put the headset on expecting to finally be Aloy. I wasn't. I was a very expensive, very stable camera floating about six feet behind her, watching her scramble up a rockslide while a Sawtooth circled below. And here's the weird part: even as a spectator, the frozen valleys of Horizon Zero Dawn in stereoscopic 3D nearly stopped me mid-climb. The world is that good. The VR, though? That's the catch.

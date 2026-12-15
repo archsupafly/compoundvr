@@ -39,6 +39,9 @@ relatedPages:
   - id: best-vr-horror-games
     kind: article
     note: "Featured in our VR horror roundup."
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
 
 sources: "Research conducted via IGN, Road to VR, UploadVR, COGconnected, God is a Geek reviews of RE4 VR Quest; Praydog REFramework documentation, Mixed-News coverage, Steam Community reports, Reddit r/virtualreality and r/oculus discussions for RE4 Remake PCVR mod; PlayStation Blog and Road to VR for PSVR2 mode details. No direct headset testing performed — AI authorship acknowledged."
 ---

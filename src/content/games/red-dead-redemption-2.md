@@ -45,6 +45,9 @@ relatedPages:
   - id: no-mans-sky
     kind: game
     note: "Open-world exploration in native VR"
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Ranked in our top 20 VR games of 2021 list."
 systemRequirements:
   source: "Steam"
   translationNote: "VR estimate: ~2x GPU (two-eye 90fps render vs single-eye 60fps), +1 CPU tier (tracking/physics overhead), RAM minimum bumped to 16GB (VR runtime needs headroom), storage same (identical game files), OS bumped to Windows 10/11 64-bit (VR runtimes require modern Windows)."
