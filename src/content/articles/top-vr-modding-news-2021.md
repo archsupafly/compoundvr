@@ -7,6 +7,16 @@ author: Richard
 category: news
 heroImage: /images/articles/top-vr-modding-news-2021-hero.jpg
 tags: ['2021','vr-modding','luke-ross','real-vr','quest-2','air-link','psvr2','meta','team-beef','valheim','risk-of-rain-2','mechwarrior-5']
+relatedPages:
+  - id: top-vr-modding-news-2020
+    kind: article
+    note: "2020's VR modding news — the year Valve went all in."
+  - id: top-20-vr-games-2021
+    kind: article
+    note: "Our 2021 VR games ranking — the standout releases of the same year."
+  - id: top-vr-modding-news-2022
+    kind: article
+    note: "2022's VR modding news — the next chapter in flat-to-VR modding."
 ---
 
 The flat-to-VR scene entered 2021 riding the momentum of Valve's Half-Life: Alyx and the Quest 2's mass-market breakthrough. By December, the landscape had shifted under its own weight. Modders weren't just converting games anymore. They were setting the pace. Luke Ross turned his Patreon into a full-time operation. Team Beef proved that free community ports could beat official releases. A survival game that had only existed for nine months got a VR mod before most studios finished their holiday patches. And Meta rebranded, killed the Rift line, and announced a headset nobody could buy yet.
