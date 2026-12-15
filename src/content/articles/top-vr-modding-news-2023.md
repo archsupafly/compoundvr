@@ -8,6 +8,9 @@ category: news
 heroImage: /images/articles/top-vr-modding-news-2023-hero.jpg
 tags: ['2023', 'vr-modding', 'uevr', 'flat-to-vr', 'psvr2', 'apple-vision-pro', 'meta-quest-3', 'steam-link', 'mixed-reality']
 relatedPages:
+  - id: top-vr-modding-news-2022
+    kind: article
+    note: "2022's VR modding news — the year modding went pro."
   - id: top-35-vr-games-2023
     kind: article
     note: "Our ranked list of the 35 VR games and mods that defined 2023."
