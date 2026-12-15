@@ -7,6 +7,16 @@ author: Richard
 category: news
 heroImage: /images/articles/top-vr-modding-news-2022-hero.jpg
 tags: ['2022', 'vr-modding', 'reframework', 'half-life-2', 'luke-ross', 'real-vr', 'uevr', 'flat2vr', 'team-beef', 'deep-rock-galactic', 'neon-white', 'psvr2', 'quest-pro', 'flat-to-vr']
+relatedPages:
+  - id: top-vr-modding-news-2021
+    kind: article
+    note: "2021's VR modding news — the year mods set the agenda."
+  - id: top-25-vr-games-2022
+    kind: article
+    note: "Our 2022 VR games ranking — the standout releases of the same year."
+  - id: top-vr-modding-news-2023
+    kind: article
+    note: "2023's VR modding news — the next chapter in flat-to-VR modding."
 ---
 
 The first flat-to-VR story of 2022 landed on January 1, when praydog published the first VR-capable REFramework build and put four Resident Evil games into headsets before most people had finished their holiday leftovers. That single release set the rhythm for the entire year: one person, one framework, AAA games running in VR before the studios that owned them had a chance to object.
