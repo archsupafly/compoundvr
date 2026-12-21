@@ -1,16 +1,18 @@
 ---
 title: "Ghost of Tsushima VR"
-description: "Ghost of Tsushima VR via GoTVR: a free first-person 6DOF mod for the Steam Director's Cut with motion-controlled katana and bow, VRIK, and an early-alpha bug list."
+description: "Ghost of Tsushima VR via GoTVR: a free first-person 6DOF mod for the Steam Director's Cut with motion-controlled katana and bow, VRIK, and major 0.4 combat fixes."
 flatReleaseDate: "2024-05-16"
 vrReleaseDate: "2024-05-16"
-lastUpdated: "2026-12-06"
+lastUpdated: "2026-12-17"
 history:
+  - date: 2026-12-17
+    note: "GoTVR 0.4 major update — AFW rendering improvements, limb dismemberment, and combat/cutscene fixes."
   - date: 2026-12-06
     note: "GoTVR (GoTVRRelease-0.1) released — first-person 6DOF motion-control VR mod for the Steam Director's Cut."
 featured: false
 routeType: Full VR Mod
 platforms: ['PCVR']
-recommendation: Enthusiasts/Tinkerers Only
+recommendation: Recommended with Caveats
 playability: Mostly Playable
 setupBurden: Moderate Setup
 inputStyle: Full Motion Controls
@@ -34,8 +36,8 @@ experienceTags:
   - Open World
   - Sword Combat
   - Exploration
-tier: C
-verdict: "GoTVR is the first version of Ghost of Tsushima that lets you wield the katana instead of steering Jin with a gamepad. It is an early alpha — tracking, graphics defaults and performance all need work — but the first-person samurai fantasy is finally here, and that changes the page. If you want stability, Luke Ross's R.E.A.L. conversion is still the fallback."
+tier: B
+verdict: "GoTVR is the mod that lets you wield the katana instead of steering Jin with a gamepad, and the December 17 update turned a rough first release into something that holds together. The tracking, cutscene and combat fixes are in, and AFW now offers a real performance path — but it is still an alpha with an unsigned launcher, a build lock and heavy GPU demands. The first-person samurai fantasy is here, and it is worth the tinkering. If you want stability, Luke Ross's R.E.A.L. conversion is still the fallback."
 heroImage: /images/games/ghost-of-tsushima-vr-hero.jpg
 modDownload:
   url: "https://github.com/YouBungy/GhostofTsushimaVR/releases"
@@ -45,7 +47,7 @@ secondaryMods:
   - url: "https://www.patreon.com/realvr"
     label: "Luke Ross R.E.A.L."
     note: "Stable third-person with a gamepad; no motion controls"
-sources: "GoTVR GitHub releases and README (YouBungy/GhostofTsushimaVR, GoTVRRelease-0.1, 2026-12-06), the 0.1 release notes, LunchAndVR and NotAGameAddict coverage, and the r/virtualreality thread. Luke Ross R.E.A.L. sources: PCVR Central, the creator's Patreon (realvr), ReaperzVR guides. Steam appdetails for Ghost of Tsushima DIRECTOR'S CUT (appid 2215430). vrReleaseDate uses the PC Director's Cut launch (2024-05-16); the R.E.A.L. conversion followed later in 2024 and its exact day is unconfirmed."
+sources: "GoTVR GitHub releases and README (YouBungy/GhostofTsushimaVR, GoTVRRelease-0.1 through GoTVRRelease-0.4, 2026-12-06 to 2026-12-17), the 0.1–0.4 release notes, LunchAndVR and NotAGameAddict coverage, and the r/virtualreality thread. Luke Ross R.E.A.L. sources: the creator's Patreon (realvr), ReaperzVR guides. Steam appdetails for Ghost of Tsushima DIRECTOR'S CUT (appid 2215430). vrReleaseDate uses the PC Director's Cut launch (2024-05-16); the R.E.A.L. conversion followed later in 2024 and its exact day is unconfirmed."
 relatedPages:
   - id: elden-ring
     kind: game
@@ -105,7 +107,7 @@ faq:
 ---
 The first time I drew the katana by hand in Ghost of Tsushima, I understood why the old VR version never quite landed. Luke Ross's R.E.A.L. conversion put me behind Jin in third person with a gamepad. GoTVR puts me in his body, with a sword in my hand. That is a different game.
 
-GoTVR is a free, unofficial VR mod by AleLv (GitHub handle YouBungy), first released as a public alpha on December 6, 2026. It is a true first-person 6DOF OpenXR port of the Steam Director's Cut, with full-body VRIK, motion-controlled katana and bow, a wrist HUD, and a launcher that installs it without hand-editing game files. It is also an early build. The 0.1 release notes read like a bug log. Both things are true at once.
+GoTVR is a free, unofficial VR mod by AleLv (GitHub handle YouBungy), a first-person 6DOF OpenXR port of the Steam Director's Cut first released on December 6, 2026 and substantially overhauled on December 17. It has full-body VRIK, motion-controlled katana and bow, a wrist HUD, and a launcher that installs it without hand-editing game files. It is still an alpha, but a lot of the roughness is gone.
 
 <iframe src="https://www.youtube-nocookie.com/embed/iqysmS4lxwQ" title="Ghost of Tsushima — official trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -113,7 +115,7 @@ GoTVR is a free, unofficial VR mod by AleLv (GitHub handle YouBungy), first rele
 
 GoTVR is the primary way to play now. It targets the Steam version of Ghost of Tsushima DIRECTOR'S CUT (appid 2215430) and only two retail builds, June 2026 (1053.9.0623.1807) and November 2026 (1053.9.1110.1020). The launcher checks the executable's PE timestamp, and an unrecognized build is not supported. You need an OpenXR runtime — SteamVR, Virtual Desktop/VDXR, or Meta/Oculus — and motion controllers. Run the game to the main menu once, quit, install through GoTVRLauncher.exe or the manual zip, then start the runtime and launch. F11 recenters. To switch between first-person motion mode and third-person gamepad mode, hold both controllers beside the headset and squeeze both triggers for three seconds.
 
-The motion verbs are the point. You draw the katana from the hip sheath by hand, sheathe it, block, parry, and fight standoffs. You reach over your shoulder for an arrow, nock it, draw the string and release. Ghost weapons and Mythic techniques are mapped to gestures. Health and resolve live on your left wrist; prompts and enemy health bars sit in the world. Comfort options include a positional-tracking toggle, level camera, combat vignette and low-health warning. Native Stereo is the default renderer; AER is the alternate-eye performance mode; AFW is explicitly marked "DO NOT USE" in the 0.1 notes.
+The motion verbs are the point. You draw the katana from the hip sheath by hand, sheathe it, block, parry, and fight standoffs. You reach over your shoulder for an arrow, nock it, draw the string and release. Ghost weapons and Mythic techniques are mapped to gestures. Health and resolve live on your left wrist; prompts and enemy health bars sit in the world. Comfort options include a positional-tracking toggle, level camera, combat vignette and low-health warning. Native Stereo is the default renderer; AER is the alternate-eye mode with better performance and a still-good image, and AFW is now the fastest option — the 0.4 notes say it massively improves performance and recommend trying it. If it feels laggier, turn off late warp in the launcher. CheekyDLSS, frame generation, resolution step and aspect-ratio controls are also there if you want to tune the image further.
 
 Luke Ross's R.E.A.L. conversion is still there, and it is still the stable choice for third-person/gamepad play. The two are separate injectors into the same executable, and no coexistence path is documented, so pick one. GoTVR is single-player only; keep it out of Legends.
 
@@ -125,16 +127,20 @@ Comfort is better than I expected for a first-person sword game. The level camer
 
 The first standoff is the moment the mod sells itself. The camera holds the opponent, you draw, and the strike is yours rather than an animation you triggered. Riding through the golden fields and climbing to a shrine in first person is quieter but just as effective; the world was built to be looked at, and now you are standing in it. Iki Island's dens and duels use the same verbs, which matters if you finished the base story and want a reason to return.
 
-## GoTVR alpha bugs: sword tracking, graphics defaults and cutscene depth of field
+## GoTVR alpha status: combat fixes and the caveats that remain
 
-This is an alpha, and the release notes say so. Sword tracking struggles during fast attacks; hits drop; the default graphics settings can break the game and need fixing in the ini; cutscene depth-of-field is applied incorrectly and some shots are framed for a flat camera. The opening training fight against Lord Shimura uses a different combat backend and feels less responsive than the rest. AFW rendering is noisy and slow. The launcher is unsigned, so Windows SmartScreen will warn you. A Quest 3 controller-input bug was opened and closed the same day, which tells you how early the compatibility work is.
+This is still an alpha, but the December 17 update cleared most of what made earlier builds frustrating. Sword tracking and dropped hits during fast attacks are fixed, cutscene depth of field is corrected, and enemy blocking now lines up with your swings. VRIK collision stutters are smoothed out, katana grabbing works, and body and hand rotation behave when you look down. Most cinematic cutscene facing bugs are gone, crawling enemies take damage, high-ground assassinations trigger, and dodges no longer eat your follow-up hits in duels. Invisible ghost weapons and world-locked hot spring and haiku prompts are fixed too.
 
-Performance is the other wall. There is no independent benchmark yet, and the author's own collaborator says the base performance "needs work" on an RTX 4090. The shipped defaults aim at stability — 2208 per eye, a 58 fps cap, adaptive resolution off — and the launcher exposes OFXR frame generation and Cheeky Foveated DLSS as optional add-ons. You are on a high-end Nvidia card or you are not playing this at its best.
+Optional limb dismemberment is now in and on by default, so a fast, clean strike is more likely to sever the limb you slice; you can turn it off if you want tidier fights. A new launcher tab under settings > combat lets you change the location and radius of equipment grab zones, so a sheath or ghost weapon that sits awkwardly can be moved to match your reach.
 
-Two more limits. The mod is build-locked. A future Ghost of Tsushima patch will need a GoTVR update, and the June/November 2026 builds are the only supported ones. And it is a single-author project with a small Discord, a 17-star repo and no mainstream VR-press pickup as of this writing. Treat that as the alpha tax, paid knowingly. The scale is worth keeping in view. The biggest coverage video had under nine thousand views a day after release, the r/virtualreality thread had about five hundred upvotes, and the Discord was around twenty-five people when I checked. GoTVR is a real release, not a viral one. The README credits the other project's author for collision code and a Cyberpunk VR developer for contact code; this is a small scene building on itself.
+A real caveats list remains. The opening training fight against Lord Shimura uses a different combat backend and still feels less responsive than the rest of the game, and some missions still have VR-specific issues. The launcher is unsigned, so Windows SmartScreen will warn you, and recording plugins have their own quirks. Performance is still heavy: there is no independent benchmark yet, and the author's own collaborator says base performance "needs work" on an RTX 4090. The shipped defaults aim at stability — 2208 per eye, a 58 fps cap, adaptive resolution off — and the launcher exposes the tuning knobs. You are on a high-end Nvidia card or you are not playing this at its best.
 
-A second project, endynamoo's TsushimaVR, also shipped this week. It is an MIT-licensed total conversion with its own combat and VR gestures. It is a different thing from GoTVR's vanilla-game port; do not install one expecting the other.
+Two more limits. The mod is build-locked: a future Ghost of Tsushima patch will need a GoTVR update, and the June/November 2026 builds are the only supported ones. And it is a single-player mod — keep it out of Legends — from a single-author project with a small Discord, a 17-star repo and no mainstream VR-press pickup as of this writing. Treat that as the alpha tax, paid knowingly. The scale is worth keeping in view. The biggest coverage video had under nine thousand views a day after release, the r/virtualreality thread had about five hundred upvotes, and the Discord was around twenty-five people when I checked. GoTVR is a real release, not a viral one. The README credits the other project's author for collision code and a Cyberpunk VR developer for contact code; this is a small scene building on itself.
+
+A second project, endynamoo's TsushimaVR, also shipped around the same time. It is an MIT-licensed total conversion with its own combat and VR gestures. It is a different thing from GoTVR's vanilla-game port; do not install one expecting the other.
 
 ## The final call on Ghost of Tsushima VR
 
-GoTVR is the reason to return to Ghost of Tsushima in VR. The old version let you look at Tsushima; this one lets you stand in it with a sword. The alpha caveats are real — tracking, graphics defaults, performance, build lock — and they are why the tier stays at C for now. If you already own the Director's Cut, have a 4090-class PC and a weekend to tinker, install it and fight the first standoff. If you want the stable, third-person experience, Luke Ross's R.E.A.L. conversion is still there. It is unfinished, and it is the first version that feels like the game I imagined.
+GoTVR is the reason to return to Ghost of Tsushima in VR. The 0.4 build is a real step forward: the combat and cutscene fixes make the first-person samurai fantasy hold together, and AFW finally gives you a genuine performance path instead of something to just endure. It is still an alpha — the Lord Shimura training fight, a few mission-specific VR issues, the unsigned launcher, the build lock and heavy GPU demands are all real — so go in with a 4090-class PC and a willingness to tinker. If you already own the Director's Cut, install it and fight the first standoff. If you want the stable, third-person experience, Luke Ross's R.E.A.L. conversion is still there. GoTVR is unfinished, but it is the first one that feels like the game I imagined.
+
+If you want another open-world sword game in VR, [Elden Ring VR](/games/elden-ring/) pairs a stable gamepad R.E.A.L. mod with an alpha motion-control build, and [Red Dead Redemption 2 VR](/games/red-dead-redemption-2/) is the same studio's big-world conversion with the same input trade-off.
