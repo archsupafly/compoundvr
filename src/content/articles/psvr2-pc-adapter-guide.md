@@ -30,7 +30,7 @@ The adapter is a bridge, not a magic box. Your PC renders every frame over a dir
 I'd check this list against the back of your PC before the adapter arrives, because the DisplayPort requirement is what kills laptops and prebuilt desktops outright.
 
 - **PSVR2 headset and both Sense controllers** — the headset's single USB-C tether plugs into the adapter, and the controllers need their own Bluetooth path to the PC.
-- **PSVR2 PC adapter** — Sony's official accessory, released August 6, 2023 at $59.99 USD, €59.99, or £49.99. It connects to the PC through DisplayPort 1.4 and USB 3.0.
+- **PSVR2 PC adapter** — Sony's official accessory, released August 7, 2024 at $59.99 USD, €59.99, or £49.99. It connects to the PC through DisplayPort 1.4 and USB 3.0.
 - **DisplayPort 1.4 output on your GPU** — not HDMI, not a USB-C DisplayPort Alt Mode dongle unless it genuinely negotiates DisplayPort 1.4. Plug the cable straight into the graphics card, not the motherboard video ports.
 - **USB 3.0 port and cable** — a rear motherboard USB 3.0 port is the safest bet on a desktop; front-panel and hub ports are where people start chasing intermittent disconnects.
 - **Bluetooth 4.0 or later on the PC** — Sony's minimum is Bluetooth 4.0, and Bluetooth 5.0 also works on newer PCs. The adapter itself is not the Bluetooth receiver for the Sense controllers; Windows handles that pairing.
