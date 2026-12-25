@@ -14,6 +14,9 @@ relatedPages:
   - id: top-35-vr-games-2023
     kind: article
     note: "Our ranked list of the 35 VR games and mods that defined 2023."
+  - id: meta-quest-3-review
+    kind: article
+    note: "Our launch review of Meta Quest 3."
 ---
 In 2023, studios still weren't shipping VR modes for their biggest games, so modders built the tools to do it themselves. UEVR, REFramework, and a wave of ports turned flat-to-VR from a hobby into infrastructure, driven by new headsets, better wireless streaming, and a community that organized into something closer to a publisher.
 
@@ -27,7 +30,7 @@ Sony launched [PlayStation VR2](/articles/psvr2-release-review/) on February 22,
 
 ## 3. Meta Quest 3 launch
 
-[Meta Quest 3](/articles/meta-quest-3/) launched October 10, 2023 with pancake lenses, better performance, improved passthrough, and a stronger pitch for mixed reality. Timed with UEVR's maturity and Steam Link's arrival, it became the headset most people reached for to try flat-to-VR mods. More power improved odds with heavier injects, and its sales brought a wave of new users looking to play PC libraries in VR.
+[Meta Quest 3 review](/articles/meta-quest-3-review/) of the headset that launched October 10, 2023 with pancake lenses, better performance, improved passthrough, and a stronger pitch for mixed reality. Timed with UEVR's maturity and Steam Link's arrival, it became the headset most people reached for to try flat-to-VR mods. More power improved odds with heavier injects, and its sales brought a wave of new users looking to play PC libraries in VR.
 
 ## 4. Big AAA IP goes native to VR
 
