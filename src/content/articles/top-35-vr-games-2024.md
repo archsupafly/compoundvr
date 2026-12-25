@@ -306,6 +306,70 @@ Your own arms become a giant metal ape in a comic-book underground fight league;
 
 [Read the full UNDERDOGS review](/games/underdogs)
 
+## Honorable Mentions
+
+A year this deep doesn't stop at 35. These titles nearly made the cut or earned a mention on their own terms:
+
+**Riven** — Cyan's remake of the 1997 island-puzzle classic ships an official VR mode, turning its stone-and-water world into a place you stand inside.
+
+**Maestro** — Maestro puts a conductor's baton in your hand and asks you to lead an orchestra by gesture as the music swells around you.
+
+**[Trombone Champ: Unflattened!](/games/trombone-champ/)** — Trombone Champ: Unflattened! turns the meme rhythm game into a two-handed VR performance, with real slide control and a rhythm game deeper than the joke suggests.
+
+**Escape Simulator** — Escape Simulator's official hybrid VR support lets you and a friend pick up, inspect, and pass escape-room clues by hand.
+
+**[Human Fall Flat VR](/games/human-fall-flat/)** — Human Fall Flat VR rebuilds the floppy co-op platformer around your own arms, so every stumble becomes physical comedy you perform.
+
+**EA Sports WRC** — EA Sports WRC adds official VR to the rally sim, putting you in the cockpit with head tracking through its stages.
+
+**[Content Warning](/games/content-warning/)** — Content Warning's full VR mod puts the camera in your hands and the co-op horror in your face, which is exactly as panicked as it sounds.
+
+**The House of Da Vinci VR** — The House of Da Vinci VR ports its Renaissance puzzle-box contraptions into a headset, where the mechanisms are worked by hand.
+
+**IRON REBELLION** — IRON REBELLION is a native VR mech cockpit sim that reached 1.0 with physical switches, levers, and a full cockpit to operate in the fight.
+
+**[Black Myth: Wukong](/games/black-myth-wukong/)** — Black Myth: Wukong's UEVR route puts its staff-swinging boss fights in head-tracked stereo, though combat stays on a gamepad and the GPU bill is steep.
+
+**Paint the Town Red VR** — Paint the Town Red VR ports the voxel brawler to headsets as an official VR version, with motion-controlled melee and a lot of blocky chaos.
+
+**Satisfactory** — Satisfactory's UEVR mod lets you walk the factory floor you've been building, turning conveyor spaghetti into a place rather than a spreadsheet.
+
+**[Lethal Company](/games/lethal-company/)** — Lethal Company's full VR mod puts your own hands on the shovel and makes proximity voice chat land directly in your face.
+
+**Contractors Showdown** — Contractors Showdown is a native VR battle royale that takes the Contractors gunplay onto a shrinking map.
+
+**[World of Warcraft](/games/world-of-warcraft/)** — World of Warcraft VR brings Azeroth into a headset through a full mod, a genuine technical feat for veterans willing to tinker.
+
+**[Avatar: Frontiers of Pandora](/games/avatar-frontiers-of-pandora/)** — Avatar: Frontiers of Pandora VR turns Pandora into head-tracked stereo through UEVR, a stunning window with flat menus and no tracked hands.
+
+**[Horizon Forbidden West](/games/horizon-forbidden-west/)** — Horizon Forbidden West VR is a stereoscopic 3D window into its open world, best for fans who want to stare at the Forbidden West in depth.
+
+**[Star Wars Outlaws](/games/star-wars-outlaws/)** — Star Wars Outlaws VR lets you stand in its open world in first-person stereo, with a gamepad in hand and a high-end PC requirement.
+
+**[Final Fantasy VII Remake Intergrade](/games/final-fantasy-vii-remake-intergrade/)** — Final Fantasy VII Remake Intergrade VR puts Midgar at full scale around you for a gamepad-driven, command-combat tour.
+
+**[Kena: Bridge of Spirits](/games/kena-bridge-of-spirits/)** — Kena: Bridge of Spirits VR makes its art a stereo showpiece and turns the world into a tabletop diorama, though UEVR leaves you gamepad-bound.
+
+**[ABZÛ](/games/abzu/)** — ABZÛ VR takes the ocean's scale and hush into UEVR, where a headset makes the deep feel considerably deeper.
+
+**[The Thrill of the Fight 2](/games/the-thrill-of-the-fight-2/)** — The Thrill of the Fight 2 makes your whole body the controller in a VR boxing sim, even if its punch grading and AI need tuning.
+
+**[I Am Cat](/games/i-am-cat/)** — I Am Cat makes being a cat genuinely physical and funny in native VR, a chaos sandbox rather than a story.
+
+**VAIL VR** — VAIL VR is a native VR tactical shooter built around room-scale gunplay and competitive matches.
+
+**Escaping Wonderland** — Escaping Wonderland is a native VR adventure that tumbles through a storybook rabbit hole.
+
+**Swarm 2** — Swarm 2 brings the native VR grapple-and-shoot arcade action back for another run at the leaderboard.
+
+**Starship Home** — Starship Home turns your mixed-reality room into a spaceship to explore in native VR.
+
+**The Exit 8 VR** — The Exit 8 VR turns the looping corridor anomaly hunt into a first-person headset walk.
+
+**Just Dance VR** — Just Dance VR brings the rhythm franchise into headsets with motion-tracked dancing.
+
+**Wall Town Wonders** — Wall Town Wonders builds a miniature town in your mixed-reality room, a diorama you grow with your hands.
+
 ---
 
 I'll take this year over a quiet one. Between the native releases and the UEVR wave, 2024 gave my headset more reasons to come out of the drawer than any year since I bought it, and I'm already dreading the afternoon I have to clear the install folders.
