@@ -7,6 +7,19 @@ author: Ian
 category: news
 heroImage: /images/articles/top-vr-modding-news-2024-hero.jpg
 tags: ['2024', 'vr-modding', 'uevr', 'flat2vr', 'news']
+relatedPages:
+  - id: flat2vr-studios
+    kind: article
+    note: "The March 2024 launch of Flat2VR Studios."
+  - id: meta-quest-3s-review
+    kind: article
+    note: "Our launch review of the Meta Quest 3S."
+  - id: top-35-vr-games-2024
+    kind: article
+    note: "Our ranked list of the 35 VR games and mods of 2024."
+  - id: top-vr-modding-news-2023
+    kind: article
+    note: "The 2023 edition of the VR modding news roundup."
 ---
 
 2023 was the year the tools got good enough to make you angry at every flat game you owned. 2024 is the year the people behind those tools stopped looking like hobbyists with a Discord server and started looking like a supplier. That's the difference I care about. A port with an investment partner, a playtest Discord, and a launch trailer is a product, and this year fan mods and studio releases began to share the same road.
@@ -19,7 +32,7 @@ My take going into December: 2024 made the gap between flat games and VR commerc
 
 ## 1. Flat2VR Studios Found Money, Then Found a Pipeline
 
-The clearest signal of the year landed on April 1, 2024, when r/VirtualReality picked up an announcement that Flat2VR Studios had found an investment partner for official VR ports. I've seen plenty of community projects announce big plans and vanish, so I'm not treating a funding headline as a finished game. What matters is the direction of travel — the people who knew which flat games VR players wanted were trying to ship them properly.
+The clearest signal of the year landed on April 1, 2024, when r/VirtualReality picked up an announcement that Flat2VR Studios, which had [launched in March](/articles/flat2vr-studios/), had found an investment partner for official VR ports. I've seen plenty of community projects announce big plans and vanish, so I'm not treating a funding headline as a finished game. What matters is the direction of travel — the people who knew which flat games VR players wanted were trying to ship them properly.
 
 On September 24, the studio posted that Impact Reality and Flat2VR Studios had been nominated for Rising XR Company of the Year. Then on October 11 came "Our Next Flat2VR Port — Roboquest VR," paired with an official Flat2VR Studios Discord for playtests, early access, and news. A playtest Discord means there's a build, a QA loop, and a group of players being asked to break it before launch.
 
@@ -43,7 +56,7 @@ A headset unlocked for PC does more for a universal injector than another single
 
 ## 4. Quest 3S and Batman: Arkham Shadow Raised the Standalone Floor
 
-The other headset story of 2024 was Meta's cheaper Quest 3S, bundled with Batman: Arkham Shadow, which landed on Quest 3 and 3S on October 22, 2024. Camouflaj and Oculus Studios built a full first-person Arkham campaign for standalone VR — free-flow combat, predator stealth, gadgets, motion controls — as a first-party Quest exclusive. A cheap headset with a real flagship game in the box gave people a reason to buy into VR who were never going to wire a PC to a headset.
+The other headset story of 2024 was Meta's cheaper [Quest 3S](/articles/meta-quest-3s-review/), bundled with Batman: Arkham Shadow, which landed on Quest 3 and 3S on October 22, 2024. Camouflaj and Oculus Studios built a full first-person Arkham campaign for standalone VR — free-flow combat, predator stealth, gadgets, motion controls — as a first-party Quest exclusive. A cheap headset with a real flagship game in the box gave people a reason to buy into VR who were never going to wire a PC to a headset.
 
 That raised the native floor while the PC flat-to-VR crowd was busy injecting Unreal games. The Quest 3S can't run UEVR or REFramework, and Arkham Shadow lives outside the catalogs those tools exist for, so standalone VR became a credible default and PC flat-to-VR mods became something you actively chose.
 
