@@ -84,7 +84,7 @@ The 2019 remake runs through Praydog's REFramework for full stereoscopic VR, fir
 
 <div class="rank-meta">2000 · Full VR Mod</div>
 
-Alex-LeTux's native VR port, built from the N64 decompilation, puts Perfect Dark in a headset with full motion-controlled weapons on both PCVR and standalone Quest. Roughly the entire VR community showed up for the release — it cleared 300 upvotes on the VirtualReality subreddit when it released — which is about as close to a victory lap as fan ports get. The shooting is the draw; the steady head-tracked movement is what keeps you in past the novelty.
+Alex-LeTux's native VR port, built from the N64 decompilation, puts Perfect Dark in a headset with full motion-controlled weapons on both PCVR and standalone Quest. Roughly the entire VR community showed up for the release, which is about as close to a victory lap as fan ports get. The shooting is the draw; the steady head-tracked movement is what keeps you in past the novelty.
 
 [Read the full Perfect Dark review](/games/perfect-dark)
 
@@ -166,7 +166,7 @@ RaYRoD's Banjo-Kazooie VR, built on Lighthouse, offers first-person and stereosc
 
 <div class="rank-meta">1997 · Full VR Mod</div>
 
-VinceCrusty's TurokVR, using Nightdive's PC remaster, delivers full 6DOF, motion-controlled weapons and physical bow aiming. A Reddit post for the mod cleared 270 upvotes, which tells you how hungry people are for a proper Turok in VR. Drawing the bow by hand and actually looking down your rifle sights turns a 1997 shooter into the thing it always wanted to be. PC VR only for now, and that's the one caveat worth repeating before you start.
+VinceCrusty's TurokVR, using Nightdive's PC remaster, delivers full 6DOF, motion-controlled weapons and physical bow aiming. The mod found an audience fast, which tells you how hungry people are for a proper Turok in VR. Drawing the bow by hand and actually looking down your rifle sights turns a 1997 shooter into the thing it always wanted to be. PC VR only for now, and that's the one caveat worth repeating before you start.
 
 [Read the full Turok: Dinosaur Hunter review](/games/turok-dinosaur-hunter)
 

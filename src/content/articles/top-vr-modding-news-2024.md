@@ -32,7 +32,7 @@ My take going into December: 2024 made the gap between flat games and VR commerc
 
 ## 1. Flat2VR Studios Found Money, Then Found a Pipeline
 
-The clearest signal of the year landed on April 1, 2024, when r/VirtualReality picked up an announcement that Flat2VR Studios, which had [launched in March](/articles/flat2vr-studios/), had found an investment partner for official VR ports. I've seen plenty of community projects announce big plans and vanish, so I'm not treating a funding headline as a finished game. What matters is the direction of travel — the people who knew which flat games VR players wanted were trying to ship them properly.
+The clearest signal of the year landed on April 1, 2024, when Flat2VR Studios, which had [launched in March](/articles/flat2vr-studios/), announced it had found an investment partner for official VR ports. I've seen plenty of community projects announce big plans and vanish, so I'm not treating a funding headline as a finished game. What matters is the direction of travel — the people who knew which flat games VR players wanted were trying to ship them properly.
 
 On September 24, the studio posted that Impact Reality and Flat2VR Studios had been nominated for Rising XR Company of the Year. Then on October 11 came "Our Next Flat2VR Port — Roboquest VR," paired with an official Flat2VR Studios Discord for playtests, early access, and news. A playtest Discord means there's a build, a QA loop, and a group of players being asked to break it before launch.
 
@@ -80,7 +80,7 @@ Community interest stayed high. MRTV's Resident Evil 7 motion-controls install g
 
 ## 8. Team Beef's Standalone Quest Ports Kept the Source-Port Wing Alive
 
-While the PC crowd argued about injectors, Team Beef kept adapting classic source ports for standalone Quest. In 2024 the r/VirtualReality posts tracked Jedi Knight XR dropping for standalone in January, Star Wars Jedi Academy VR via SideQuest in February, and Tomb Raider VR — Beef Raider XR — adapting the OpenLara project with inverse-kinematics arms and 6DOF aiming, launching for Meta Quest, Pico 4, and SteamVR. Their channel also posted QuestZDoom launcher games and Doom3Quest's Lost Mission DLC support.
+While the PC crowd argued about injectors, Team Beef kept adapting classic source ports for standalone Quest. In 2024, Jedi Knight XR dropped for standalone in January, Star Wars Jedi Academy VR arrived via SideQuest in February, and Tomb Raider VR — Beef Raider XR — adapting the OpenLara project with inverse-kinematics arms and 6DOF aiming, launching for Meta Quest, Pico 4, and SteamVR. Their channel also posted QuestZDoom launcher games and Doom3Quest's Lost Mission DLC support.
 
 The Tomb Raider launch trailer pulled 19,236 views, and Bonezz's video on the coolest free Quest ports hit 94,390. They're source-code ports built to run on a standalone chip with no PC in the loop. That wing of VR modding can put a classic game in someone's hands for the price of a sideload, and it kept shipping throughout 2024.
 
@@ -88,7 +88,7 @@ The Tomb Raider launch trailer pulled 19,236 views, and Bonezz's video on the co
 
 The quiet infrastructure story was the plumbing between headset and PC. OpenXR 1.1 brought foveated rendering into the spec in 2024, Pimax Play added native OpenXR and Quadviews support in September, and Virtual Desktop's VDXR runtime kept gaining ground as a way to bypass SteamVR overhead on OpenXR and UEVR titles. Steam Link stayed the free, simple option for Steam-only libraries, which left modded games launched outside Steam to Virtual Desktop or Air Link.
 
-That split shows up in the 2024 r/VirtualReality threads: a March post asking how to change render resolution under VDXR, a February post recommending VDXR for an OpenXR-native title, a January thread on OpenVR versus OpenXR in UEVR, and an October UEVR and Discord guide that hit 53 points. Fix My Oculus's comparison of Air Link, Steam Link, Virtual Desktop, and ALVR sits at 551,266 views, and LunchAndVR's VDXR quick guide at 10,101. Our [Virtual Desktop guide](/articles/virtual-desktop-guide) breaks down which runtime to pick. For modders, the runtime choice is part of the install.
+That split showed up in the questions people asked all year: how to change render resolution under VDXR, whether VDXR was the right pick for an OpenXR-native title, and whether to use OpenVR or OpenXR in UEVR. Fix My Oculus's comparison of Air Link, Steam Link, Virtual Desktop, and ALVR sits at 551,266 views, and LunchAndVR's VDXR quick guide at 10,101. Our [Virtual Desktop guide](/articles/virtual-desktop-guide) breaks down which runtime to pick. For modders, the runtime choice is part of the install.
 
 ## 10. Paid Mods Kept Proving the Demand
 
@@ -96,7 +96,7 @@ The other commercial lane in 2024 was Luke Ross's R.E.A.L. VR mods: Patreon-dist
 
 The paid-mod argument makes a lot more sense. Cyberpunk 2077 in VR video at 785,149 views. Red Dead Redemption 2 in VR at 501,379. Red Dead Redemption at 229,061. GTA V conversion coverage at 82,635, Atomic Heart at 22,260, Far Cry 2 at 18,752. Those numbers cut across official and unofficial releases alike. They establish one thing I'm confident about: the people who want their existing flat games in a headset are a real audience, and they will pay attention — sometimes literally pay — long before a publisher gets around to announcing anything.
 
-The recurring help threads tell the same story from the other end. In 2024, r/VirtualReality kept getting posts asking how to play GTA V in VR, which mods to use for Subnautica, how to get Doom 3 VR working. Nobody is asking those questions about a game that already has an official, cleanly installed VR version. They're asking because the official version isn't there, or because what exists is a fan project with a setup process. That's the vacuum the paid conversions fill, and it's the same vacuum Flat2VR Studios is trying to fill with actual ports.
+The recurring help questions tell the same story from the other end. In 2024, people kept asking how to play GTA V in VR, which mods to use for Subnautica, and how to get Doom 3 VR working. Nobody is asking those questions about a game that already has an official, cleanly installed VR version. They're asking because the official version isn't there, or because what exists is a fan project with a setup process. That's the vacuum the paid conversions fill, and it's the same vacuum Flat2VR Studios is trying to fill with actual ports.
 
 Our [Luke Ross R.E.A.L. VR guide](/articles/luke-ross-real-vr-guide) and [R.E.A.L. VR games list](/articles/luke-ross-real-vr-games) break down the approach and the catalog. My position on the broader 2024 question is simpler: a paid unofficial mod proves the market exists. The interesting development this year was that somebody finally started building a business model on the solution side.
 

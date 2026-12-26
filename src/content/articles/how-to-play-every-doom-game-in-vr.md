@@ -28,7 +28,7 @@ There is no cleaner win in Doom VR than Doom 3 BFG Edition. Sony shipped an offi
 
 <div class="rank-meta">1993 · Native VR</div>
 
-On Quest, QuestZDoom is the move: Team Beef's LZDoom/GZDoom port, built for the Oculus Quest only and installed by sideloading through SideQuest. It's an engine, not a game — you bring your own WADs or grab FreeDoom free from inside the launcher — but once loaded it gives you two-handed weapon grips, haptics, smooth and teleport locomotion, and full LZDoom mod support, including Brutal Doom and Project Brutality. The repo was still being pushed on September 30, 2026, so it's actively maintained, not abandonware. On PC, GZDoom/UZDoom-family VR builds run the originals with Brutal Doom, and the classic-Doom-in-VR crowd on r/Doom is loud about how good it feels. There is no official id or Bethesda VR release for the 1993 game, and you don't need one.
+On Quest, QuestZDoom is the move: Team Beef's LZDoom/GZDoom port, built for the Oculus Quest only and installed by sideloading through SideQuest. It's an engine, not a game — you bring your own WADs or grab FreeDoom free from inside the launcher — but once loaded it gives you two-handed weapon grips, haptics, smooth and teleport locomotion, and full LZDoom mod support, including Brutal Doom and Project Brutality. The repo was still being pushed on September 30, 2026, so it's actively maintained, not abandonware. On PC, GZDoom/UZDoom-family VR builds run the originals with Brutal Doom, and the classic-Doom-in-VR crowd is loud about how good it feels. There is no official id or Bethesda VR release for the 1993 game, and you don't need one.
 
 [Read the full DOOM (1993) review](/games/doom)
 
@@ -38,7 +38,7 @@ On Quest, QuestZDoom is the move: Team Beef's LZDoom/GZDoom port, built for the 
 
 <div class="rank-meta">1994 · Native VR</div>
 
-Doom II rides the exact same QuestZDoom setup — Team Beef posted Quest 3 footage of Dead Simple on Ultra-Violence, so it runs, and it runs well. Bring the Doom II WAD, flip on Brutal Doom, and you've got what r/Doom literally calls "fucking amazing in VR": the definitive way to play the sequel on a standalone headset. Bethesda never released an official VR version, so the community path is the only path — and unlike most "only path" situations in this franchise, it's a genuinely good one.
+Doom II rides the exact same QuestZDoom setup — Team Beef posted Quest 3 footage of Dead Simple on Ultra-Violence, so it runs, and it runs well. Bring the Doom II WAD, flip on Brutal Doom, and you've got what the Doom VR community calls "fucking amazing in VR": the definitive way to play the sequel on a standalone headset. Bethesda never released an official VR version, so the community path is the only path — and unlike most "only path" situations in this franchise, it's a genuinely good one.
 
 [Read the full Doom II review](/games/doom-ii)
 

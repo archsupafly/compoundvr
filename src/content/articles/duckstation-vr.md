@@ -202,7 +202,6 @@ At 8x internal resolution (1080p-ish):
 |--------|-----------|-------|
 | RetroGameTalk | Enthusiastic | "Modded with Geo-11 for stereoscopic 3D with a VR headset... PGXP+CPU, 8X resolution, widescreen aspect ratio" |
 | HelixMod Comments | Mixed | "I was amazed to be able to play a ps1 game in 3D" / "sky wasn't rendering correctly" |
-| Reddit (r/VITURE) | Practical | "Geo-11 has the Duckstation which is a Playstation 1 emulator that will play ps1 titles in glorious sbs 3D" |
 | Emulation Wiki | Neutral | "If an emulator only supports 3D and doesn't support VR, you can try using Bigscreen" |
 
 ### Consensus Themes
@@ -281,5 +280,4 @@ For the right user (technically capable, nostalgia-motivated, comfort-tolerant),
 - DuckStation Official: https://github.com/stenzek/duckstation
 - HelixMod DuckStation Fix: https://helixmod.blogspot.com/2021/11/duckstation-playstation-emulator-dx11.html
 - Emulation General Wiki (VR): https://emulation.gametechwiki.com/index.php/Virtual_reality
-- Reddit r/Stereo3Dgaming community guides
 - RetroGameTalk community reports (April 2025)

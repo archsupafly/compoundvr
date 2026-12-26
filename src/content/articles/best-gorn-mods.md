@@ -27,7 +27,7 @@ For most weapon mods you'll also want the **Meme Weapon Extender**. GORN's defau
 
 **Lightsaber packs** are the other essential category. The physics-driven melee already makes GORN the best-feeling "do anything" sword fighter on the market, and a lightsaber mod takes that to its natural conclusion. A proper lightsaber in GORN doesn't just reskin a sword — it slashes through limbs cleanly, dismembers on contact, and glows in the cartoon gore the way it should. It's the single most satisfying custom weapon type, and it's the one most people install first.
 
-**Custom blunt and blade weapons** fill out the rest of the catalog — heavier mauls that make the physics engine flinch, absurd oversized swords, and single mods that add whole packs of new weapons in one drop. These are the meat of the scene. The weapon mods list is constantly changing, so browse the [GORN modding community](https://www.reddit.com/r/Gornmodding/) for the current crop.
+**Custom blunt and blade weapons** fill out the rest of the catalog — heavier mauls that make the physics engine flinch, absurd oversized swords, and single mods that add whole packs of new weapons in one drop. These are the meat of the scene. The weapon mods list is constantly changing, so browse the GORN modding community for the current crop.
 
 ## The Gameplay and Enemy Mods
 
