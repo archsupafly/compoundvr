@@ -7,6 +7,25 @@ author: Richard
 category: opinion
 heroImage: /images/articles/ai-vr-mod-development-hero.jpg
 tags: ['ai', 'vr-modding', 'uevr', 'vibe-coding', 'opinion']
+relatedPages:
+  - id: uevr-guide
+    kind: article
+    note: "UEVR, the Unreal Engine VR injector — setup and rendering modes."
+  - id: luke-ross-real-vr-guide
+    kind: article
+    note: "Luke Ross's R.E.A.L. VR guide — the paid-mod era and the free suite."
+  - id: luke-ross-real-vr-games
+    kind: article
+    note: "The complete list of every Luke Ross R.E.A.L. VR game."
+  - id: vorpX-injection-driver-guide
+    kind: article
+    note: "VorpX: the honest guide to VR injection drivers."
+  - id: vireio-perception
+    kind: article
+    note: "Vireio Perception: the open-source driver that came before."
+  - id: top-vr-modding-news-2026
+    kind: article
+    note: "The 2026 VR modding news roundup — the year AI turned a trickle into a flood."
 ---
 
 For most of the last decade, playing a flat game in VR meant waiting for one of two things that rarely arrived: an official port, or a specialist who could spend weeks teaching a game to pretend it had a headset. I got tired of waiting on the first one a long time ago. In 2026 the cost of writing a first working version of a VR mod fell off a cliff. I don't think it means what most people think it means.

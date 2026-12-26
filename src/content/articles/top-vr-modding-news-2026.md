@@ -11,6 +11,9 @@ relatedPages:
   - id: ai-vr-mod-development
     kind: article
     note: "Our September editorial on AI and the 2026 VR mod flood."
+  - id: top-vr-modding-news-2025
+    kind: article
+    note: "The 2025 edition of the VR modding news roundup."
 ---
 
 In November 2025, Valve announced a standalone headset with no price and a vague "early 2026" window, and said it expected the thing to be cheaper than the Index. That was the hardware reset. It was a new ARM machine from the company that owns Steam, built to run PC VR titles over a wireless link or on its own silicon. Most of us treated it like a roadmap item. Announcements are cheap. Shipping is what changes what you can do on a Friday night.
