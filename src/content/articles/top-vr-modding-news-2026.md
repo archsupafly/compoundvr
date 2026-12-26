@@ -7,6 +7,10 @@ author: Ian
 category: news
 heroImage: /images/articles/top-vr-modding-news-2026-hero.jpg
 tags: ['2026', 'vr-modding', 'steam-frame', 'uevr', 'news-roundup']
+relatedPages:
+  - id: ai-vr-mod-development
+    kind: article
+    note: "Our September editorial on AI and the 2026 VR mod flood."
 ---
 
 In November 2025, Valve announced a standalone headset with no price and a vague "early 2026" window, and said it expected the thing to be cheaper than the Index. That was the hardware reset. It was a new ARM machine from the company that owns Steam, built to run PC VR titles over a wireless link or on its own silicon. Most of us treated it like a roadmap item. Announcements are cheap. Shipping is what changes what you can do on a Friday night.
@@ -37,11 +41,13 @@ Praydog's Unreal Engine VR injector stopped being a trick you ran on one favorit
 
 The title list kept expanding on the PC side too. A modder fixed UEVR crashes on STALKER 2's Update 2.0 and got full VR with tracked hands working. Flat2VR-branded UEVR work showed up for Star Wars Jedi: Survivor, and Titanfall 2 drew a wave of attention as the year's big AAA VR mod project, with one video covering it going standalone on Steam Frame. Our [UEVR guide](/articles/uevr-guide/) covers the injector itself, and the [REFramework VR guide](/articles/reframework-vr-guide/) handles the other big injection path for non-Unreal games. Neither tool is a dark art anymore. The argument moved from "can this be injected" to "does this port feel like a proper VR game."
 
-## 4. The catalog got big enough to need quality labels
+## 4. AI turned a trickle of VR mods into a flood
 
-Discovery became its own problem. On August 17, one catalog listed 898 VR mods, with labels on the rough ones. A decade ago, a working flat-to-VR conversion was news. In 2026 there were 898 in one index, and the valuable feature is the warning labels. A community Game Pass VR list and "one free app installs hundreds of VR mods" videos became a popular format. People are triaging, not hunting for a miracle port.
+Something else gave way in 2026 while the headsets were arriving: the supply of flat-to-VR mods. On July 24, Halo Campaign Evolved was working in VR. Titanfall 2 drew the year's biggest AAA VR mod project. By October 6, Dark Souls II was running in VR with full motion controls and DLSS5 neural rendering. In between came the vibe-coded ports: DeployAbi/GTAVR on GitHub, playable at v0.9.2 after testing on a Pimax Crystal Super Micro-OLED with an RTX 5090 and still called "highly experimental"; a Warhammer 40,000: Darktide VR mod whose author said flat out "Yes, this is vibe coded," claimed full 6DOF and regular online compatibility, and flagged it as an early alpha. Wishlist chatter widened with it — F.E.A.R., GTA Vice City, BioShock, SiN Episodes: Emergence, Dead Rising, Lego Jurassic World. A year ago those were scattered pet projects.
 
-That triage extends to genre and source. On May 30, an unofficial Elden Ring VR mod became available on PC. Void Bastards VR 1.0.0 landed on GitHub. A work-in-progress Diablo II: Resurrected mod brought physical bow, melee, and spell motions to Quest 3 over Steam Link or Virtual Desktop. By July 27, AI-coded mods were a visible enough category to get covered, and immediately pushed back on by a video arguing that these AI VR mods are not that good. I am skeptical too. Generation is no longer scarce, but screening is. For the polished end of that catalog, our [Flat2VR Studios coverage](/articles/flat2vr-studios/) is the right starting point.
+AI did not make anyone a graphics programmer. I did not suddenly acquire the ability to write a stereo render path from scratch. What it collapsed was the mechanical trial-and-error work underneath a first working port: camera offsets, hand-tracking bindings, UI projection, control maps, the loop of changing a value and going back to the docs. [Our editorial on how AI changed VR mod development](/articles/ai-vr-mod-development/) made that case in September, before the flood crested, and the rest of 2026 bore it out. Building stopped being the question; picking and installing became the question.
+
+The pushback was immediate, and some of it is earned. "These AI VR Mods Aren't That Good..." summed up the skepticism, and a playable alpha is not a finished port. A fast first draft still has to survive a normal evening in a headset. But that argument only exists because generation stopped being the bottleneck. When nearly anyone can get a first version running, screening becomes the scarce thing: which mod is worth the setup, which one breaks on the next update, which one you will actually keep playing. Generation is no longer scarce, screening is.
 
 ## 5. Meta Connect 2026 bet on Muse and put VR glasses on a Spring 2027 runway
 
