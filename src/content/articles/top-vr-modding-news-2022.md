@@ -17,6 +17,9 @@ relatedPages:
   - id: top-vr-modding-news-2023
     kind: article
     note: "2023's VR modding news — the next chapter in flat-to-VR modding."
+  - id: rtx-40-series-vr-guide
+    kind: article
+    note: "Our tier-by-tier VR guide to the RTX 40 series."
 ---
 
 The first flat-to-VR story of 2022 landed on January 1, when praydog published the first VR-capable REFramework build and put four Resident Evil games into headsets before most people had finished their holiday leftovers. That single release set the rhythm for the entire year: one person, one framework, AAA games running in VR before the studios that owned them had a chance to object.
@@ -104,6 +107,12 @@ It belongs on a modding list for one reason: every official VR commitment raises
 October was the month high-end VR stopped apologizing. Meta launched the Quest Pro at $1,500 — pancake lenses, face and eye tracking, an enterprise-priced preview of where mainstream headsets were headed. Pico 4 launched across Europe and Asia as the first credible Quest competitor, with ByteDance's weight behind it. And NVIDIA's RTX 4090 landed October 12, instantly becoming the GPU that heavy VR games and ambitious mods were built around.
 
 None of these are modding stories directly. All of them are the ground the modding stories stand on: better lenses to see converted worlds through, real standalone competition, and the raw horsepower to brute-force unoptimized conversions into smooth framerates. The mods provide the destinations; October 2022 upgraded the vehicles.
+
+## 11. NVIDIA's RTX 40 Series Raises the VR Hardware Ceiling
+
+NVIDIA announced Ada Lovelace on September 20 at GTC, built on TSMC 4N, and the first cards to land were the ones that mattered to anyone pushing a headset hard. The RTX 4090 arrived October 12 at $1,599 with 24GB of GDDR6X and a 450W power envelope; the 4080 16GB followed November 16 at $1,199 with 16GB. I care about the VRAM tiers less as spec-sheet bragging than as a ceiling on what a conversion can actually carry: 8, 12, 16, and 24GB is the difference between a texture-heavy mod running with supersampling and one that stutters every time you turn a corner. That 450W draw and the new 12VHPWR connector also meant a genuine power-supply decision, not a drop-in upgrade for whatever was already in the case.
+
+The feature list needs a similar reality check. DLSS 3 Frame Generation is not a VR feature — the latency cost is wrong for a headset — while DLSS Super Resolution genuinely helps where a game exposes it in VR, and AV1 hardware encoding is the quiet win for wireless PCVR streaming through Virtual Desktop, holding image quality at the same bitrate. Our [RTX 40-Series VR Performance Guide](/articles/rtx-40-series-vr-guide/) breaks down what each tier buys in a headset. My read is that the 4090's real 2022 contribution wasn't just more frames for existing games; it was permission for modders to build conversions that assumed headroom nobody had before.
 
 ## Independent Modding Grew in the Margins
 
