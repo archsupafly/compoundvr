@@ -7,6 +7,16 @@ author: Ian
 category: news
 heroImage: /images/articles/top-vr-modding-news-2025-hero.jpg
 tags: ['2025', 'vr-modding', 'steam-frame', 'uevr', 'news']
+relatedPages:
+  - id: rtx-50-series-vr-guide
+    kind: article
+    note: "Our tier-by-tier VR guide to the RTX 50 series."
+  - id: top-vr-modding-news-2024
+    kind: article
+    note: "The 2024 edition of the VR modding news roundup."
+  - id: rtx-40-series-vr-guide
+    kind: article
+    note: "The previous Nvidia generation's VR performance guide."
 ---
 
 2024 made the modding scene look like a supplier. Flat2VR had money, a studio name, and a playtest Discord; UEVR had a full year of turning the Unreal Engine catalog into something you could walk around in; Sony had opened PSVR2 to PC. If you only watched the modding channels, it felt like flat-to-VR had become the story of the decade.
@@ -25,7 +35,7 @@ For flat-to-VR modding, the streaming path is the part I care about. UEVR and RE
 
 ## 2. Nvidia Reset the GPU Ladder in January
 
-On January 6, 2025, at CES, Nvidia announced the RTX 50 series; the RTX 5070, 5080, and 5090 went on sale January 30. Blackwell, TSMC 4N, up to 21,760 CUDA cores, up to 32 GB of GDDR7, PCIe 5.0, DisplayPort 2.1b. The pricing is what made me sit up. The 5090 cost $1,999, the 5080 $999, and the 5070 $549. The 5090 is $400 more than the 4090's $1,599 MSRP and draws 125 W more than the 4090's rated 450 W.
+On January 6, 2025, at CES, Nvidia announced the RTX 50 series; the RTX 5070, 5080, and 5090 went on sale January 30. Blackwell, TSMC 4N, up to 21,760 CUDA cores, up to 32 GB of GDDR7, PCIe 5.0, DisplayPort 2.1b. The pricing is what made me sit up. The 5090 cost $1,999, the 5080 $999, and the 5070 $549. The 5090 is $400 more than the 4090's $1,599 MSRP and draws 125 W more than the 4090's rated 450 W. Our [RTX 50-Series VR Performance Guide](/articles/rtx-50-series-vr-guide/) breaks the full lineup down card by card for VR.
 
 For modded VR, that 32 GB VRAM ceiling is the headline. I've spent enough time fighting VRAM limits on heavily modded flat games pushed into stereo rendering to know memory is usually the wall you hit before raw compute. A card with 32 GB of GDDR7 doesn't fix every stutter and doesn't make a badly optimized UE5 title run well, but it moves the wall. The 5080 at $999 held its price against the 4080 Super a year earlier, which is about as much generosity as I expect from this market.
 
