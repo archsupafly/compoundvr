@@ -30,9 +30,13 @@ sources: "Steam store appdetails API (appid 2754090) and store page, PlayStation
 history:
   - date: 2026-09-15
     note: "Content update roughly 224 days post-launch pulled lapsed players back and was covered as '224 Days Later… This Is The Update It Needed.'"
+trailer:
+  youtube: "lp_VwoKNpC0"
+  source: "Aces of Thunder"
 ---
-
 The first thing that hit me in Aces of Thunder wasn't the speed. It was the canopy frame. I'd strapped into a P-51 Mustang, reached out, and the virtual stick was already in my hand — no menu, no "press A to grab controls," just my actual hand closing around a throttle that sat exactly where a throttle should sit. Gaijin didn't staple a headset onto War Thunder. They cut a dogfighter from the cockpit out, and you feel it in the first thirty seconds.
+
+<iframe src="https://www.youtube-nocookie.com/embed/lp_VwoKNpC0" title="Aces of Thunder — official trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## A Native Build, Not a Retrofit
 
