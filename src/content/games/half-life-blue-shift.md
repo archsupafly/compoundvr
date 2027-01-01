@@ -2,8 +2,8 @@
 title: "Half-Life: Blue Shift VR"
 description: "Half-Life: Blue Shift VR runs on community mods only: a beta SteamVR conversion with motion controls and a long-standing Lambda1VR Quest port."
 flatReleaseDate: 2001-06-01
-vrReleaseDate: 2026-10-04
-lastUpdated: 2026-12-22
+vrReleaseDate: 2019-10-19
+lastUpdated: 2026-10-04
 featured: false
 routeType: Full VR Mod
 platforms: ['PCVR', 'Quest']
@@ -46,8 +46,8 @@ secondaryMods:
     note: "astromaddie/lambda1-vr"
 sources: "GitHub repository, releases, and README for inf-ee/Blue-Shift-VR; Team Beef Studios Lambda1VR repository and release notes; Lambda1VR Launcher repository; Steam store appdetails for Half-Life (app 70) and Half-Life: Blue Shift (app 130); YouTube VR coverage (SweViver, Matteo311, Sonar Systems, StoniVR, Sky Yuki, Adam Bradley) and Reddit Pullpush searches. Assessment based on documentation and community footage; no direct testing performed."
 history:
-  - date: 2026-12-22
-    note: "Ninth release of the dedicated Blue Shift SteamVR mod kept the beta in active development."
+  - date: 2026-10-04
+    note: "First release of the dedicated Blue Shift SteamVR mod."
 systemRequirements:
   source: "Steam"
   translationNote: "VR estimate: ~2x GPU (two-eye 90fps render vs single-eye 60fps), +1 CPU tier (tracking/physics overhead), RAM minimum bumped to 16GB (VR runtime needs headroom), storage same (identical game files), OS kept on modern 64-bit Windows (VR runtimes require it)."
@@ -120,7 +120,7 @@ That's the trade with Blue Shift in VR. The Half-Life world is finally in your h
 
 Valve never gave Blue Shift an official VR mode, and GoldSrc isn't Unreal or RE Engine, so no universal injector is going to bail you out here. What you get is community engine work, and at the top of that stack is inf-ee's dedicated Blue Shift VR conversion for SteamVR. It ports the VR code from Max Vollmer's Half-Life: VR Mod onto the Half-Life 25th Anniversary engine and the community's updated Blue Shift SDK, then rebuilds the campaign around motion controls. You get the full five chapters with Barney's own VR hands, physical weapon aiming, a controller-driven weapon wheel, and the game's own menu floating in front of you over the paused game so you point at options instead of pulling the headset off. Health and ammo sit on your controllers. SD and HD weapon models follow the game's own HD option. There's a one-click installer that finds your Steam libraries, though you do need both Half-Life and Blue Shift owned on Steam, because the mod runs on the base game's engine.
 
-Nine releases landed in eleven weeks, and the author still calls it a beta — most of the code is ported from the original HLVR project, with the unported corners documented rather than hidden.
+The author still calls it a beta — most of the code is ported from the original HLVR project, with the unported corners documented rather than hidden.
 
 If you're on a Quest, Team Beef's Lambda1VR has been the established way to play the same campaign for years. It's an Xash3D-FWGS port with 6DoF weapon support and translucent hand models, Blue Shift is in its campaign lineup, and a separate launcher lets you bounce between Half-Life, Opposing Force, and Blue Shift without reinstalling anything. Same tier of VR, different hardware, and a much longer track record behind it.
 
